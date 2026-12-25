@@ -19,7 +19,7 @@
   - Зафиксированы правила разработки и проверок в [AGENTS.md](./AGENTS.md).
 
 - **2026-12-25 — Инженерный фундамент («под капотом»):**
-  - Инициализирован Git (`main`), установлены зависимости (`next 16.5.3`, `react 19.3.1`, `typescript 6`, `vitest 5.1.2`, `ajv`), настроены конфиги сборки, `0001_init.sql` (RLS), типы/конфиги (`src/lib/`), `docs/PRD.md` и контрактные тесты (4/4).
+  - Инициализирован Git (`main`), установлены зависимости (`next 16.5.3`, `react 19.3.1`, `typescript 6`, `vitest 5.1.2`, `ajv`), настроены конфиги сборки, `20261225235800_init.sql` (RLS), типы/конфиги (`src/lib/`), `docs/PRD.md` и контрактные тесты (4/4).
 - **2026-12-25 — Движки `grader/` и `audio/` (`src/engine/`):**
   - Реализован чистый движок автопроверки в [src/engine/grader/](./src/engine/grader/index.ts): нормализация, запрет скобок IELTS, подсчёт лимита слов (`part-time` = 1 слово, числа/цены = 1 число), диктант с DP-выравниванием (сокращения, `alternates[]`, BrE/AmE с опцией `strictSpelling`), спеллинг/числа по типам (`name`, `postcode`, `phone`, `price`, `time`, `date`, `code`, `number`), `answer_only` + детектор ловушек (`distractor`), посимвольный diff и подсказки (`Ctrl+H`).
   - Реализован headless-контроллер аудио в [src/engine/audio/](./src/engine/audio/index.ts): безопасная для iOS Safari последовательность перемотки (`pause` → `currentTime` → `seeked` с таймаутом → `playbackRate` → `play`), остановка за 15 мс до конца через `requestAnimationFrame`, переключение скорости (`0.75x–1.15x`) и генератор клипов по 4 режимам с пропуском `isInstruction`.

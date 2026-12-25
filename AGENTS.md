@@ -3,7 +3,7 @@
 Read `docs/PRD.md`, `CHANGELOG.md`, `ARCHITECTURE.md`, and `INFRASTRUCTURE.md` at the start of a new session before making product, architectural, or deployment changes.
 
 ## Directory Boundaries
-- `amplify.jsonc` & `migrations/` — AWS Amplify Gen 3 configuration (Better Auth, static `out/` deploy settings) and PostgreSQL 17 SQL migrations with RLS policies (`migrations/0001_init.sql`). Accessed from static `src/` via `@aws-amplifygen3/backend-client-js`.
+- `amplify.jsonc` & `migrations/` — AWS Amplify Gen 3 configuration (Better Auth, static `out/` deploy settings) and PostgreSQL 17 SQL migrations with RLS policies (`migrations/20261225235800_init.sql`, using Amplify's required `<14-digit-timestamp>_<name>.sql` naming). Accessed from static `src/` via `@aws-amplifygen3/backend-client-js`.
 - `amplify/` — Optional directory for custom AWS Amplify serverless functions/extensions if needed beyond managed Auth and PostgREST.
 - `src/engine/` — Pure TypeScript domain logic (`audio/`, `grader/`, `storage/`). **Must have zero React/DOM-framework imports** so it stays independently testable.
 - `src/components/` — React UI grouped by feature (`player/`, `dictation/`, `navigation/`, `ui/`). Keep player state isolated from typing input state.

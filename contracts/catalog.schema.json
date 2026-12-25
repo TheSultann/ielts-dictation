@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ielts-dictation.local/contracts/catalog.schema.json",
+  "title": "IeltsCatalogIndex",
+  "description": "Lightweight static catalog index for listing books, tests, and mode counts in one fetch.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "updatedAt", "lessons"],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "slug",
+          "book",
+          "testNumber",
+          "partNumber",
+          "title",
+          "level",
+          "durationSec",
+          "dataPath",
+          "counts"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "slug": { "type": "string", "minLength": 1 },
+          "book": { "type": "string", "minLength": 1 },
+          "testNumber": { "type": "integer", "minimum": 1 },
+          "partNumber": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "title": { "type": "string", "minLength": 1 },
+          "level": { "type": "string", "enum": ["B1", "B2", "C1", "C2"] },
+          "durationSec": { "type": "number", "exclusiveMinimum": 0 },
+          "dataPath": { "type": "string", "pattern": "\\.json$" },
+          "counts": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["segments", "spelling", "answers", "distractors"],
+            "properties": {
+              "segments": { "type": "integer", "minimum": 0 },
+              "spelling": { "type": "integer", "minimum": 0 },
+              "answers": { "type": "integer", "minimum": 0 },
+              "distractors": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

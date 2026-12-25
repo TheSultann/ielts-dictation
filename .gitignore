@@ -1,0 +1,38 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+next-env.d.ts
+*.tsbuildinfo
+
+# Python / offline pipeline
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Heavy media & local processing artifacts (stored on Hugging Face / R2, never in Git)
+data/raw/*
+!data/raw/.gitkeep
+data/work/*
+!data/work/.gitkeep
+data/staged/*
+!data/staged/.gitkeep
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log

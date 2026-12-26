@@ -1,0 +1,6669 @@
+{
+  "schemaVersion": 1,
+  "id": "practice-t1-p4",
+  "book": "IELTS Practice Test 1",
+  "testNumber": 1,
+  "partNumber": 4,
+  "title": "Health on the Night Shift",
+  "level": "B2",
+  "audioPath": "ielts/practice/test1-part4.m4a",
+  "durationSec": 445.0,
+  "peaks": [
+    0.0,
+    0.4099,
+    0.9918,
+    0.7117,
+    0.7318,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.7423,
+    0.865,
+    0.9405,
+    0.852,
+    0.7062,
+    0.4886,
+    1.0,
+    0.7906,
+    0.1852,
+    0.0,
+    0.0553,
+    0.9667,
+    0.9267,
+    0.7186,
+    0.7229,
+    0.7824,
+    0.814,
+    0.9032,
+    0.5906,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.9959,
+    0.8469,
+    0.5973,
+    0.9155,
+    0.5945,
+    0.8726,
+    0.8237,
+    0.4818,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.035,
+    0.7405,
+    0.5662,
+    0.2533,
+    0.4066,
+    0.6947,
+    0.5188,
+    0.3999,
+    0.4361,
+    0.6386,
+    0.3533,
+    0.4335,
+    0.5078,
+    0.0962,
+    0.7111,
+    0.6768,
+    0.4771,
+    0.7235,
+    0.4238,
+    0.2588,
+    0.645,
+    0.4946,
+    0.4599,
+    0.4256,
+    0.3857,
+    0.4703,
+    0.1007,
+    0.0099,
+    0.4712,
+    0.6214,
+    0.515,
+    0.4266,
+    0.4685,
+    0.3195,
+    0.5211,
+    0.3943,
+    0.5223,
+    0.6915,
+    0.2909,
+    0.2948,
+    0.2281,
+    0.7144,
+    0.7198,
+    0.6901,
+    0.724,
+    0.4731,
+    0.5752,
+    0.5862,
+    0.53,
+    0.62,
+    0.5806,
+    0.5374,
+    0.0421,
+    0.4839,
+    0.5078,
+    0.4685,
+    0.6217,
+    0.668,
+    0.5054,
+    0.4964,
+    0.4627,
+    0.6434,
+    0.2931,
+    0.0014,
+    0.5579,
+    0.738,
+    0.7166,
+    0.3326,
+    0.0983,
+    0.0766,
+    0.751,
+    0.5922,
+    0.6836,
+    0.6189,
+    0.4479,
+    0.5581,
+    0.6077,
+    0.3931,
+    0.6139,
+    0.1322,
+    0.7175,
+    0.6401,
+    0.5203,
+    0.7338,
+    0.5918,
+    0.4902,
+    0.3188,
+    0.6124,
+    0.5115,
+    0.5601,
+    0.4676,
+    0.1315,
+    0.0122,
+    0.6329,
+    0.6073,
+    0.5191,
+    0.4373,
+    0.4962,
+    0.449,
+    0.0007,
+    0.3123,
+    0.6249,
+    0.3409,
+    0.6064,
+    0.5451,
+    0.521,
+    0.4856,
+    0.8242,
+    0.5772,
+    0.5818,
+    0.3891,
+    0.5695,
+    0.4852,
+    0.4336,
+    0.5054,
+    0.2529,
+    0.6318,
+    0.7066,
+    0.5809,
+    0.3081,
+    0.5185,
+    0.5449,
+    0.5202,
+    0.6961,
+    0.5073,
+    0.756,
+    0.432,
+    0.5306,
+    0.6089,
+    0.3098,
+    0.4209,
+    0.6619,
+    0.0673,
+    0.6251,
+    0.4703,
+    0.5064,
+    0.3199,
+    0.8063,
+    0.5614,
+    0.6822,
+    0.4198,
+    0.1246,
+    0.7555,
+    0.6732,
+    0.7435,
+    0.7275,
+    0.7027,
+    0.3109,
+    0.4879,
+    0.6349,
+    0.5236,
+    0.472,
+    0.7188,
+    0.3652,
+    0.3266,
+    0.4882,
+    0.5247,
+    0.4983,
+    0.5056,
+    0.522,
+    0.026,
+    0.7085,
+    0.5534,
+    0.3121,
+    0.6119,
+    0.7218,
+    0.3693,
+    0.4066,
+    0.682,
+    0.4909,
+    0.2973,
+    0.619,
+    0.4893,
+    0.4375,
+    0.0024,
+    0.6568,
+    0.6704,
+    0.5486,
+    0.4222,
+    0.4988,
+    0.0316,
+    0.3432,
+    0.7986,
+    0.5093,
+    0.685,
+    0.5333,
+    0.4664,
+    0.5982,
+    0.5533,
+    0.4253,
+    0.6251,
+    0.2007,
+    0.7244,
+    0.1038,
+    0.7217,
+    0.7351,
+    0.7054,
+    0.6651,
+    0.3473,
+    0.5462,
+    0.2911,
+    0.5577,
+    0.5419,
+    0.4181,
+    0.5023,
+    0.6834,
+    0.6339,
+    0.4602,
+    0.0009,
+    0.1853,
+    0.7696,
+    0.7036,
+    0.5481,
+    0.4321,
+    0.3552,
+    0.4732,
+    0.4148,
+    0.6032,
+    0.6557,
+    0.5324,
+    0.409,
+    0.0071,
+    0.4349,
+    0.665,
+    0.6443,
+    0.6161,
+    0.3407,
+    0.5521,
+    0.5463,
+    0.6358,
+    0.4182,
+    0.4005,
+    0.3449,
+    0.1846,
+    0.7592,
+    0.4187,
+    0.5623,
+    0.6599,
+    0.5675,
+    0.5784,
+    0.4593,
+    0.2236,
+    0.6038,
+    0.5294,
+    0.6712,
+    0.6125,
+    0.4885,
+    0.7779,
+    0.6678,
+    0.6664,
+    0.2345,
+    0.4901,
+    0.4858,
+    0.4609,
+    0.632,
+    0.0005,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0005,
+    0.8406,
+    0.3245,
+    0.6252,
+    0.6695,
+    0.5618,
+    0.5201,
+    0.7041,
+    0.0154,
+    0.7597,
+    0.3888,
+    0.6593,
+    0.5206,
+    0.5023,
+    0.498,
+    0.252,
+    0.358,
+    0.4636,
+    0.696,
+    0.6161,
+    0.4207,
+    0.2497,
+    0.7551,
+    0.5471,
+    0.648,
+    0.621,
+    0.6457,
+    0.3114,
+    0.4845,
+    0.101,
+    0.4731,
+    0.5265,
+    0.5095,
+    0.4281,
+    0.6479,
+    0.6836,
+    0.4028,
+    0.5208,
+    0.4735,
+    0.4671,
+    0.3456,
+    0.6628,
+    0.6899,
+    0.6821,
+    0.2419,
+    0.7612,
+    0.5225,
+    0.4,
+    0.7103,
+    0.4976,
+    0.7238,
+    0.5333,
+    0.3005,
+    0.683,
+    0.6512,
+    0.2995,
+    0.2989,
+    0.4988,
+    0.9372,
+    0.5314,
+    0.7145,
+    0.5983,
+    0.6183,
+    0.0668,
+    0.6473,
+    0.7074,
+    0.4644,
+    0.5957,
+    0.5317,
+    0.6148,
+    0.67,
+    0.5701,
+    0.5145,
+    0.5678,
+    0.5878,
+    0.473,
+    0.5642,
+    0.5576,
+    0.3413,
+    0.4667,
+    0.5438,
+    0.1781,
+    0.0287,
+    0.4503,
+    0.3102,
+    0.4581,
+    0.2303,
+    0.3493,
+    0.7426,
+    0.612,
+    0.4047,
+    0.1886,
+    0.6559,
+    0.6567,
+    0.5129,
+    0.7621,
+    0.4599,
+    0.6219,
+    0.4141,
+    0.3975,
+    0.1724,
+    0.2731,
+    0.5049,
+    0.5835,
+    0.4748,
+    0.6837,
+    0.6769,
+    0.4431,
+    0.2277,
+    0.0039,
+    0.721,
+    0.4852,
+    0.5983,
+    0.7732,
+    0.592,
+    0.643,
+    0.3776,
+    0.0758,
+    0.7379,
+    0.5512,
+    0.6613,
+    0.3439,
+    0.6339,
+    0.1798,
+    0.0711,
+    0.0024,
+    0.4692,
+    0.7265,
+    0.3271,
+    0.6974,
+    0.2467,
+    0.5187,
+    0.5995,
+    0.7417,
+    0.563,
+    0.5607,
+    0.481,
+    0.3348,
+    0.5869,
+    0.616,
+    0.4249,
+    0.7763,
+    0.6826,
+    0.3939,
+    0.4163,
+    0.4957,
+    0.4717,
+    0.011,
+    0.1627,
+    0.6096,
+    0.4926,
+    0.7087,
+    0.6492,
+    0.7147,
+    0.5088,
+    0.2956,
+    0.5334,
+    0.4612,
+    0.382,
+    0.1687,
+    0.7664,
+    0.6379,
+    0.7062,
+    0.368,
+    0.5377,
+    0.1932,
+    0.3881,
+    0.6011,
+    0.3899,
+    0.6631,
+    0.6628,
+    0.2687,
+    0.5786,
+    0.5534,
+    0.4959,
+    0.5283,
+    0.2941,
+    0.3628,
+    0.654,
+    0.4949,
+    0.6258,
+    0.5945,
+    0.6389,
+    0.4234,
+    0.5444,
+    0.0534,
+    0.5821,
+    0.4716,
+    0.6766,
+    0.7113,
+    0.2241,
+    0.5072,
+    0.625,
+    0.5725,
+    0.425,
+    0.3745,
+    0.4961,
+    0.3683,
+    0.0006,
+    0.0389,
+    0.7212,
+    0.7262,
+    0.7239,
+    0.7111,
+    0.4984,
+    0.5715,
+    0.5435,
+    0.4997,
+    0.0857,
+    0.6967,
+    0.7593,
+    0.6546,
+    0.7322,
+    0.6506,
+    0.4126,
+    0.375,
+    0.2635,
+    0.0038,
+    0.6606,
+    0.6516,
+    0.3448,
+    0.5413,
+    0.2636,
+    0.1893,
+    0.6887,
+    0.5894,
+    0.5117,
+    0.4591,
+    0.3054,
+    0.262,
+    0.506,
+    0.6294,
+    0.4302,
+    0.6052,
+    0.7504,
+    0.2378,
+    0.0022,
+    0.5607,
+    0.5839,
+    0.7581,
+    0.5555,
+    0.6088,
+    0.2715,
+    0.7035,
+    0.5717,
+    0.7047,
+    0.185,
+    0.4969,
+    0.5448,
+    0.1488,
+    0.7723,
+    0.6631,
+    0.6104,
+    0.3135,
+    0.738,
+    0.6674,
+    0.4726,
+    0.5728,
+    0.5026,
+    0.5597,
+    0.3406,
+    0.3568,
+    0.6185,
+    0.5132,
+    0.1429,
+    0.5232,
+    0.1583,
+    0.2782,
+    0.6707,
+    0.512,
+    0.5155,
+    0.4807,
+    0.4777,
+    0.7146,
+    0.3968,
+    0.6824,
+    0.6194,
+    0.3088,
+    0.2189,
+    0.0426,
+    0.4362,
+    0.7157,
+    0.6128,
+    0.3315,
+    0.4858,
+    0.4407,
+    0.0011,
+    0.0073,
+    0.8039,
+    0.519,
+    0.7317,
+    0.4207,
+    0.4722,
+    0.6887,
+    0.3954,
+    0.0066,
+    0.6894,
+    0.3635,
+    0.3031,
+    0.0347,
+    0.0371,
+    0.0016,
+    0.0001,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.8771,
+    0.9761,
+    0.8782,
+    0.6378,
+    0.0043,
+    0.9951,
+    0.9642,
+    0.9244,
+    0.7885,
+    0.4938,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5705,
+    0.5048,
+    0.4458,
+    0.3468,
+    0.4004,
+    0.6608,
+    0.6104,
+    0.5935,
+    0.2864,
+    0.1912,
+    0.0017,
+    0.0
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 0.93,
+      "end": 2.81,
+      "displayText": "Now look at Part 4.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 1.01,
+          "end": 1.25,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 1.25,
+          "end": 1.65,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 1.73,
+          "end": 1.89,
+          "alternates": []
+        },
+        {
+          "text": "Part",
+          "start": 1.89,
+          "end": 2.21,
+          "alternates": []
+        },
+        {
+          "text": "4.",
+          "start": 2.21,
+          "end": 2.69,
+          "alternates": [
+            "four"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "B",
+      "isInstruction": true,
+      "start": 76.69,
+      "end": 83.018,
+      "displayText": "Now listen carefully and answer questions 31 to 40.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 76.69,
+          "end": 77.17,
+          "alternates": []
+        },
+        {
+          "text": "listen",
+          "start": 77.17,
+          "end": 78.13,
+          "alternates": []
+        },
+        {
+          "text": "carefully",
+          "start": 78.13,
+          "end": 78.61,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 78.77,
+          "end": 78.81,
+          "alternates": []
+        },
+        {
+          "text": "answer",
+          "start": 78.93,
+          "end": 79.17,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 79.17,
+          "end": 79.89,
+          "alternates": []
+        },
+        {
+          "text": "31",
+          "start": 80.391,
+          "end": 80.892,
+          "alternates": [
+            "thirty one"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 81.394,
+          "end": 81.895,
+          "alternates": []
+        },
+        {
+          "text": "40.",
+          "start": 82.396,
+          "end": 82.898,
+          "alternates": [
+            "forty"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 84.322,
+      "end": 86.026,
+      "displayText": "Good afternoon everybody.",
+      "tokens": [
+        {
+          "text": "Good",
+          "start": 84.402,
+          "end": 84.442,
+          "alternates": []
+        },
+        {
+          "text": "afternoon",
+          "start": 84.442,
+          "end": 84.903,
+          "alternates": []
+        },
+        {
+          "text": "everybody.",
+          "start": 85.404,
+          "end": 85.906,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 86.35,
+      "end": 92.33,
+      "displayText": "In this session I want to continue looking at health issues relating to the workplace.",
+      "tokens": [
+        {
+          "text": "In",
+          "start": 86.43,
+          "end": 87.41,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 87.41,
+          "end": 87.45,
+          "alternates": []
+        },
+        {
+          "text": "session",
+          "start": 88.05,
+          "end": 88.09,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 88.09,
+          "end": 88.13,
+          "alternates": []
+        },
+        {
+          "text": "want",
+          "start": 88.21,
+          "end": 88.402,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 88.594,
+          "end": 88.786,
+          "alternates": []
+        },
+        {
+          "text": "continue",
+          "start": 88.978,
+          "end": 89.17,
+          "alternates": []
+        },
+        {
+          "text": "looking",
+          "start": 89.17,
+          "end": 89.41,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 89.41,
+          "end": 89.57,
+          "alternates": []
+        },
+        {
+          "text": "health",
+          "start": 89.57,
+          "end": 89.89,
+          "alternates": []
+        },
+        {
+          "text": "issues",
+          "start": 89.89,
+          "end": 89.93,
+          "alternates": []
+        },
+        {
+          "text": "relating",
+          "start": 90.45,
+          "end": 91.41,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 91.41,
+          "end": 91.45,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 91.45,
+          "end": 91.49,
+          "alternates": []
+        },
+        {
+          "text": "workplace.",
+          "start": 91.49,
+          "end": 92.21,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 92.63,
+      "end": 99.29,
+      "displayText": "And I'd like to focus today on night shift workers and the health problems that are associated with their working hours.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 92.71,
+          "end": 92.876,
+          "alternates": []
+        },
+        {
+          "text": "I'd",
+          "start": 92.876,
+          "end": 93.042,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 93.042,
+          "end": 93.263,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 93.263,
+          "end": 93.374,
+          "alternates": []
+        },
+        {
+          "text": "focus",
+          "start": 93.374,
+          "end": 93.65,
+          "alternates": []
+        },
+        {
+          "text": "today",
+          "start": 93.65,
+          "end": 93.97,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 93.97,
+          "end": 94.01,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 94.37,
+          "end": 94.61,
+          "alternates": []
+        },
+        {
+          "text": "shift",
+          "start": 94.61,
+          "end": 94.93,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 94.93,
+          "end": 95.49,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 95.73,
+          "end": 95.81,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 95.97,
+          "end": 96.13,
+          "alternates": []
+        },
+        {
+          "text": "health",
+          "start": 96.13,
+          "end": 96.45,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 96.45,
+          "end": 97.01,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 97.01,
+          "end": 97.17,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 97.17,
+          "end": 97.25,
+          "alternates": []
+        },
+        {
+          "text": "associated",
+          "start": 97.33,
+          "end": 98.05,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 98.05,
+          "end": 98.21,
+          "alternates": []
+        },
+        {
+          "text": "their",
+          "start": 98.21,
+          "end": 98.37,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 98.37,
+          "end": 98.77,
+          "alternates": []
+        },
+        {
+          "text": "hours.",
+          "start": 98.77,
+          "end": 99.17,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 100.29,
+      "end": 107.13,
+      "displayText": "I'm sure you're all aware that there has been a huge increase in the number of workers doing regular night shifts in recent years.",
+      "tokens": [
+        {
+          "text": "I'm",
+          "start": 100.37,
+          "end": 100.53,
+          "alternates": []
+        },
+        {
+          "text": "sure",
+          "start": 100.53,
+          "end": 100.77,
+          "alternates": []
+        },
+        {
+          "text": "you're",
+          "start": 100.77,
+          "end": 100.93,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 100.93,
+          "end": 101.25,
+          "alternates": []
+        },
+        {
+          "text": "aware",
+          "start": 101.25,
+          "end": 101.65,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 101.65,
+          "end": 101.89,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 101.89,
+          "end": 101.97,
+          "alternates": []
+        },
+        {
+          "text": "has",
+          "start": 101.97,
+          "end": 102.13,
+          "alternates": []
+        },
+        {
+          "text": "been",
+          "start": 102.13,
+          "end": 102.29,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 102.29,
+          "end": 102.37,
+          "alternates": []
+        },
+        {
+          "text": "huge",
+          "start": 102.37,
+          "end": 102.85,
+          "alternates": []
+        },
+        {
+          "text": "increase",
+          "start": 102.85,
+          "end": 103.41,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 103.41,
+          "end": 103.57,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 103.57,
+          "end": 103.61,
+          "alternates": []
+        },
+        {
+          "text": "number",
+          "start": 103.61,
+          "end": 103.97,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 103.97,
+          "end": 104.05,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 104.05,
+          "end": 104.61,
+          "alternates": []
+        },
+        {
+          "text": "doing",
+          "start": 104.61,
+          "end": 105.01,
+          "alternates": []
+        },
+        {
+          "text": "regular",
+          "start": 105.01,
+          "end": 105.41,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 105.41,
+          "end": 105.73,
+          "alternates": []
+        },
+        {
+          "text": "shifts",
+          "start": 105.73,
+          "end": 106.13,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 106.13,
+          "end": 106.29,
+          "alternates": []
+        },
+        {
+          "text": "recent",
+          "start": 106.29,
+          "end": 106.61,
+          "alternates": []
+        },
+        {
+          "text": "years.",
+          "start": 106.61,
+          "end": 107.01,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 107.65,
+      "end": 113.57,
+      "displayText": "Mainly because of the number of shops and services now open 24 hours, 7 days a week.",
+      "tokens": [
+        {
+          "text": "Mainly",
+          "start": 107.73,
+          "end": 108.05,
+          "alternates": []
+        },
+        {
+          "text": "because",
+          "start": 108.05,
+          "end": 108.53,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 108.53,
+          "end": 108.61,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 108.61,
+          "end": 108.69,
+          "alternates": []
+        },
+        {
+          "text": "number",
+          "start": 108.69,
+          "end": 109.01,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 109.01,
+          "end": 109.17,
+          "alternates": []
+        },
+        {
+          "text": "shops",
+          "start": 109.17,
+          "end": 109.73,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 109.73,
+          "end": 109.81,
+          "alternates": []
+        },
+        {
+          "text": "services",
+          "start": 109.81,
+          "end": 110.53,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 110.53,
+          "end": 110.85,
+          "alternates": []
+        },
+        {
+          "text": "open",
+          "start": 110.85,
+          "end": 111.25,
+          "alternates": []
+        },
+        {
+          "text": "24",
+          "start": 111.25,
+          "end": 111.57,
+          "alternates": [
+            "twenty four"
+          ]
+        },
+        {
+          "text": "hours,",
+          "start": 111.57,
+          "end": 111.73,
+          "alternates": []
+        },
+        {
+          "text": "7",
+          "start": 112.53,
+          "end": 112.85,
+          "alternates": [
+            "seven"
+          ]
+        },
+        {
+          "text": "days",
+          "start": 112.85,
+          "end": 113.17,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 113.17,
+          "end": 113.21,
+          "alternates": []
+        },
+        {
+          "text": "week.",
+          "start": 113.21,
+          "end": 113.57,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 113.57,
+      "end": 119.69,
+      "displayText": "And we need to look more closely at the consequences of changing work and sleep patterns like this.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 113.57,
+          "end": 114.37,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 114.37,
+          "end": 114.45,
+          "alternates": []
+        },
+        {
+          "text": "need",
+          "start": 114.45,
+          "end": 114.61,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 114.69,
+          "end": 114.77,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 114.77,
+          "end": 114.93,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 114.93,
+          "end": 115.17,
+          "alternates": []
+        },
+        {
+          "text": "closely",
+          "start": 115.17,
+          "end": 115.89,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 115.89,
+          "end": 116.05,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 116.05,
+          "end": 116.09,
+          "alternates": []
+        },
+        {
+          "text": "consequences",
+          "start": 116.09,
+          "end": 117.09,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 117.09,
+          "end": 117.17,
+          "alternates": []
+        },
+        {
+          "text": "changing",
+          "start": 117.17,
+          "end": 117.89,
+          "alternates": []
+        },
+        {
+          "text": "work",
+          "start": 117.89,
+          "end": 118.13,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 118.13,
+          "end": 118.21,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 118.21,
+          "end": 118.61,
+          "alternates": []
+        },
+        {
+          "text": "patterns",
+          "start": 118.61,
+          "end": 119.01,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 119.01,
+          "end": 119.25,
+          "alternates": []
+        },
+        {
+          "text": "this.",
+          "start": 119.25,
+          "end": 119.57,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 120.51,
+      "end": 122.57,
+      "displayText": "So that's what I'd like us to do today.",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 120.59,
+          "end": 120.695,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 120.695,
+          "end": 121.01,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 121.01,
+          "end": 121.17,
+          "alternates": []
+        },
+        {
+          "text": "I'd",
+          "start": 121.17,
+          "end": 121.33,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 121.33,
+          "end": 121.57,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 121.57,
+          "end": 121.73,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 121.73,
+          "end": 121.81,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 121.81,
+          "end": 121.97,
+          "alternates": []
+        },
+        {
+          "text": "today.",
+          "start": 121.97,
+          "end": 122.45,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 123.33,
+      "end": 132.89,
+      "displayText": "Now research that has been carried out in both the US and Britain on night working suggests that it leads to a lot of health problems for the workers.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 123.41,
+          "end": 123.81,
+          "alternates": []
+        },
+        {
+          "text": "research",
+          "start": 123.81,
+          "end": 124.53,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 124.53,
+          "end": 124.61,
+          "alternates": []
+        },
+        {
+          "text": "has",
+          "start": 124.61,
+          "end": 124.77,
+          "alternates": []
+        },
+        {
+          "text": "been",
+          "start": 124.77,
+          "end": 125.01,
+          "alternates": []
+        },
+        {
+          "text": "carried",
+          "start": 125.01,
+          "end": 125.33,
+          "alternates": []
+        },
+        {
+          "text": "out",
+          "start": 125.33,
+          "end": 125.57,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 125.57,
+          "end": 125.89,
+          "alternates": []
+        },
+        {
+          "text": "both",
+          "start": 125.89,
+          "end": 126.21,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 126.21,
+          "end": 126.29,
+          "alternates": []
+        },
+        {
+          "text": "US",
+          "start": 126.53,
+          "end": 126.85,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 126.85,
+          "end": 127.09,
+          "alternates": []
+        },
+        {
+          "text": "Britain",
+          "start": 127.09,
+          "end": 127.49,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 127.81,
+          "end": 128.13,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 128.13,
+          "end": 128.29,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 128.29,
+          "end": 128.77,
+          "alternates": []
+        },
+        {
+          "text": "suggests",
+          "start": 129.09,
+          "end": 129.89,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 129.89,
+          "end": 130.05,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 130.05,
+          "end": 130.13,
+          "alternates": []
+        },
+        {
+          "text": "leads",
+          "start": 130.13,
+          "end": 130.45,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 130.53,
+          "end": 130.69,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 130.69,
+          "end": 130.73,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 130.73,
+          "end": 131.09,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 131.09,
+          "end": 131.25,
+          "alternates": []
+        },
+        {
+          "text": "health",
+          "start": 131.25,
+          "end": 131.49,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 131.49,
+          "end": 132.05,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 132.05,
+          "end": 132.13,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 132.13,
+          "end": 132.21,
+          "alternates": []
+        },
+        {
+          "text": "workers.",
+          "start": 132.21,
+          "end": 132.77,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 133.13,
+      "end": 135.61,
+      "displayText": "And they point to three main reasons for this.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 133.21,
+          "end": 133.38,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 133.38,
+          "end": 133.607,
+          "alternates": []
+        },
+        {
+          "text": "point",
+          "start": 133.607,
+          "end": 133.89,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 133.89,
+          "end": 133.93,
+          "alternates": []
+        },
+        {
+          "text": "three",
+          "start": 133.93,
+          "end": 134.29,
+          "alternates": []
+        },
+        {
+          "text": "main",
+          "start": 134.29,
+          "end": 134.61,
+          "alternates": []
+        },
+        {
+          "text": "reasons",
+          "start": 134.61,
+          "end": 135.01,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 135.01,
+          "end": 135.17,
+          "alternates": []
+        },
+        {
+          "text": "this.",
+          "start": 135.17,
+          "end": 135.49,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 136.45,
+      "end": 139.59,
+      "displayText": "The first one is what they call the internal clock.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 136.53,
+          "end": 136.57,
+          "alternates": []
+        },
+        {
+          "text": "first",
+          "start": 136.57,
+          "end": 136.85,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 136.85,
+          "end": 137.17,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 137.17,
+          "end": 137.41,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 137.41,
+          "end": 137.57,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 137.57,
+          "end": 137.73,
+          "alternates": []
+        },
+        {
+          "text": "call",
+          "start": 137.73,
+          "end": 138.13,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 138.13,
+          "end": 138.29,
+          "alternates": []
+        },
+        {
+          "text": "internal",
+          "start": 138.37,
+          "end": 139.01,
+          "alternates": []
+        },
+        {
+          "text": "clock.",
+          "start": 139.01,
+          "end": 139.57,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 139.57,
+      "end": 143.53,
+      "displayText": "And this is a basic sort of program in our brains.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 139.59,
+          "end": 140.45,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 140.45,
+          "end": 140.61,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 140.61,
+          "end": 140.69,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 140.69,
+          "end": 140.77,
+          "alternates": []
+        },
+        {
+          "text": "basic",
+          "start": 140.77,
+          "end": 141.33,
+          "alternates": []
+        },
+        {
+          "text": "sort",
+          "start": 141.33,
+          "end": 141.57,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 141.57,
+          "end": 141.73,
+          "alternates": []
+        },
+        {
+          "text": "program",
+          "start": 141.81,
+          "end": 142.53,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 142.53,
+          "end": 142.61,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 142.61,
+          "end": 142.69,
+          "alternates": []
+        },
+        {
+          "text": "brains.",
+          "start": 142.69,
+          "end": 143.41,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 143.91,
+      "end": 152.81,
+      "displayText": "This tells us that at certain times we should feel hungry, at other times we should be awake, at other times we should be asleep and so on.",
+      "tokens": [
+        {
+          "text": "This",
+          "start": 143.99,
+          "end": 144.21,
+          "alternates": []
+        },
+        {
+          "text": "tells",
+          "start": 144.21,
+          "end": 144.61,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 144.61,
+          "end": 144.85,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 144.85,
+          "end": 145.01,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 145.01,
+          "end": 145.17,
+          "alternates": []
+        },
+        {
+          "text": "certain",
+          "start": 145.17,
+          "end": 145.57,
+          "alternates": []
+        },
+        {
+          "text": "times",
+          "start": 145.57,
+          "end": 146.13,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 146.13,
+          "end": 146.29,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 146.29,
+          "end": 146.45,
+          "alternates": []
+        },
+        {
+          "text": "feel",
+          "start": 146.45,
+          "end": 146.69,
+          "alternates": []
+        },
+        {
+          "text": "hungry,",
+          "start": 146.69,
+          "end": 147.25,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 147.65,
+          "end": 147.81,
+          "alternates": []
+        },
+        {
+          "text": "other",
+          "start": 147.81,
+          "end": 147.97,
+          "alternates": []
+        },
+        {
+          "text": "times",
+          "start": 147.97,
+          "end": 148.61,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 148.61,
+          "end": 148.85,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 148.85,
+          "end": 149.09,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 149.09,
+          "end": 149.25,
+          "alternates": []
+        },
+        {
+          "text": "awake,",
+          "start": 149.25,
+          "end": 149.73,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 150.05,
+          "end": 150.13,
+          "alternates": []
+        },
+        {
+          "text": "other",
+          "start": 150.13,
+          "end": 150.29,
+          "alternates": []
+        },
+        {
+          "text": "times",
+          "start": 150.29,
+          "end": 150.93,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 151.01,
+          "end": 151.17,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 151.17,
+          "end": 151.41,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 151.41,
+          "end": 151.49,
+          "alternates": []
+        },
+        {
+          "text": "asleep",
+          "start": 151.49,
+          "end": 151.97,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 152.05,
+          "end": 152.13,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 152.13,
+          "end": 152.37,
+          "alternates": []
+        },
+        {
+          "text": "on.",
+          "start": 152.37,
+          "end": 152.69,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 153.19,
+      "end": 165.89,
+      "displayText": "And it seems to be generally accepted by all the experts in the field that this clock is linked to not just our behavioral habits, but to cycles of light and dark.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 153.27,
+          "end": 153.456,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 153.456,
+          "end": 153.58,
+          "alternates": []
+        },
+        {
+          "text": "seems",
+          "start": 153.58,
+          "end": 153.89,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 153.89,
+          "end": 153.93,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 153.93,
+          "end": 154.13,
+          "alternates": []
+        },
+        {
+          "text": "generally",
+          "start": 154.13,
+          "end": 154.77,
+          "alternates": []
+        },
+        {
+          "text": "accepted",
+          "start": 154.77,
+          "end": 155.49,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 155.49,
+          "end": 155.65,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 155.65,
+          "end": 155.97,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 155.97,
+          "end": 156.13,
+          "alternates": []
+        },
+        {
+          "text": "experts",
+          "start": 156.13,
+          "end": 156.61,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 156.61,
+          "end": 156.69,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 156.69,
+          "end": 156.77,
+          "alternates": []
+        },
+        {
+          "text": "field",
+          "start": 156.77,
+          "end": 157.25,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 157.25,
+          "end": 157.33,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 157.33,
+          "end": 157.49,
+          "alternates": []
+        },
+        {
+          "text": "clock",
+          "start": 157.49,
+          "end": 158.05,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 158.45,
+          "end": 158.85,
+          "alternates": []
+        },
+        {
+          "text": "linked",
+          "start": 158.85,
+          "end": 159.17,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 159.25,
+          "end": 159.57,
+          "alternates": []
+        },
+        {
+          "text": "not",
+          "start": 159.57,
+          "end": 160.93,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 160.93,
+          "end": 161.33,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 161.33,
+          "end": 161.49,
+          "alternates": []
+        },
+        {
+          "text": "behavioral",
+          "start": 161.49,
+          "end": 162.53,
+          "alternates": []
+        },
+        {
+          "text": "habits,",
+          "start": 162.53,
+          "end": 163.09,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 163.49,
+          "end": 163.81,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 163.81,
+          "end": 163.97,
+          "alternates": []
+        },
+        {
+          "text": "cycles",
+          "start": 163.97,
+          "end": 164.61,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 164.61,
+          "end": 164.93,
+          "alternates": []
+        },
+        {
+          "text": "light",
+          "start": 164.93,
+          "end": 165.33,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 165.33,
+          "end": 165.49,
+          "alternates": []
+        },
+        {
+          "text": "dark.",
+          "start": 165.49,
+          "end": 165.89,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 165.85,
+      "end": 170.45,
+      "displayText": "And that means that we're programmed to be awake when it's light, i.e",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 165.85,
+          "end": 166.93,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 166.93,
+          "end": 167.09,
+          "alternates": []
+        },
+        {
+          "text": "means",
+          "start": 167.09,
+          "end": 167.134,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 167.134,
+          "end": 167.174,
+          "alternates": []
+        },
+        {
+          "text": "we're",
+          "start": 167.174,
+          "end": 167.25,
+          "alternates": []
+        },
+        {
+          "text": "programmed",
+          "start": 167.25,
+          "end": 167.81,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 167.89,
+          "end": 167.93,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 167.93,
+          "end": 168.13,
+          "alternates": []
+        },
+        {
+          "text": "awake",
+          "start": 168.13,
+          "end": 168.77,
+          "alternates": []
+        },
+        {
+          "text": "when",
+          "start": 168.85,
+          "end": 169.09,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 169.09,
+          "end": 169.25,
+          "alternates": []
+        },
+        {
+          "text": "light,",
+          "start": 169.25,
+          "end": 169.73,
+          "alternates": []
+        },
+        {
+          "text": "i.e",
+          "start": 170.05,
+          "end": 170.45,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 170.45,
+      "end": 173.45,
+      "displayText": "during the day, and to sleep when it's dark.",
+      "tokens": [
+        {
+          "text": "during",
+          "start": 170.45,
+          "end": 170.77,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 170.77,
+          "end": 170.85,
+          "alternates": []
+        },
+        {
+          "text": "day,",
+          "start": 170.85,
+          "end": 171.33,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 171.81,
+          "end": 172.05,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 172.05,
+          "end": 172.13,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 172.13,
+          "end": 172.53,
+          "alternates": []
+        },
+        {
+          "text": "when",
+          "start": 172.53,
+          "end": 172.69,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 172.69,
+          "end": 172.85,
+          "alternates": []
+        },
+        {
+          "text": "dark.",
+          "start": 172.85,
+          "end": 173.33,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 174.09,
+      "end": 181.45,
+      "displayText": "The second thing is that night workers are continually fighting against what is termed a sleep debt.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 174.17,
+          "end": 174.21,
+          "alternates": []
+        },
+        {
+          "text": "second",
+          "start": 174.21,
+          "end": 174.69,
+          "alternates": []
+        },
+        {
+          "text": "thing",
+          "start": 174.69,
+          "end": 175.25,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 175.25,
+          "end": 175.81,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 175.81,
+          "end": 176.13,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 176.21,
+          "end": 176.53,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 176.53,
+          "end": 177.09,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 177.09,
+          "end": 177.33,
+          "alternates": []
+        },
+        {
+          "text": "continually",
+          "start": 177.33,
+          "end": 178.21,
+          "alternates": []
+        },
+        {
+          "text": "fighting",
+          "start": 178.21,
+          "end": 178.77,
+          "alternates": []
+        },
+        {
+          "text": "against",
+          "start": 178.77,
+          "end": 179.25,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 179.57,
+          "end": 179.73,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 179.73,
+          "end": 179.89,
+          "alternates": []
+        },
+        {
+          "text": "termed",
+          "start": 179.89,
+          "end": 180.29,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 180.37,
+          "end": 180.45,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 180.45,
+          "end": 180.93,
+          "alternates": []
+        },
+        {
+          "text": "debt.",
+          "start": 181.01,
+          "end": 181.33,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 182.21,
+      "end": 191.11,
+      "displayText": "And by this the researchers mean that it's just practically impossible for them to get a sufficient amount of sleep in daylight hours.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 182.29,
+          "end": 182.33,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 182.45,
+          "end": 182.49,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 182.61,
+          "end": 183.01,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 183.01,
+          "end": 183.09,
+          "alternates": []
+        },
+        {
+          "text": "researchers",
+          "start": 183.09,
+          "end": 183.73,
+          "alternates": []
+        },
+        {
+          "text": "mean",
+          "start": 183.73,
+          "end": 184.05,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 184.05,
+          "end": 184.29,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 184.29,
+          "end": 184.77,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 185.25,
+          "end": 185.73,
+          "alternates": []
+        },
+        {
+          "text": "practically",
+          "start": 186.21,
+          "end": 186.69,
+          "alternates": []
+        },
+        {
+          "text": "impossible",
+          "start": 186.69,
+          "end": 187.49,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 187.49,
+          "end": 187.81,
+          "alternates": []
+        },
+        {
+          "text": "them",
+          "start": 187.81,
+          "end": 188.05,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 188.21,
+          "end": 188.25,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 188.25,
+          "end": 188.37,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 188.37,
+          "end": 188.45,
+          "alternates": []
+        },
+        {
+          "text": "sufficient",
+          "start": 188.45,
+          "end": 188.93,
+          "alternates": []
+        },
+        {
+          "text": "amount",
+          "start": 188.93,
+          "end": 189.25,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 189.25,
+          "end": 189.33,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 189.33,
+          "end": 189.73,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 189.97,
+          "end": 190.21,
+          "alternates": []
+        },
+        {
+          "text": "daylight",
+          "start": 190.21,
+          "end": 190.69,
+          "alternates": []
+        },
+        {
+          "text": "hours.",
+          "start": 190.69,
+          "end": 191.09,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 191.09,
+      "end": 200.33,
+      "displayText": "In fact, studies suggest that on average night workers only get between five and six hours of sleep rather than the eight they need.",
+      "tokens": [
+        {
+          "text": "In",
+          "start": 191.11,
+          "end": 191.557,
+          "alternates": []
+        },
+        {
+          "text": "fact,",
+          "start": 191.557,
+          "end": 192.45,
+          "alternates": []
+        },
+        {
+          "text": "studies",
+          "start": 192.45,
+          "end": 192.93,
+          "alternates": []
+        },
+        {
+          "text": "suggest",
+          "start": 192.93,
+          "end": 193.49,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 193.49,
+          "end": 193.53,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 193.53,
+          "end": 193.65,
+          "alternates": []
+        },
+        {
+          "text": "average",
+          "start": 193.65,
+          "end": 194.29,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 194.29,
+          "end": 194.53,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 194.53,
+          "end": 195.09,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 195.09,
+          "end": 195.33,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 195.33,
+          "end": 195.65,
+          "alternates": []
+        },
+        {
+          "text": "between",
+          "start": 195.65,
+          "end": 196.29,
+          "alternates": []
+        },
+        {
+          "text": "five",
+          "start": 196.29,
+          "end": 196.77,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 196.77,
+          "end": 196.85,
+          "alternates": []
+        },
+        {
+          "text": "six",
+          "start": 196.85,
+          "end": 197.17,
+          "alternates": []
+        },
+        {
+          "text": "hours",
+          "start": 197.17,
+          "end": 197.49,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 197.49,
+          "end": 197.57,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 197.57,
+          "end": 197.97,
+          "alternates": []
+        },
+        {
+          "text": "rather",
+          "start": 198.45,
+          "end": 198.77,
+          "alternates": []
+        },
+        {
+          "text": "than",
+          "start": 198.77,
+          "end": 199.01,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 199.01,
+          "end": 199.17,
+          "alternates": []
+        },
+        {
+          "text": "eight",
+          "start": 199.17,
+          "end": 199.49,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 199.49,
+          "end": 199.65,
+          "alternates": []
+        },
+        {
+          "text": "need.",
+          "start": 199.65,
+          "end": 200.21,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 201.17,
+      "end": 207.45,
+      "displayText": "And the effects of not getting enough sleep can also lead to all sorts of problems, and we'll talk about those in a minute.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 201.25,
+          "end": 201.33,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 201.33,
+          "end": 201.49,
+          "alternates": []
+        },
+        {
+          "text": "effects",
+          "start": 201.49,
+          "end": 201.89,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 201.89,
+          "end": 201.97,
+          "alternates": []
+        },
+        {
+          "text": "not",
+          "start": 201.97,
+          "end": 202.29,
+          "alternates": []
+        },
+        {
+          "text": "getting",
+          "start": 202.29,
+          "end": 202.53,
+          "alternates": []
+        },
+        {
+          "text": "enough",
+          "start": 202.53,
+          "end": 202.77,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 202.77,
+          "end": 203.25,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 203.25,
+          "end": 203.33,
+          "alternates": []
+        },
+        {
+          "text": "also",
+          "start": 203.33,
+          "end": 203.65,
+          "alternates": []
+        },
+        {
+          "text": "lead",
+          "start": 203.73,
+          "end": 203.97,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 203.97,
+          "end": 204.13,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 204.13,
+          "end": 204.37,
+          "alternates": []
+        },
+        {
+          "text": "sorts",
+          "start": 204.37,
+          "end": 204.69,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 204.69,
+          "end": 204.77,
+          "alternates": []
+        },
+        {
+          "text": "problems,",
+          "start": 204.77,
+          "end": 205.33,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 205.65,
+          "end": 206.05,
+          "alternates": []
+        },
+        {
+          "text": "we'll",
+          "start": 206.05,
+          "end": 206.21,
+          "alternates": []
+        },
+        {
+          "text": "talk",
+          "start": 206.21,
+          "end": 206.45,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 206.45,
+          "end": 206.69,
+          "alternates": []
+        },
+        {
+          "text": "those",
+          "start": 206.69,
+          "end": 206.85,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 206.85,
+          "end": 206.93,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 206.93,
+          "end": 207.01,
+          "alternates": []
+        },
+        {
+          "text": "minute.",
+          "start": 207.01,
+          "end": 207.33,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 208.47,
+      "end": 213.95,
+      "displayText": "The third cause of these problems is the unsocial hours that night workers have to keep.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 208.55,
+          "end": 208.63,
+          "alternates": []
+        },
+        {
+          "text": "third",
+          "start": 208.63,
+          "end": 208.95,
+          "alternates": []
+        },
+        {
+          "text": "cause",
+          "start": 208.95,
+          "end": 209.35,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 209.35,
+          "end": 209.51,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 209.51,
+          "end": 209.75,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 209.75,
+          "end": 210.55,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 210.63,
+          "end": 210.95,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 210.95,
+          "end": 211.11,
+          "alternates": []
+        },
+        {
+          "text": "unsocial",
+          "start": 211.11,
+          "end": 211.83,
+          "alternates": []
+        },
+        {
+          "text": "hours",
+          "start": 211.91,
+          "end": 212.31,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 212.39,
+          "end": 212.47,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 212.47,
+          "end": 212.71,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 212.71,
+          "end": 213.11,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 213.19,
+          "end": 213.27,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 213.35,
+          "end": 213.43,
+          "alternates": []
+        },
+        {
+          "text": "keep.",
+          "start": 213.43,
+          "end": 213.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 214.45,
+      "end": 220.27,
+      "displayText": "The fact that they are working when their families, their friends are sleeping, and vice versa.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 214.53,
+          "end": 214.744,
+          "alternates": []
+        },
+        {
+          "text": "fact",
+          "start": 214.744,
+          "end": 215.03,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 215.03,
+          "end": 215.07,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 215.07,
+          "end": 215.19,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 215.19,
+          "end": 215.27,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 215.27,
+          "end": 215.83,
+          "alternates": []
+        },
+        {
+          "text": "when",
+          "start": 215.83,
+          "end": 215.99,
+          "alternates": []
+        },
+        {
+          "text": "their",
+          "start": 215.99,
+          "end": 216.15,
+          "alternates": []
+        },
+        {
+          "text": "families,",
+          "start": 216.15,
+          "end": 217.11,
+          "alternates": []
+        },
+        {
+          "text": "their",
+          "start": 217.11,
+          "end": 217.27,
+          "alternates": []
+        },
+        {
+          "text": "friends",
+          "start": 217.27,
+          "end": 217.99,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 217.99,
+          "end": 218.15,
+          "alternates": []
+        },
+        {
+          "text": "sleeping,",
+          "start": 218.15,
+          "end": 218.87,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 219.11,
+          "end": 219.43,
+          "alternates": []
+        },
+        {
+          "text": "vice",
+          "start": 219.43,
+          "end": 219.67,
+          "alternates": []
+        },
+        {
+          "text": "versa.",
+          "start": 219.67,
+          "end": 220.15,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 220.85,
+      "end": 226.43,
+      "displayText": "And that kind of dislocation from their social group can be very damaging.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 220.93,
+          "end": 221.11,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 221.11,
+          "end": 221.15,
+          "alternates": []
+        },
+        {
+          "text": "kind",
+          "start": 221.15,
+          "end": 221.67,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 221.99,
+          "end": 222.23,
+          "alternates": []
+        },
+        {
+          "text": "dislocation",
+          "start": 222.23,
+          "end": 223.75,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 224.15,
+          "end": 224.39,
+          "alternates": []
+        },
+        {
+          "text": "their",
+          "start": 224.39,
+          "end": 224.47,
+          "alternates": []
+        },
+        {
+          "text": "social",
+          "start": 224.47,
+          "end": 224.95,
+          "alternates": []
+        },
+        {
+          "text": "group",
+          "start": 224.95,
+          "end": 225.27,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 225.27,
+          "end": 225.43,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 225.43,
+          "end": 225.51,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 225.51,
+          "end": 225.75,
+          "alternates": []
+        },
+        {
+          "text": "damaging.",
+          "start": 225.75,
+          "end": 226.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 231.59,
+      "end": 235.19,
+      "displayText": "Okay, so let's take a closer look at some of these effects.",
+      "tokens": [
+        {
+          "text": "Okay,",
+          "start": 231.67,
+          "end": 232.07,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 232.55,
+          "end": 232.95,
+          "alternates": []
+        },
+        {
+          "text": "let's",
+          "start": 232.95,
+          "end": 233.19,
+          "alternates": []
+        },
+        {
+          "text": "take",
+          "start": 233.19,
+          "end": 233.43,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 233.43,
+          "end": 233.47,
+          "alternates": []
+        },
+        {
+          "text": "closer",
+          "start": 233.47,
+          "end": 233.83,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 233.83,
+          "end": 234.07,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 234.07,
+          "end": 234.15,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 234.15,
+          "end": 234.39,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 234.39,
+          "end": 234.47,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 234.47,
+          "end": 234.63,
+          "alternates": []
+        },
+        {
+          "text": "effects.",
+          "start": 234.63,
+          "end": 235.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 235.13,
+      "end": 242.81,
+      "displayText": "And if we have a look at the physical effects first, we can see that studies on long-term shift workers",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 235.13,
+          "end": 236.39,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 236.39,
+          "end": 236.79,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 236.87,
+          "end": 237.27,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 237.27,
+          "end": 237.43,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 237.43,
+          "end": 237.51,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 237.51,
+          "end": 237.75,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 237.75,
+          "end": 237.83,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 237.83,
+          "end": 237.91,
+          "alternates": []
+        },
+        {
+          "text": "physical",
+          "start": 237.91,
+          "end": 238.55,
+          "alternates": []
+        },
+        {
+          "text": "effects",
+          "start": 238.55,
+          "end": 238.87,
+          "alternates": []
+        },
+        {
+          "text": "first,",
+          "start": 238.87,
+          "end": 239.43,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 239.91,
+          "end": 240.15,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 240.15,
+          "end": 240.31,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 240.31,
+          "end": 240.55,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 240.55,
+          "end": 240.71,
+          "alternates": []
+        },
+        {
+          "text": "studies",
+          "start": 240.71,
+          "end": 241.19,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 241.19,
+          "end": 241.35,
+          "alternates": []
+        },
+        {
+          "text": "long-term",
+          "start": 241.35,
+          "end": 241.91,
+          "alternates": []
+        },
+        {
+          "text": "shift",
+          "start": 241.91,
+          "end": 242.23,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 242.23,
+          "end": 242.71,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 242.73,
+      "end": 247.23,
+      "displayText": "found that they were much more likely to get heart problems than day workers.",
+      "tokens": [
+        {
+          "text": "found",
+          "start": 242.81,
+          "end": 243.141,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 243.141,
+          "end": 243.405,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 243.405,
+          "end": 243.67,
+          "alternates": []
+        },
+        {
+          "text": "were",
+          "start": 243.67,
+          "end": 243.83,
+          "alternates": []
+        },
+        {
+          "text": "much",
+          "start": 243.83,
+          "end": 244.23,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 244.23,
+          "end": 244.31,
+          "alternates": []
+        },
+        {
+          "text": "likely",
+          "start": 244.31,
+          "end": 244.71,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 244.79,
+          "end": 244.87,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 244.87,
+          "end": 245.03,
+          "alternates": []
+        },
+        {
+          "text": "heart",
+          "start": 245.27,
+          "end": 245.43,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 245.43,
+          "end": 246.07,
+          "alternates": []
+        },
+        {
+          "text": "than",
+          "start": 246.07,
+          "end": 246.39,
+          "alternates": []
+        },
+        {
+          "text": "day",
+          "start": 246.39,
+          "end": 246.63,
+          "alternates": []
+        },
+        {
+          "text": "workers.",
+          "start": 246.63,
+          "end": 247.11,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 247.59,
+      "end": 252.67,
+      "displayText": "In addition, there seems to be a very high incidence of stomach problems.",
+      "tokens": [
+        {
+          "text": "In",
+          "start": 247.67,
+          "end": 247.91,
+          "alternates": []
+        },
+        {
+          "text": "addition,",
+          "start": 247.91,
+          "end": 248.87,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 248.87,
+          "end": 249.11,
+          "alternates": []
+        },
+        {
+          "text": "seems",
+          "start": 249.11,
+          "end": 249.43,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 249.43,
+          "end": 249.51,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 249.51,
+          "end": 249.83,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 249.83,
+          "end": 249.99,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 250.07,
+          "end": 250.39,
+          "alternates": []
+        },
+        {
+          "text": "high",
+          "start": 250.39,
+          "end": 250.71,
+          "alternates": []
+        },
+        {
+          "text": "incidence",
+          "start": 250.71,
+          "end": 251.27,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 251.27,
+          "end": 251.43,
+          "alternates": []
+        },
+        {
+          "text": "stomach",
+          "start": 251.43,
+          "end": 251.91,
+          "alternates": []
+        },
+        {
+          "text": "problems.",
+          "start": 251.91,
+          "end": 252.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 252.59,
+      "end": 255.79,
+      "displayText": "For example, ulcers among night shift workers.",
+      "tokens": [
+        {
+          "text": "For",
+          "start": 252.67,
+          "end": 252.994,
+          "alternates": []
+        },
+        {
+          "text": "example,",
+          "start": 252.994,
+          "end": 253.75,
+          "alternates": []
+        },
+        {
+          "text": "ulcers",
+          "start": 253.75,
+          "end": 254.31,
+          "alternates": []
+        },
+        {
+          "text": "among",
+          "start": 254.31,
+          "end": 254.71,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 254.71,
+          "end": 254.95,
+          "alternates": []
+        },
+        {
+          "text": "shift",
+          "start": 254.95,
+          "end": 255.19,
+          "alternates": []
+        },
+        {
+          "text": "workers.",
+          "start": 255.19,
+          "end": 255.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 256.13,
+      "end": 261.87,
+      "displayText": "And although this may be partly due to the wrong sort of diet, you know, snacking on fast food,",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 256.21,
+          "end": 256.434,
+          "alternates": []
+        },
+        {
+          "text": "although",
+          "start": 256.434,
+          "end": 257.03,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 257.03,
+          "end": 257.27,
+          "alternates": []
+        },
+        {
+          "text": "may",
+          "start": 257.27,
+          "end": 257.43,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 257.43,
+          "end": 257.51,
+          "alternates": []
+        },
+        {
+          "text": "partly",
+          "start": 257.51,
+          "end": 257.91,
+          "alternates": []
+        },
+        {
+          "text": "due",
+          "start": 257.91,
+          "end": 258.15,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 258.15,
+          "end": 258.23,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 258.23,
+          "end": 258.31,
+          "alternates": []
+        },
+        {
+          "text": "wrong",
+          "start": 258.31,
+          "end": 258.63,
+          "alternates": []
+        },
+        {
+          "text": "sort",
+          "start": 258.63,
+          "end": 258.87,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 258.87,
+          "end": 259.03,
+          "alternates": []
+        },
+        {
+          "text": "diet,",
+          "start": 259.03,
+          "end": 259.43,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 259.59,
+          "end": 259.83,
+          "alternates": []
+        },
+        {
+          "text": "know,",
+          "start": 259.83,
+          "end": 260.15,
+          "alternates": []
+        },
+        {
+          "text": "snacking",
+          "start": 260.23,
+          "end": 260.79,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 260.79,
+          "end": 260.95,
+          "alternates": []
+        },
+        {
+          "text": "fast",
+          "start": 260.95,
+          "end": 261.35,
+          "alternates": []
+        },
+        {
+          "text": "food,",
+          "start": 261.35,
+          "end": 261.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 261.79,
+      "end": 266.11,
+      "displayText": "it can't be just explained by eating habits.",
+      "tokens": [
+        {
+          "text": "it",
+          "start": 261.87,
+          "end": 263.19,
+          "alternates": []
+        },
+        {
+          "text": "can't",
+          "start": 263.19,
+          "end": 263.51,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 263.51,
+          "end": 263.99,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 263.99,
+          "end": 264.31,
+          "alternates": []
+        },
+        {
+          "text": "explained",
+          "start": 264.31,
+          "end": 265.03,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 265.03,
+          "end": 265.27,
+          "alternates": []
+        },
+        {
+          "text": "eating",
+          "start": 265.27,
+          "end": 265.59,
+          "alternates": []
+        },
+        {
+          "text": "habits.",
+          "start": 265.59,
+          "end": 265.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 266.75,
+      "end": 273.27,
+      "displayText": "And finally, there is evidence to suggest that night shift workers also get ill more frequently",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 266.83,
+          "end": 267.03,
+          "alternates": []
+        },
+        {
+          "text": "finally,",
+          "start": 267.03,
+          "end": 267.51,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 267.83,
+          "end": 268.23,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 268.23,
+          "end": 268.39,
+          "alternates": []
+        },
+        {
+          "text": "evidence",
+          "start": 268.39,
+          "end": 268.79,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 268.87,
+          "end": 268.95,
+          "alternates": []
+        },
+        {
+          "text": "suggest",
+          "start": 268.95,
+          "end": 269.43,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 269.43,
+          "end": 269.59,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 269.59,
+          "end": 269.99,
+          "alternates": []
+        },
+        {
+          "text": "shift",
+          "start": 269.99,
+          "end": 270.23,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 270.23,
+          "end": 270.79,
+          "alternates": []
+        },
+        {
+          "text": "also",
+          "start": 271.11,
+          "end": 271.59,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 271.59,
+          "end": 271.83,
+          "alternates": []
+        },
+        {
+          "text": "ill",
+          "start": 271.99,
+          "end": 272.23,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 272.23,
+          "end": 272.55,
+          "alternates": []
+        },
+        {
+          "text": "frequently",
+          "start": 272.55,
+          "end": 273.27,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 273.19,
+      "end": 276.43,
+      "displayText": "with minor problems like colds and infections.",
+      "tokens": [
+        {
+          "text": "with",
+          "start": 273.19,
+          "end": 273.529,
+          "alternates": []
+        },
+        {
+          "text": "minor",
+          "start": 273.529,
+          "end": 273.952,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 273.952,
+          "end": 274.63,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 274.63,
+          "end": 274.87,
+          "alternates": []
+        },
+        {
+          "text": "colds",
+          "start": 274.95,
+          "end": 275.43,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 275.43,
+          "end": 275.59,
+          "alternates": []
+        },
+        {
+          "text": "infections.",
+          "start": 275.59,
+          "end": 276.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 277.01,
+      "end": 281.87,
+      "displayText": "The frequency of these illnesses is much higher than among day workers.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 277.09,
+          "end": 277.19,
+          "alternates": []
+        },
+        {
+          "text": "frequency",
+          "start": 277.19,
+          "end": 277.99,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 277.99,
+          "end": 278.15,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 278.15,
+          "end": 278.55,
+          "alternates": []
+        },
+        {
+          "text": "illnesses",
+          "start": 278.55,
+          "end": 279.27,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 279.67,
+          "end": 279.91,
+          "alternates": []
+        },
+        {
+          "text": "much",
+          "start": 279.91,
+          "end": 280.23,
+          "alternates": []
+        },
+        {
+          "text": "higher",
+          "start": 280.23,
+          "end": 280.55,
+          "alternates": []
+        },
+        {
+          "text": "than",
+          "start": 280.55,
+          "end": 280.71,
+          "alternates": []
+        },
+        {
+          "text": "among",
+          "start": 280.71,
+          "end": 281.11,
+          "alternates": []
+        },
+        {
+          "text": "day",
+          "start": 281.11,
+          "end": 281.27,
+          "alternates": []
+        },
+        {
+          "text": "workers.",
+          "start": 281.27,
+          "end": 281.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 282.09,
+      "end": 286.83,
+      "displayText": "And this indicates that night working can damage immunity to illness.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 282.17,
+          "end": 282.421,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 282.421,
+          "end": 282.756,
+          "alternates": []
+        },
+        {
+          "text": "indicates",
+          "start": 282.756,
+          "end": 283.51,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 283.51,
+          "end": 283.75,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 283.75,
+          "end": 284.15,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 284.15,
+          "end": 284.63,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 284.63,
+          "end": 284.95,
+          "alternates": []
+        },
+        {
+          "text": "damage",
+          "start": 284.95,
+          "end": 285.43,
+          "alternates": []
+        },
+        {
+          "text": "immunity",
+          "start": 285.51,
+          "end": 286.07,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 286.15,
+          "end": 286.23,
+          "alternates": []
+        },
+        {
+          "text": "illness.",
+          "start": 286.23,
+          "end": 286.71,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 287.21,
+      "end": 291.15,
+      "displayText": "And of course, this leads to a lot of absence from work, too.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 287.29,
+          "end": 287.518,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 287.518,
+          "end": 287.67,
+          "alternates": []
+        },
+        {
+          "text": "course,",
+          "start": 287.67,
+          "end": 288.15,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 288.47,
+          "end": 288.71,
+          "alternates": []
+        },
+        {
+          "text": "leads",
+          "start": 288.71,
+          "end": 289.11,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 289.19,
+          "end": 289.27,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 289.27,
+          "end": 289.31,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 289.31,
+          "end": 289.59,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 289.59,
+          "end": 289.67,
+          "alternates": []
+        },
+        {
+          "text": "absence",
+          "start": 289.75,
+          "end": 290.23,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 290.23,
+          "end": 290.47,
+          "alternates": []
+        },
+        {
+          "text": "work,",
+          "start": 290.47,
+          "end": 290.63,
+          "alternates": []
+        },
+        {
+          "text": "too.",
+          "start": 290.71,
+          "end": 291.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 291.99,
+      "end": 296.11,
+      "displayText": "However, although the physical impact of working nights can be severe,",
+      "tokens": [
+        {
+          "text": "However,",
+          "start": 292.07,
+          "end": 292.47,
+          "alternates": []
+        },
+        {
+          "text": "although",
+          "start": 292.95,
+          "end": 293.27,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 293.27,
+          "end": 293.35,
+          "alternates": []
+        },
+        {
+          "text": "physical",
+          "start": 293.35,
+          "end": 293.83,
+          "alternates": []
+        },
+        {
+          "text": "impact",
+          "start": 293.83,
+          "end": 294.23,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 294.31,
+          "end": 294.35,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 294.39,
+          "end": 294.71,
+          "alternates": []
+        },
+        {
+          "text": "nights",
+          "start": 294.71,
+          "end": 295.03,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 295.03,
+          "end": 295.19,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 295.19,
+          "end": 295.35,
+          "alternates": []
+        },
+        {
+          "text": "severe,",
+          "start": 295.35,
+          "end": 295.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 296.77,
+      "end": 300.03,
+      "displayText": "perhaps the real problems are psychological ones.",
+      "tokens": [
+        {
+          "text": "perhaps",
+          "start": 296.85,
+          "end": 297.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 297.03,
+          "end": 297.19,
+          "alternates": []
+        },
+        {
+          "text": "real",
+          "start": 297.19,
+          "end": 297.51,
+          "alternates": []
+        },
+        {
+          "text": "problems",
+          "start": 297.51,
+          "end": 298.23,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 298.23,
+          "end": 298.55,
+          "alternates": []
+        },
+        {
+          "text": "psychological",
+          "start": 298.55,
+          "end": 299.43,
+          "alternates": []
+        },
+        {
+          "text": "ones.",
+          "start": 299.43,
+          "end": 299.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 300.87,
+      "end": 303.55,
+      "displayText": "And the most common problem is depression.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 300.95,
+          "end": 301.19,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 301.19,
+          "end": 301.23,
+          "alternates": []
+        },
+        {
+          "text": "most",
+          "start": 301.23,
+          "end": 301.51,
+          "alternates": []
+        },
+        {
+          "text": "common",
+          "start": 301.51,
+          "end": 301.83,
+          "alternates": []
+        },
+        {
+          "text": "problem",
+          "start": 301.83,
+          "end": 302.39,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 302.55,
+          "end": 302.79,
+          "alternates": []
+        },
+        {
+          "text": "depression.",
+          "start": 302.79,
+          "end": 303.43,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 304.01,
+      "end": 308.83,
+      "displayText": "This seems to be the inevitable result of the constant feeling of tiredness",
+      "tokens": [
+        {
+          "text": "This",
+          "start": 304.09,
+          "end": 304.31,
+          "alternates": []
+        },
+        {
+          "text": "seems",
+          "start": 304.31,
+          "end": 304.71,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 304.71,
+          "end": 304.79,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 304.79,
+          "end": 304.95,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 304.95,
+          "end": 305.11,
+          "alternates": []
+        },
+        {
+          "text": "inevitable",
+          "start": 305.11,
+          "end": 305.59,
+          "alternates": []
+        },
+        {
+          "text": "result",
+          "start": 305.59,
+          "end": 306.23,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 306.31,
+          "end": 306.55,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 306.55,
+          "end": 306.63,
+          "alternates": []
+        },
+        {
+          "text": "constant",
+          "start": 306.63,
+          "end": 307.27,
+          "alternates": []
+        },
+        {
+          "text": "feeling",
+          "start": 307.27,
+          "end": 307.75,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 307.75,
+          "end": 307.91,
+          "alternates": []
+        },
+        {
+          "text": "tiredness",
+          "start": 307.99,
+          "end": 308.71,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 308.95,
+      "end": 312.67,
+      "displayText": "and a lack of energy that night workers universally complain of.",
+      "tokens": [
+        {
+          "text": "and",
+          "start": 309.03,
+          "end": 309.19,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 309.19,
+          "end": 309.23,
+          "alternates": []
+        },
+        {
+          "text": "lack",
+          "start": 309.23,
+          "end": 309.43,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 309.43,
+          "end": 309.59,
+          "alternates": []
+        },
+        {
+          "text": "energy",
+          "start": 309.59,
+          "end": 310.07,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 310.07,
+          "end": 310.23,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 310.23,
+          "end": 310.47,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 310.47,
+          "end": 310.95,
+          "alternates": []
+        },
+        {
+          "text": "universally",
+          "start": 310.95,
+          "end": 311.91,
+          "alternates": []
+        },
+        {
+          "text": "complain",
+          "start": 311.91,
+          "end": 312.31,
+          "alternates": []
+        },
+        {
+          "text": "of.",
+          "start": 312.31,
+          "end": 312.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 313.59,
+      "end": 318.51,
+      "displayText": "Secondly, there is a lot of evidence from accident statistics to suggest that",
+      "tokens": [
+        {
+          "text": "Secondly,",
+          "start": 313.67,
+          "end": 314.47,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 314.55,
+          "end": 314.87,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 314.87,
+          "end": 314.95,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 314.95,
+          "end": 315.03,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 315.03,
+          "end": 315.19,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 315.19,
+          "end": 315.35,
+          "alternates": []
+        },
+        {
+          "text": "evidence",
+          "start": 315.35,
+          "end": 315.75,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 315.75,
+          "end": 316.15,
+          "alternates": []
+        },
+        {
+          "text": "accident",
+          "start": 316.15,
+          "end": 316.87,
+          "alternates": []
+        },
+        {
+          "text": "statistics",
+          "start": 316.87,
+          "end": 317.43,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 317.43,
+          "end": 317.59,
+          "alternates": []
+        },
+        {
+          "text": "suggest",
+          "start": 317.59,
+          "end": 318.15,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 318.15,
+          "end": 318.39,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 318.55,
+      "end": 321.17,
+      "displayText": "mental abilities are badly affected.",
+      "tokens": [
+        {
+          "text": "mental",
+          "start": 318.63,
+          "end": 319.142,
+          "alternates": []
+        },
+        {
+          "text": "abilities",
+          "start": 319.142,
+          "end": 319.91,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 319.91,
+          "end": 320.15,
+          "alternates": []
+        },
+        {
+          "text": "badly",
+          "start": 320.15,
+          "end": 320.63,
+          "alternates": []
+        },
+        {
+          "text": "affected.",
+          "start": 320.63,
+          "end": 321.11,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 321.11,
+      "end": 326.35,
+      "displayText": "And that means, for example, decision-making ability and planning ability.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 321.17,
+          "end": 321.355,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 321.355,
+          "end": 321.602,
+          "alternates": []
+        },
+        {
+          "text": "means,",
+          "start": 321.602,
+          "end": 321.91,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 321.91,
+          "end": 322.07,
+          "alternates": []
+        },
+        {
+          "text": "example,",
+          "start": 322.07,
+          "end": 322.79,
+          "alternates": []
+        },
+        {
+          "text": "decision-making",
+          "start": 323.19,
+          "end": 324.31,
+          "alternates": []
+        },
+        {
+          "text": "ability",
+          "start": 324.31,
+          "end": 324.95,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 324.95,
+          "end": 325.19,
+          "alternates": []
+        },
+        {
+          "text": "planning",
+          "start": 325.19,
+          "end": 325.67,
+          "alternates": []
+        },
+        {
+          "text": "ability.",
+          "start": 325.67,
+          "end": 326.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 326.89,
+      "end": 329.31,
+      "displayText": "And these are what control our performance.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 326.97,
+          "end": 327.19,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 327.19,
+          "end": 327.43,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 327.43,
+          "end": 327.51,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 327.51,
+          "end": 327.75,
+          "alternates": []
+        },
+        {
+          "text": "control",
+          "start": 327.75,
+          "end": 328.15,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 328.15,
+          "end": 328.23,
+          "alternates": []
+        },
+        {
+          "text": "performance.",
+          "start": 328.23,
+          "end": 329.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 329.53,
+      "end": 333.95,
+      "displayText": "For example, we can see that the highest number of errors on the roads",
+      "tokens": [
+        {
+          "text": "For",
+          "start": 329.61,
+          "end": 329.772,
+          "alternates": []
+        },
+        {
+          "text": "example,",
+          "start": 329.772,
+          "end": 330.15,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 330.15,
+          "end": 330.39,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 330.39,
+          "end": 330.63,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 330.63,
+          "end": 331.03,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 331.03,
+          "end": 331.19,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 331.27,
+          "end": 331.51,
+          "alternates": []
+        },
+        {
+          "text": "highest",
+          "start": 331.51,
+          "end": 331.91,
+          "alternates": []
+        },
+        {
+          "text": "number",
+          "start": 331.91,
+          "end": 332.23,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 332.23,
+          "end": 332.39,
+          "alternates": []
+        },
+        {
+          "text": "errors",
+          "start": 332.39,
+          "end": 332.87,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 332.87,
+          "end": 333.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 333.03,
+          "end": 333.11,
+          "alternates": []
+        },
+        {
+          "text": "roads",
+          "start": 333.11,
+          "end": 333.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 334.55,
+      "end": 340.91,
+      "displayText": "occur between 3 a.m. and 5 a.m., the point in our internal clock when we feel most sleepy.",
+      "tokens": [
+        {
+          "text": "occur",
+          "start": 334.63,
+          "end": 334.71,
+          "alternates": []
+        },
+        {
+          "text": "between",
+          "start": 334.71,
+          "end": 335.19,
+          "alternates": []
+        },
+        {
+          "text": "3",
+          "start": 335.19,
+          "end": 335.27,
+          "alternates": [
+            "three"
+          ]
+        },
+        {
+          "text": "a.m.",
+          "start": 335.35,
+          "end": 335.75,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 335.75,
+          "end": 335.83,
+          "alternates": []
+        },
+        {
+          "text": "5",
+          "start": 335.83,
+          "end": 335.99,
+          "alternates": [
+            "five"
+          ]
+        },
+        {
+          "text": "a.m.,",
+          "start": 336.39,
+          "end": 336.43,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 336.43,
+          "end": 336.47,
+          "alternates": []
+        },
+        {
+          "text": "point",
+          "start": 336.47,
+          "end": 337.67,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 337.67,
+          "end": 337.75,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 337.75,
+          "end": 338.15,
+          "alternates": []
+        },
+        {
+          "text": "internal",
+          "start": 338.15,
+          "end": 338.63,
+          "alternates": []
+        },
+        {
+          "text": "clock",
+          "start": 338.63,
+          "end": 339.11,
+          "alternates": []
+        },
+        {
+          "text": "when",
+          "start": 339.51,
+          "end": 339.75,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 339.75,
+          "end": 339.83,
+          "alternates": []
+        },
+        {
+          "text": "feel",
+          "start": 339.83,
+          "end": 340.07,
+          "alternates": []
+        },
+        {
+          "text": "most",
+          "start": 340.07,
+          "end": 340.39,
+          "alternates": []
+        },
+        {
+          "text": "sleepy.",
+          "start": 340.39,
+          "end": 340.79,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 342.39,
+      "end": 342.91,
+      "displayText": "Okay",
+      "tokens": [
+        {
+          "text": "Okay",
+          "start": 342.47,
+          "end": 342.79,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 343.27,
+      "end": 346.27,
+      "displayText": "Finally, there are the social problems,",
+      "tokens": [
+        {
+          "text": "Finally,",
+          "start": 343.35,
+          "end": 344.39,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 344.47,
+          "end": 344.79,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 344.79,
+          "end": 345.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 345.03,
+          "end": 345.19,
+          "alternates": []
+        },
+        {
+          "text": "social",
+          "start": 345.19,
+          "end": 345.59,
+          "alternates": []
+        },
+        {
+          "text": "problems,",
+          "start": 345.59,
+          "end": 346.15,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 346.27,
+      "end": 351.55,
+      "displayText": "where night working impacts on the family and social life of the employees.",
+      "tokens": [
+        {
+          "text": "where",
+          "start": 346.35,
+          "end": 347.03,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 347.03,
+          "end": 347.35,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 347.35,
+          "end": 347.83,
+          "alternates": []
+        },
+        {
+          "text": "impacts",
+          "start": 347.91,
+          "end": 348.39,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 348.39,
+          "end": 348.63,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 348.63,
+          "end": 348.67,
+          "alternates": []
+        },
+        {
+          "text": "family",
+          "start": 348.67,
+          "end": 349.51,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 349.51,
+          "end": 349.67,
+          "alternates": []
+        },
+        {
+          "text": "social",
+          "start": 349.67,
+          "end": 350.07,
+          "alternates": []
+        },
+        {
+          "text": "life",
+          "start": 350.07,
+          "end": 350.47,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 350.47,
+          "end": 350.55,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 350.55,
+          "end": 350.63,
+          "alternates": []
+        },
+        {
+          "text": "employees.",
+          "start": 350.63,
+          "end": 351.43,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 352.15,
+      "end": 355.15,
+      "displayText": "The first one is obviously the breakup of family life.",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 352.23,
+          "end": 352.31,
+          "alternates": []
+        },
+        {
+          "text": "first",
+          "start": 352.31,
+          "end": 352.55,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 352.55,
+          "end": 352.79,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 352.79,
+          "end": 352.87,
+          "alternates": []
+        },
+        {
+          "text": "obviously",
+          "start": 352.87,
+          "end": 353.51,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 353.51,
+          "end": 353.67,
+          "alternates": []
+        },
+        {
+          "text": "breakup",
+          "start": 353.67,
+          "end": 354.23,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 354.23,
+          "end": 354.31,
+          "alternates": []
+        },
+        {
+          "text": "family",
+          "start": 354.31,
+          "end": 354.71,
+          "alternates": []
+        },
+        {
+          "text": "life.",
+          "start": 354.71,
+          "end": 355.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 355.55,
+      "end": 358.59,
+      "displayText": "And here we can see from the divorce statistics",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 355.63,
+          "end": 355.853,
+          "alternates": []
+        },
+        {
+          "text": "here",
+          "start": 355.853,
+          "end": 356.15,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 356.15,
+          "end": 356.23,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 356.31,
+          "end": 356.47,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 356.47,
+          "end": 356.79,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 356.79,
+          "end": 357.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 357.03,
+          "end": 357.19,
+          "alternates": []
+        },
+        {
+          "text": "divorce",
+          "start": 357.19,
+          "end": 357.67,
+          "alternates": []
+        },
+        {
+          "text": "statistics",
+          "start": 357.67,
+          "end": 358.47,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 358.71,
+      "end": 362.19,
+      "displayText": "that this occurs more frequently in the case of night workers.",
+      "tokens": [
+        {
+          "text": "that",
+          "start": 358.79,
+          "end": 359.03,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 359.03,
+          "end": 359.19,
+          "alternates": []
+        },
+        {
+          "text": "occurs",
+          "start": 359.19,
+          "end": 359.59,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 359.59,
+          "end": 359.91,
+          "alternates": []
+        },
+        {
+          "text": "frequently",
+          "start": 359.91,
+          "end": 360.55,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 360.55,
+          "end": 360.71,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 360.71,
+          "end": 360.79,
+          "alternates": []
+        },
+        {
+          "text": "case",
+          "start": 360.79,
+          "end": 361.19,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 361.19,
+          "end": 361.35,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 361.35,
+          "end": 361.59,
+          "alternates": []
+        },
+        {
+          "text": "workers.",
+          "start": 361.59,
+          "end": 362.07,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 362.95,
+      "end": 366.03,
+      "displayText": "But there's also the breakdown of other relationships,",
+      "tokens": [
+        {
+          "text": "But",
+          "start": 363.03,
+          "end": 363.35,
+          "alternates": []
+        },
+        {
+          "text": "there's",
+          "start": 363.35,
+          "end": 363.59,
+          "alternates": []
+        },
+        {
+          "text": "also",
+          "start": 363.59,
+          "end": 363.91,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 363.91,
+          "end": 363.99,
+          "alternates": []
+        },
+        {
+          "text": "breakdown",
+          "start": 363.99,
+          "end": 364.79,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 364.79,
+          "end": 364.95,
+          "alternates": []
+        },
+        {
+          "text": "other",
+          "start": 364.95,
+          "end": 365.19,
+          "alternates": []
+        },
+        {
+          "text": "relationships,",
+          "start": 365.19,
+          "end": 365.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 366.31,
+      "end": 369.63,
+      "displayText": "not just within the family, but among the peer group.",
+      "tokens": [
+        {
+          "text": "not",
+          "start": 366.39,
+          "end": 366.63,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 366.63,
+          "end": 366.95,
+          "alternates": []
+        },
+        {
+          "text": "within",
+          "start": 366.95,
+          "end": 367.19,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 367.19,
+          "end": 367.27,
+          "alternates": []
+        },
+        {
+          "text": "family,",
+          "start": 367.27,
+          "end": 367.91,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 368.15,
+          "end": 368.47,
+          "alternates": []
+        },
+        {
+          "text": "among",
+          "start": 368.47,
+          "end": 368.79,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 368.79,
+          "end": 368.87,
+          "alternates": []
+        },
+        {
+          "text": "peer",
+          "start": 368.87,
+          "end": 369.19,
+          "alternates": []
+        },
+        {
+          "text": "group.",
+          "start": 369.19,
+          "end": 369.51,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 369.63,
+      "end": 373.23,
+      "displayText": "Night workers tend to lose touch with friends.",
+      "tokens": [
+        {
+          "text": "Night",
+          "start": 369.71,
+          "end": 370.55,
+          "alternates": []
+        },
+        {
+          "text": "workers",
+          "start": 370.55,
+          "end": 371.03,
+          "alternates": []
+        },
+        {
+          "text": "tend",
+          "start": 371.35,
+          "end": 371.67,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 371.67,
+          "end": 371.75,
+          "alternates": []
+        },
+        {
+          "text": "lose",
+          "start": 371.75,
+          "end": 372.07,
+          "alternates": []
+        },
+        {
+          "text": "touch",
+          "start": 372.07,
+          "end": 372.39,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 372.39,
+          "end": 372.47,
+          "alternates": []
+        },
+        {
+          "text": "friends.",
+          "start": 372.47,
+          "end": 373.11,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 373.81,
+      "end": 378.03,
+      "displayText": "And these relationships, especially for the long-term night workers,",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 373.89,
+          "end": 373.987,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 373.987,
+          "end": 374.15,
+          "alternates": []
+        },
+        {
+          "text": "relationships,",
+          "start": 374.15,
+          "end": 374.95,
+          "alternates": []
+        },
+        {
+          "text": "especially",
+          "start": 374.95,
+          "end": 375.67,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 376.07,
+          "end": 376.31,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 376.31,
+          "end": 376.47,
+          "alternates": []
+        },
+        {
+          "text": "long-term",
+          "start": 376.47,
+          "end": 377.19,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 377.19,
+          "end": 377.43,
+          "alternates": []
+        },
+        {
+          "text": "workers,",
+          "start": 377.43,
+          "end": 377.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 378.41,
+      "end": 381.47,
+      "displayText": "are very difficult to rebuild.",
+      "tokens": [
+        {
+          "text": "are",
+          "start": 378.49,
+          "end": 379.83,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 379.83,
+          "end": 380.31,
+          "alternates": []
+        },
+        {
+          "text": "difficult",
+          "start": 380.31,
+          "end": 380.71,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 380.79,
+          "end": 380.83,
+          "alternates": []
+        },
+        {
+          "text": "rebuild.",
+          "start": 380.83,
+          "end": 381.35,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 381.71,
+      "end": 386.19,
+      "displayText": "And so this eventually leads to social isolation for the individual.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 381.79,
+          "end": 382.15,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 382.15,
+          "end": 382.63,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 382.63,
+          "end": 382.79,
+          "alternates": []
+        },
+        {
+          "text": "eventually",
+          "start": 382.87,
+          "end": 383.51,
+          "alternates": []
+        },
+        {
+          "text": "leads",
+          "start": 383.51,
+          "end": 383.91,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 383.99,
+          "end": 384.07,
+          "alternates": []
+        },
+        {
+          "text": "social",
+          "start": 384.07,
+          "end": 384.55,
+          "alternates": []
+        },
+        {
+          "text": "isolation",
+          "start": 384.63,
+          "end": 385.19,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 385.19,
+          "end": 385.35,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 385.35,
+          "end": 385.43,
+          "alternates": []
+        },
+        {
+          "text": "individual.",
+          "start": 385.43,
+          "end": 386.07,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 386.47,
+      "end": 390.03,
+      "displayText": "And, of course, that has consequences for the whole community, too.",
+      "tokens": [
+        {
+          "text": "And,",
+          "start": 386.55,
+          "end": 386.742,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 386.742,
+          "end": 386.87,
+          "alternates": []
+        },
+        {
+          "text": "course,",
+          "start": 386.87,
+          "end": 387.27,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 387.27,
+          "end": 387.43,
+          "alternates": []
+        },
+        {
+          "text": "has",
+          "start": 387.51,
+          "end": 387.67,
+          "alternates": []
+        },
+        {
+          "text": "consequences",
+          "start": 387.67,
+          "end": 388.47,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 388.47,
+          "end": 388.63,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 388.63,
+          "end": 388.79,
+          "alternates": []
+        },
+        {
+          "text": "whole",
+          "start": 388.79,
+          "end": 389.03,
+          "alternates": []
+        },
+        {
+          "text": "community,",
+          "start": 389.03,
+          "end": 389.51,
+          "alternates": []
+        },
+        {
+          "text": "too.",
+          "start": 389.51,
+          "end": 389.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 391.19,
+      "end": 395.07,
+      "displayText": "So we can begin to see the real cost of night working.",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 391.27,
+          "end": 391.67,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 391.83,
+          "end": 392.07,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 392.07,
+          "end": 392.23,
+          "alternates": []
+        },
+        {
+          "text": "begin",
+          "start": 392.23,
+          "end": 392.55,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 392.55,
+          "end": 392.63,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 392.63,
+          "end": 392.87,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 392.87,
+          "end": 393.03,
+          "alternates": []
+        },
+        {
+          "text": "real",
+          "start": 393.03,
+          "end": 393.43,
+          "alternates": []
+        },
+        {
+          "text": "cost",
+          "start": 393.43,
+          "end": 393.99,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 393.99,
+          "end": 394.15,
+          "alternates": []
+        },
+        {
+          "text": "night",
+          "start": 394.15,
+          "end": 394.47,
+          "alternates": []
+        },
+        {
+          "text": "working.",
+          "start": 394.47,
+          "end": 394.95,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 395.43,
+      "end": 398.43,
+      "displayText": "What we need to do now is to look at how...",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 395.51,
+          "end": 395.723,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 395.723,
+          "end": 395.83,
+          "alternates": []
+        },
+        {
+          "text": "need",
+          "start": 395.83,
+          "end": 396.07,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 396.15,
+          "end": 396.19,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 396.19,
+          "end": 396.39,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 396.39,
+          "end": 397.11,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 397.11,
+          "end": 397.43,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 397.51,
+          "end": 397.59,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 397.59,
+          "end": 397.91,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 397.91,
+          "end": 398.07,
+          "alternates": []
+        },
+        {
+          "text": "how...",
+          "start": 398.07,
+          "end": 398.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 401.91,
+      "end": 403.87,
+      "displayText": "That is the end of part four.",
+      "tokens": [
+        {
+          "text": "That",
+          "start": 401.99,
+          "end": 402.23,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 402.31,
+          "end": 402.39,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 402.39,
+          "end": 402.55,
+          "alternates": []
+        },
+        {
+          "text": "end",
+          "start": 402.55,
+          "end": 402.79,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 402.87,
+          "end": 402.95,
+          "alternates": []
+        },
+        {
+          "text": "part",
+          "start": 403.03,
+          "end": 403.35,
+          "alternates": []
+        },
+        {
+          "text": "four.",
+          "start": 403.35,
+          "end": 403.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 404.33,
+      "end": 406.91,
+      "displayText": "You now have some time to check your answers.",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 404.41,
+          "end": 404.596,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 404.596,
+          "end": 404.782,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 404.782,
+          "end": 405.03,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 405.03,
+          "end": 405.19,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 405.19,
+          "end": 405.59,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 405.67,
+          "end": 405.75,
+          "alternates": []
+        },
+        {
+          "text": "check",
+          "start": 405.75,
+          "end": 406.07,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 406.07,
+          "end": 406.31,
+          "alternates": []
+        },
+        {
+          "text": "answers.",
+          "start": 406.31,
+          "end": 406.79,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 438.69,
+      "end": 440.65,
+      "displayText": "That's the end of the listening test.",
+      "tokens": [
+        {
+          "text": "That's",
+          "start": 438.77,
+          "end": 439.01,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 439.01,
+          "end": 439.17,
+          "alternates": []
+        },
+        {
+          "text": "end",
+          "start": 439.17,
+          "end": 439.33,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 439.33,
+          "end": 439.49,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 439.49,
+          "end": 439.53,
+          "alternates": []
+        },
+        {
+          "text": "listening",
+          "start": 439.53,
+          "end": 439.97,
+          "alternates": []
+        },
+        {
+          "text": "test.",
+          "start": 439.97,
+          "end": 440.53,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 440.97,
+      "end": 443.77,
+      "displayText": "You will now have two minutes to check your answers.",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 441.05,
+          "end": 441.206,
+          "alternates": []
+        },
+        {
+          "text": "will",
+          "start": 441.206,
+          "end": 441.414,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 441.414,
+          "end": 441.57,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 441.57,
+          "end": 441.81,
+          "alternates": []
+        },
+        {
+          "text": "two",
+          "start": 441.81,
+          "end": 442.13,
+          "alternates": []
+        },
+        {
+          "text": "minutes",
+          "start": 442.13,
+          "end": 442.53,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 442.53,
+          "end": 442.61,
+          "alternates": []
+        },
+        {
+          "text": "check",
+          "start": 442.61,
+          "end": 442.93,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 442.93,
+          "end": 443.01,
+          "alternates": []
+        },
+        {
+          "text": "answers.",
+          "start": 443.01,
+          "end": 443.65,
+          "alternates": []
+        }
+      ]
+    }
+  ],
+  "spellingItems": [
+    {
+      "id": "sp-1",
+      "kind": "number",
+      "start": 107.65,
+      "end": 113.57,
+      "prompt": "Number",
+      "answer": "24",
+      "acceptedAnswers": [
+        "24"
+      ]
+    },
+    {
+      "id": "sp-2",
+      "kind": "time",
+      "start": 334.55,
+      "end": 340.91,
+      "prompt": "Time",
+      "answer": "3 a.m.",
+      "acceptedAnswers": [
+        "3 a.m.",
+        "3 a.m"
+      ]
+    },
+    {
+      "id": "sp-3",
+      "kind": "time",
+      "start": 334.55,
+      "end": 340.91,
+      "prompt": "Time",
+      "answer": "5 a.m.",
+      "acceptedAnswers": [
+        "5 a.m.",
+        "5 a.m"
+      ]
+    }
+  ],
+  "answerItems": [
+    {
+      "questionNumber": 31,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Background: ____ in number of night workers because of 24-hour shopping/services",
+      "windowStart": 96.29,
+      "windowEnd": 109.13,
+      "acceptedAnswers": [
+        "a huge increase"
+      ]
+    },
+    {
+      "questionNumber": 32,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Main Causes: A) ____ — regulates daily life",
+      "windowStart": 132.37,
+      "windowEnd": 142.37,
+      "acceptedAnswers": [
+        "internal clock"
+      ]
+    },
+    {
+      "questionNumber": 33,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "connected to behavioural patterns and cycles of ____",
+      "windowStart": 149.19,
+      "windowEnd": 168.93,
+      "acceptedAnswers": [
+        "light dark",
+        "light and dark",
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "questionNumber": 34,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Main Causes: C) ____ — different working/sleeping times, 'dislocation'",
+      "windowStart": 204.47,
+      "windowEnd": 215.95,
+      "acceptedAnswers": [
+        "unsocial hours"
+      ]
+    },
+    {
+      "questionNumber": 35,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Effects: A) Physical — higher incidence of ____ problems",
+      "windowStart": 243.59,
+      "windowEnd": 255.43,
+      "acceptedAnswers": [
+        "stomach"
+      ]
+    },
+    {
+      "questionNumber": 36,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Effects: B) Psychological — most common: ____",
+      "windowStart": 296.79,
+      "windowEnd": 306.79,
+      "acceptedAnswers": [
+        "depression"
+      ]
+    },
+    {
+      "questionNumber": 37,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "____ affected, e.g. decision-making, planning",
+      "windowStart": 313.0,
+      "windowEnd": 326.5,
+      "acceptedAnswers": [
+        "mental ability",
+        "mental abilities"
+      ]
+    },
+    {
+      "questionNumber": 38,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "e.g. decision-making, planning, which regulate our ____",
+      "windowStart": 322.23,
+      "windowEnd": 332.23,
+      "acceptedAnswers": [
+        "performance"
+      ]
+    },
+    {
+      "questionNumber": 39,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "Effects: C) Social — Night shift work can lead to: destruction of ____",
+      "windowStart": 348.15,
+      "windowEnd": 358.31,
+      "acceptedAnswers": [
+        "family life"
+      ]
+    },
+    {
+      "questionNumber": 40,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": false,
+        "label": "Write NO MORE THAN THREE WORDS for each answer."
+      },
+      "promptWithBlank": "and other relationships, e.g. ____",
+      "windowStart": 362.0,
+      "windowEnd": 374.0,
+      "acceptedAnswers": [
+        "peer group",
+        "friends"
+      ]
+    }
+  ]
+}

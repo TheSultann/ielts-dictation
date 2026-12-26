@@ -1,0 +1,7844 @@
+{
+  "schemaVersion": 1,
+  "id": "practice-t1-p1",
+  "book": "IELTS Practice Test 1",
+  "testNumber": 1,
+  "partNumber": 1,
+  "title": "Winsham Farm Residential Centre",
+  "level": "B2",
+  "audioPath": "ielts/practice/test1-part1.m4a",
+  "durationSec": 453.3,
+  "peaks": [
+    0.0,
+    0.683,
+    0.9396,
+    0.932,
+    0.6556,
+    0.0032,
+    0.6356,
+    0.7253,
+    0.6934,
+    0.5307,
+    0.7033,
+    0.7506,
+    0.2491,
+    0.7693,
+    0.6318,
+    0.8329,
+    0.5688,
+    0.0385,
+    0.1931,
+    0.7346,
+    0.754,
+    0.7199,
+    0.7008,
+    0.6967,
+    0.6958,
+    0.732,
+    0.0001,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.6837,
+    0.9647,
+    0.7057,
+    0.7779,
+    0.5898,
+    0.9217,
+    0.5387,
+    0.0039,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.4195,
+    0.3651,
+    0.4172,
+    0.508,
+    0.4059,
+    0.8023,
+    0.5295,
+    0.7829,
+    0.7639,
+    0.6316,
+    0.6597,
+    0.4147,
+    0.3137,
+    0.3454,
+    0.5358,
+    0.7902,
+    0.9882,
+    0.6935,
+    0.0357,
+    0.7178,
+    0.5875,
+    0.353,
+    0.6615,
+    0.3641,
+    0.3744,
+    0.0896,
+    0.4933,
+    0.6049,
+    0.3767,
+    0.422,
+    0.6096,
+    0.4597,
+    0.4924,
+    0.8928,
+    0.367,
+    0.5351,
+    0.3979,
+    0.5577,
+    0.4714,
+    0.4876,
+    0.2521,
+    0.0038,
+    0.4596,
+    0.6604,
+    0.677,
+    0.4897,
+    0.0018,
+    0.7767,
+    0.6147,
+    0.5363,
+    0.8095,
+    0.7545,
+    0.6076,
+    0.3892,
+    0.7651,
+    0.6806,
+    0.3663,
+    0.3848,
+    0.6478,
+    0.4457,
+    0.4761,
+    0.5687,
+    0.7833,
+    0.4394,
+    0.2618,
+    0.6524,
+    0.5861,
+    0.5845,
+    0.6164,
+    0.807,
+    0.7449,
+    0.7385,
+    0.2995,
+    0.4206,
+    0.6413,
+    0.719,
+    0.7351,
+    0.3949,
+    0.4576,
+    0.5575,
+    0.5558,
+    0.7721,
+    0.5464,
+    0.7866,
+    0.5622,
+    0.4856,
+    0.441,
+    0.7508,
+    0.7354,
+    0.4711,
+    0.7702,
+    0.6723,
+    0.3013,
+    0.5794,
+    0.624,
+    0.5497,
+    0.6404,
+    0.3313,
+    0.6037,
+    0.362,
+    0.65,
+    0.5572,
+    0.3643,
+    0.7737,
+    0.6683,
+    0.7508,
+    0.6652,
+    0.5457,
+    0.5184,
+    0.4265,
+    0.4147,
+    0.2027,
+    0.8344,
+    0.6237,
+    0.6395,
+    0.4709,
+    0.021,
+    0.7557,
+    0.4083,
+    0.378,
+    0.6132,
+    0.742,
+    0.7645,
+    0.3029,
+    0.8167,
+    0.3528,
+    0.4766,
+    0.3335,
+    0.4078,
+    0.0576,
+    0.0452,
+    0.5826,
+    0.5942,
+    0.5577,
+    0.3419,
+    0.7166,
+    0.2324,
+    0.4667,
+    0.7699,
+    0.5186,
+    0.484,
+    0.7204,
+    0.3336,
+    0.5521,
+    0.504,
+    0.5406,
+    0.5761,
+    0.4476,
+    0.5074,
+    0.642,
+    0.421,
+    0.4642,
+    0.4839,
+    0.6055,
+    0.5132,
+    0.5781,
+    0.4397,
+    0.6816,
+    0.5015,
+    0.4977,
+    0.4633,
+    0.4903,
+    0.9188,
+    0.6304,
+    0.5174,
+    0.4963,
+    0.4624,
+    0.5367,
+    0.3662,
+    0.0026,
+    0.6863,
+    0.6348,
+    0.9202,
+    0.6707,
+    0.5905,
+    0.7486,
+    0.2678,
+    0.7598,
+    0.8026,
+    0.7516,
+    0.6259,
+    0.7458,
+    0.8882,
+    0.5976,
+    0.4705,
+    0.5623,
+    0.8298,
+    0.4309,
+    0.5502,
+    0.484,
+    0.5741,
+    0.6199,
+    0.5588,
+    0.0481,
+    0.8794,
+    0.7308,
+    0.6131,
+    0.3817,
+    0.593,
+    0.5874,
+    0.4649,
+    0.5817,
+    0.6878,
+    0.4766,
+    0.5325,
+    0.4945,
+    0.6622,
+    0.476,
+    0.2431,
+    0.5094,
+    0.375,
+    0.6813,
+    0.6491,
+    0.1293,
+    0.4513,
+    0.1363,
+    0.9866,
+    0.7112,
+    0.8783,
+    0.7156,
+    0.5777,
+    0.6814,
+    0.7535,
+    0.6739,
+    0.357,
+    0.7668,
+    0.4403,
+    0.2189,
+    0.567,
+    0.7772,
+    0.5881,
+    0.6906,
+    0.4154,
+    0.5,
+    0.6804,
+    0.5848,
+    0.5832,
+    0.7191,
+    0.5402,
+    0.422,
+    0.4278,
+    0.6463,
+    0.3872,
+    0.3691,
+    0.7249,
+    0.6382,
+    0.1687,
+    0.8637,
+    0.628,
+    0.7141,
+    0.5716,
+    0.8219,
+    0.6323,
+    0.7209,
+    0.6241,
+    0.7789,
+    0.2925,
+    0.3446,
+    0.6399,
+    0.7319,
+    0.5256,
+    0.4145,
+    0.9352,
+    0.7855,
+    0.6599,
+    0.561,
+    0.3679,
+    0.4232,
+    0.9886,
+    0.6737,
+    0.6795,
+    0.1841,
+    0.7114,
+    0.5886,
+    0.5207,
+    0.7274,
+    0.5684,
+    0.3863,
+    0.7041,
+    0.6764,
+    0.5949,
+    0.6274,
+    0.4159,
+    0.8512,
+    0.7862,
+    0.5924,
+    0.923,
+    0.4369,
+    0.6944,
+    0.4877,
+    0.039,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.5966,
+    0.7657,
+    0.8206,
+    0.6145,
+    0.4305,
+    0.6932,
+    0.7602,
+    0.6305,
+    0.4807,
+    0.9214,
+    0.6242,
+    0.0161,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.0001,
+    0.8719,
+    0.9362,
+    0.8807,
+    0.6209,
+    0.9364,
+    0.731,
+    0.1319,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.6135,
+    0.5172,
+    0.5277,
+    0.3514,
+    0.728,
+    0.6575,
+    0.3549,
+    0.1513,
+    0.7168,
+    0.4225,
+    0.6049,
+    0.5898,
+    0.3731,
+    0.9034,
+    0.5447,
+    0.5939,
+    0.2991,
+    0.351,
+    0.441,
+    0.5595,
+    0.1908,
+    0.5471,
+    0.6306,
+    0.6125,
+    0.5607,
+    0.5771,
+    0.3672,
+    0.3452,
+    0.7057,
+    0.3087,
+    0.5571,
+    0.265,
+    0.7026,
+    0.6943,
+    0.5823,
+    0.7087,
+    0.8519,
+    0.3894,
+    0.629,
+    0.2752,
+    0.3308,
+    0.5304,
+    0.1156,
+    0.486,
+    0.2179,
+    0.7018,
+    0.6586,
+    0.6318,
+    0.5688,
+    0.3421,
+    0.8305,
+    0.5864,
+    0.4115,
+    0.4608,
+    0.3665,
+    0.479,
+    0.5253,
+    0.4003,
+    0.3918,
+    0.303,
+    0.2535,
+    0.8353,
+    0.664,
+    0.542,
+    0.6653,
+    0.2091,
+    0.5336,
+    0.1067,
+    0.1977,
+    0.3093,
+    0.7158,
+    0.7067,
+    0.7034,
+    0.6709,
+    0.7193,
+    0.8022,
+    0.7709,
+    0.7625,
+    0.6094,
+    0.6729,
+    0.5365,
+    0.5965,
+    0.5625,
+    0.3995,
+    0.6639,
+    0.6187,
+    0.3033,
+    0.0719,
+    0.7177,
+    0.5979,
+    0.6084,
+    0.4912,
+    0.8875,
+    0.4578,
+    0.5362,
+    0.324,
+    0.7463,
+    0.5322,
+    0.4659,
+    0.8842,
+    0.6141,
+    0.3467,
+    0.6941,
+    0.5671,
+    0.2168,
+    0.7041,
+    0.6442,
+    0.5084,
+    0.0633,
+    0.5565,
+    0.4521,
+    0.7127,
+    0.714,
+    0.6289,
+    0.522,
+    0.4322,
+    0.7011,
+    0.497,
+    0.5301,
+    0.2378,
+    0.784,
+    0.5073,
+    0.3849,
+    0.6477,
+    0.6312,
+    0.4461,
+    0.7214,
+    0.4124,
+    0.5226,
+    0.3375,
+    0.7084,
+    0.7067,
+    0.6932,
+    0.2144,
+    0.3425,
+    0.3725,
+    0.8681,
+    0.6645,
+    0.711,
+    0.494,
+    0.8333,
+    0.5612,
+    0.5288,
+    0.6738,
+    0.5036,
+    0.2831,
+    0.6866,
+    0.6464,
+    0.5395,
+    0.3161,
+    0.6016,
+    0.2718,
+    0.8402,
+    0.6219,
+    0.6907,
+    0.6623,
+    0.6484,
+    0.446,
+    0.5409,
+    0.5853,
+    0.3381,
+    0.2973,
+    0.4877,
+    0.4746,
+    0.5672,
+    0.495,
+    0.3886,
+    0.3908,
+    0.5556,
+    0.5585,
+    0.6497,
+    0.6477,
+    0.5291,
+    0.4277,
+    0.7604,
+    0.698,
+    0.6132,
+    0.5001,
+    0.3801,
+    0.7299,
+    0.9661,
+    0.5646,
+    0.3863,
+    0.0169,
+    0.7282,
+    0.8137,
+    0.1169,
+    0.7423,
+    0.6526,
+    0.0919,
+    0.7378,
+    0.664,
+    0.647,
+    0.6359,
+    0.6966,
+    0.52,
+    0.4804,
+    0.0331,
+    0.676,
+    0.7625,
+    0.662,
+    0.6075,
+    0.3993,
+    0.4383,
+    0.4811,
+    0.7061,
+    0.5623,
+    0.4296,
+    0.5456,
+    0.714,
+    0.2774,
+    0.802,
+    0.6181,
+    0.4058,
+    0.3985,
+    0.4576,
+    0.4411,
+    0.3462,
+    0.4224,
+    0.287,
+    0.1486,
+    0.6982,
+    0.523,
+    0.4588,
+    0.3735,
+    0.868,
+    0.5847,
+    0.4361,
+    0.1202,
+    0.001,
+    0.3921,
+    0.4839,
+    0.7665,
+    0.5177,
+    0.2498,
+    0.5062,
+    0.3469,
+    0.6612,
+    0.6961,
+    0.745,
+    0.9359,
+    0.7732,
+    0.6253,
+    0.7727,
+    0.4876,
+    0.2728,
+    0.2368,
+    0.776,
+    0.4354,
+    0.591,
+    0.0144,
+    0.8143,
+    0.6568,
+    0.355,
+    0.5737,
+    0.5318,
+    0.4846,
+    0.5719,
+    0.3792,
+    0.6607,
+    0.3668,
+    0.5869,
+    0.381,
+    0.3754,
+    0.4682,
+    0.6086,
+    0.6063,
+    0.4808,
+    0.5341,
+    0.3179,
+    0.1628,
+    0.2409,
+    0.3509,
+    0.4685,
+    0.3141,
+    0.9229,
+    0.4737,
+    0.573,
+    0.0603,
+    0.4954,
+    0.5508,
+    0.6888,
+    0.2398,
+    0.0009,
+    0.4505,
+    0.5062,
+    0.3328,
+    0.6669,
+    0.2585,
+    0.4425,
+    0.5139,
+    0.3519,
+    0.1681,
+    0.5086,
+    0.7356,
+    0.4303,
+    0.6179,
+    0.3259,
+    0.6127,
+    0.6326,
+    0.062,
+    0.8555,
+    0.5564,
+    0.4017,
+    0.7388,
+    0.6276,
+    0.471,
+    0.3735,
+    0.7582,
+    0.813,
+    0.2907,
+    0.0041,
+    0.884,
+    0.0051,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0,
+    0.0,
+    0.7607,
+    0.8365,
+    0.7587,
+    0.5214,
+    0.6958,
+    0.9762,
+    1.0,
+    0.9453,
+    0.4567,
+    0.0,
+    0.0
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 0.99,
+      "end": 2.71,
+      "displayText": "Now look at part one.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 1.07,
+          "end": 1.31,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 1.31,
+          "end": 1.63,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 1.63,
+          "end": 1.87,
+          "alternates": []
+        },
+        {
+          "text": "part",
+          "start": 1.87,
+          "end": 2.27,
+          "alternates": []
+        },
+        {
+          "text": "one.",
+          "start": 2.27,
+          "end": 2.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 45.57,
+      "end": 49.99,
+      "displayText": "Listen carefully and answer questions one to four.",
+      "tokens": [
+        {
+          "text": "Listen",
+          "start": 45.65,
+          "end": 46.67,
+          "alternates": []
+        },
+        {
+          "text": "carefully",
+          "start": 46.67,
+          "end": 47.23,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 47.47,
+          "end": 47.63,
+          "alternates": []
+        },
+        {
+          "text": "answer",
+          "start": 47.63,
+          "end": 47.95,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 47.95,
+          "end": 48.67,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 48.75,
+          "end": 49.15,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 49.23,
+          "end": 49.31,
+          "alternates": []
+        },
+        {
+          "text": "four.",
+          "start": 49.31,
+          "end": 49.87,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 53.47,
+      "end": 55.75,
+      "displayText": "Hello, Winsham Farm Centre.",
+      "tokens": [
+        {
+          "text": "Hello,",
+          "start": 53.55,
+          "end": 54.11,
+          "alternates": []
+        },
+        {
+          "text": "Winsham",
+          "start": 54.35,
+          "end": 54.83,
+          "alternates": []
+        },
+        {
+          "text": "Farm",
+          "start": 54.83,
+          "end": 55.15,
+          "alternates": []
+        },
+        {
+          "text": "Centre.",
+          "start": 55.15,
+          "end": 55.63,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 55.67,
+      "end": 56.91,
+      "displayText": "Oh, hello",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 55.75,
+          "end": 56.081,
+          "alternates": []
+        },
+        {
+          "text": "hello",
+          "start": 56.081,
+          "end": 56.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 56.91,
+      "end": 63.59,
+      "displayText": "I want to arrange a weekend away for myself and some people from work and we heard about your centre.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 56.91,
+          "end": 57.07,
+          "alternates": []
+        },
+        {
+          "text": "want",
+          "start": 57.63,
+          "end": 57.95,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 57.95,
+          "end": 58.43,
+          "alternates": []
+        },
+        {
+          "text": "arrange",
+          "start": 58.43,
+          "end": 58.47,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 58.47,
+          "end": 58.51,
+          "alternates": []
+        },
+        {
+          "text": "weekend",
+          "start": 58.51,
+          "end": 58.99,
+          "alternates": []
+        },
+        {
+          "text": "away",
+          "start": 58.99,
+          "end": 59.31,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 59.31,
+          "end": 59.55,
+          "alternates": []
+        },
+        {
+          "text": "myself",
+          "start": 59.55,
+          "end": 60.19,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 60.19,
+          "end": 60.43,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 60.43,
+          "end": 60.67,
+          "alternates": []
+        },
+        {
+          "text": "people",
+          "start": 60.67,
+          "end": 60.99,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 60.99,
+          "end": 61.23,
+          "alternates": []
+        },
+        {
+          "text": "work",
+          "start": 61.23,
+          "end": 61.55,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 62.03,
+          "end": 62.27,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 62.27,
+          "end": 62.43,
+          "alternates": []
+        },
+        {
+          "text": "heard",
+          "start": 62.43,
+          "end": 62.59,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 62.59,
+          "end": 62.83,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 62.83,
+          "end": 63.07,
+          "alternates": []
+        },
+        {
+          "text": "centre.",
+          "start": 63.07,
+          "end": 63.47,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 64.03,
+      "end": 66.39,
+      "displayText": "I wonder if you could give me some details.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 64.11,
+          "end": 64.35,
+          "alternates": []
+        },
+        {
+          "text": "wonder",
+          "start": 64.35,
+          "end": 64.67,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 64.67,
+          "end": 64.75,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 64.75,
+          "end": 64.83,
+          "alternates": []
+        },
+        {
+          "text": "could",
+          "start": 64.83,
+          "end": 65.07,
+          "alternates": []
+        },
+        {
+          "text": "give",
+          "start": 65.07,
+          "end": 65.23,
+          "alternates": []
+        },
+        {
+          "text": "me",
+          "start": 65.23,
+          "end": 65.39,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 65.39,
+          "end": 65.63,
+          "alternates": []
+        },
+        {
+          "text": "details.",
+          "start": 65.63,
+          "end": 66.27,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 66.57,
+      "end": 68.19,
+      "displayText": "Yes, certainly",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 66.65,
+          "end": 67.035,
+          "alternates": []
+        },
+        {
+          "text": "certainly",
+          "start": 67.035,
+          "end": 68.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 68.19,
+      "end": 76.39,
+      "displayText": "We are a residential centre attached to a working farm and we organise educational activities for those guests who want them.",
+      "tokens": [
+        {
+          "text": "We",
+          "start": 68.19,
+          "end": 68.43,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 68.59,
+          "end": 68.91,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 68.91,
+          "end": 68.95,
+          "alternates": []
+        },
+        {
+          "text": "residential",
+          "start": 68.95,
+          "end": 69.63,
+          "alternates": []
+        },
+        {
+          "text": "centre",
+          "start": 69.63,
+          "end": 69.95,
+          "alternates": []
+        },
+        {
+          "text": "attached",
+          "start": 70.19,
+          "end": 70.67,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 70.67,
+          "end": 70.75,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 70.75,
+          "end": 70.79,
+          "alternates": []
+        },
+        {
+          "text": "working",
+          "start": 70.79,
+          "end": 71.23,
+          "alternates": []
+        },
+        {
+          "text": "farm",
+          "start": 71.23,
+          "end": 71.79,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 72.19,
+          "end": 72.51,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 72.51,
+          "end": 72.67,
+          "alternates": []
+        },
+        {
+          "text": "organise",
+          "start": 72.67,
+          "end": 73.31,
+          "alternates": []
+        },
+        {
+          "text": "educational",
+          "start": 73.39,
+          "end": 74.19,
+          "alternates": []
+        },
+        {
+          "text": "activities",
+          "start": 74.19,
+          "end": 74.83,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 74.83,
+          "end": 74.87,
+          "alternates": []
+        },
+        {
+          "text": "those",
+          "start": 74.99,
+          "end": 75.23,
+          "alternates": []
+        },
+        {
+          "text": "guests",
+          "start": 75.23,
+          "end": 75.63,
+          "alternates": []
+        },
+        {
+          "text": "who",
+          "start": 75.63,
+          "end": 75.71,
+          "alternates": []
+        },
+        {
+          "text": "want",
+          "start": 75.71,
+          "end": 76.03,
+          "alternates": []
+        },
+        {
+          "text": "them.",
+          "start": 76.03,
+          "end": 76.27,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 77.53,
+      "end": 79.39,
+      "displayText": "What else would you like to know?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 77.61,
+          "end": 78.19,
+          "alternates": []
+        },
+        {
+          "text": "else",
+          "start": 78.19,
+          "end": 78.43,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 78.43,
+          "end": 78.51,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 78.51,
+          "end": 78.59,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 78.59,
+          "end": 78.91,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 78.91,
+          "end": 79.23,
+          "alternates": []
+        },
+        {
+          "text": "know?",
+          "start": 79.23,
+          "end": 79.27,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 79.93,
+      "end": 83.27,
+      "displayText": "Well, firstly, what kind of accommodation have you got?",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 80.01,
+          "end": 80.51,
+          "alternates": []
+        },
+        {
+          "text": "firstly,",
+          "start": 80.51,
+          "end": 81.15,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 81.23,
+          "end": 81.63,
+          "alternates": []
+        },
+        {
+          "text": "kind",
+          "start": 81.63,
+          "end": 81.87,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 81.87,
+          "end": 81.95,
+          "alternates": []
+        },
+        {
+          "text": "accommodation",
+          "start": 81.95,
+          "end": 82.75,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 82.75,
+          "end": 82.91,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 82.91,
+          "end": 82.95,
+          "alternates": []
+        },
+        {
+          "text": "got?",
+          "start": 82.95,
+          "end": 83.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 83.23,
+      "end": 89.59,
+      "displayText": "We've got eight rooms altogether and we can sleep 38 at any one time",
+      "tokens": [
+        {
+          "text": "We've",
+          "start": 83.27,
+          "end": 84.11,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 84.11,
+          "end": 84.43,
+          "alternates": []
+        },
+        {
+          "text": "eight",
+          "start": 84.51,
+          "end": 84.75,
+          "alternates": []
+        },
+        {
+          "text": "rooms",
+          "start": 84.75,
+          "end": 85.15,
+          "alternates": []
+        },
+        {
+          "text": "altogether",
+          "start": 85.15,
+          "end": 85.79,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 86.27,
+          "end": 86.43,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 86.43,
+          "end": 86.59,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 86.59,
+          "end": 86.83,
+          "alternates": []
+        },
+        {
+          "text": "sleep",
+          "start": 86.83,
+          "end": 87.39,
+          "alternates": []
+        },
+        {
+          "text": "38",
+          "start": 87.39,
+          "end": 88.27,
+          "alternates": [
+            "thirty eight"
+          ]
+        },
+        {
+          "text": "at",
+          "start": 88.27,
+          "end": 88.43,
+          "alternates": []
+        },
+        {
+          "text": "any",
+          "start": 88.43,
+          "end": 88.67,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 88.67,
+          "end": 88.99,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 88.99,
+          "end": 89.47,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 89.95,
+      "end": 94.79,
+      "displayText": "Three of the rooms have got six bunks and five of them have got four bunks.",
+      "tokens": [
+        {
+          "text": "Three",
+          "start": 90.03,
+          "end": 90.35,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 90.35,
+          "end": 90.43,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 90.43,
+          "end": 90.59,
+          "alternates": []
+        },
+        {
+          "text": "rooms",
+          "start": 90.59,
+          "end": 90.91,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 90.91,
+          "end": 91.07,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 91.07,
+          "end": 91.39,
+          "alternates": []
+        },
+        {
+          "text": "six",
+          "start": 91.39,
+          "end": 91.71,
+          "alternates": []
+        },
+        {
+          "text": "bunks",
+          "start": 91.71,
+          "end": 92.27,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 92.59,
+          "end": 92.91,
+          "alternates": []
+        },
+        {
+          "text": "five",
+          "start": 92.91,
+          "end": 92.99,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 93.31,
+          "end": 93.39,
+          "alternates": []
+        },
+        {
+          "text": "them",
+          "start": 93.39,
+          "end": 93.47,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 93.47,
+          "end": 93.63,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 93.63,
+          "end": 93.79,
+          "alternates": []
+        },
+        {
+          "text": "four",
+          "start": 93.79,
+          "end": 94.11,
+          "alternates": []
+        },
+        {
+          "text": "bunks.",
+          "start": 94.11,
+          "end": 94.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 94.93,
+      "end": 95.63,
+      "displayText": "Right",
+      "tokens": [
+        {
+          "text": "Right",
+          "start": 95.01,
+          "end": 95.63,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 95.63,
+      "end": 97.91,
+      "displayText": "And what other facilities are there?",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 95.63,
+          "end": 96.27,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 96.27,
+          "end": 96.67,
+          "alternates": []
+        },
+        {
+          "text": "other",
+          "start": 96.67,
+          "end": 96.83,
+          "alternates": []
+        },
+        {
+          "text": "facilities",
+          "start": 96.83,
+          "end": 97.47,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 97.47,
+          "end": 97.63,
+          "alternates": []
+        },
+        {
+          "text": "there?",
+          "start": 97.63,
+          "end": 97.79,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 98.25,
+      "end": 101.83,
+      "displayText": "We have separate toilets and showers for each of the rooms",
+      "tokens": [
+        {
+          "text": "We",
+          "start": 98.33,
+          "end": 98.75,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 98.75,
+          "end": 99.07,
+          "alternates": []
+        },
+        {
+          "text": "separate",
+          "start": 99.07,
+          "end": 99.63,
+          "alternates": []
+        },
+        {
+          "text": "toilets",
+          "start": 99.71,
+          "end": 100.11,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 100.11,
+          "end": 100.27,
+          "alternates": []
+        },
+        {
+          "text": "showers",
+          "start": 100.27,
+          "end": 100.75,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 100.75,
+          "end": 100.91,
+          "alternates": []
+        },
+        {
+          "text": "each",
+          "start": 100.91,
+          "end": 101.07,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 101.15,
+          "end": 101.23,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 101.23,
+          "end": 101.31,
+          "alternates": []
+        },
+        {
+          "text": "rooms",
+          "start": 101.31,
+          "end": 101.71,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 102.35,
+      "end": 108.51,
+      "displayText": "There's a large dining room and a large meeting room, which can be booked by groups in advance.",
+      "tokens": [
+        {
+          "text": "There's",
+          "start": 102.43,
+          "end": 102.83,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 102.91,
+          "end": 102.99,
+          "alternates": []
+        },
+        {
+          "text": "large",
+          "start": 102.99,
+          "end": 103.47,
+          "alternates": []
+        },
+        {
+          "text": "dining",
+          "start": 103.47,
+          "end": 103.87,
+          "alternates": []
+        },
+        {
+          "text": "room",
+          "start": 103.87,
+          "end": 104.11,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 104.43,
+          "end": 104.47,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 104.59,
+          "end": 104.67,
+          "alternates": []
+        },
+        {
+          "text": "large",
+          "start": 104.67,
+          "end": 105.07,
+          "alternates": []
+        },
+        {
+          "text": "meeting",
+          "start": 105.07,
+          "end": 105.47,
+          "alternates": []
+        },
+        {
+          "text": "room,",
+          "start": 105.47,
+          "end": 105.63,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 106.03,
+          "end": 106.35,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 106.35,
+          "end": 106.59,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 106.59,
+          "end": 106.75,
+          "alternates": []
+        },
+        {
+          "text": "booked",
+          "start": 106.75,
+          "end": 107.07,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 107.07,
+          "end": 107.31,
+          "alternates": []
+        },
+        {
+          "text": "groups",
+          "start": 107.31,
+          "end": 107.79,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 107.79,
+          "end": 107.95,
+          "alternates": []
+        },
+        {
+          "text": "advance.",
+          "start": 107.95,
+          "end": 108.51,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 108.51,
+      "end": 116.47,
+      "displayText": "But I'm afraid we had a flood in there last month and the floor was slightly damaged, so unfortunately it's out of use just now.",
+      "tokens": [
+        {
+          "text": "But",
+          "start": 108.51,
+          "end": 109.39,
+          "alternates": []
+        },
+        {
+          "text": "I'm",
+          "start": 109.39,
+          "end": 109.55,
+          "alternates": []
+        },
+        {
+          "text": "afraid",
+          "start": 109.55,
+          "end": 109.87,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 109.87,
+          "end": 109.95,
+          "alternates": []
+        },
+        {
+          "text": "had",
+          "start": 109.95,
+          "end": 110.11,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 110.11,
+          "end": 110.15,
+          "alternates": []
+        },
+        {
+          "text": "flood",
+          "start": 110.15,
+          "end": 110.51,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 110.51,
+          "end": 110.67,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 110.67,
+          "end": 110.83,
+          "alternates": []
+        },
+        {
+          "text": "last",
+          "start": 110.83,
+          "end": 111.15,
+          "alternates": []
+        },
+        {
+          "text": "month",
+          "start": 111.15,
+          "end": 111.47,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 111.71,
+          "end": 111.87,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 111.87,
+          "end": 111.95,
+          "alternates": []
+        },
+        {
+          "text": "floor",
+          "start": 111.95,
+          "end": 112.35,
+          "alternates": []
+        },
+        {
+          "text": "was",
+          "start": 112.35,
+          "end": 112.59,
+          "alternates": []
+        },
+        {
+          "text": "slightly",
+          "start": 112.59,
+          "end": 112.99,
+          "alternates": []
+        },
+        {
+          "text": "damaged,",
+          "start": 112.99,
+          "end": 113.63,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 113.71,
+          "end": 114.03,
+          "alternates": []
+        },
+        {
+          "text": "unfortunately",
+          "start": 114.19,
+          "end": 115.07,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 115.07,
+          "end": 115.23,
+          "alternates": []
+        },
+        {
+          "text": "out",
+          "start": 115.23,
+          "end": 115.39,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 115.47,
+          "end": 115.55,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 115.55,
+          "end": 115.79,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 115.79,
+          "end": 116.03,
+          "alternates": []
+        },
+        {
+          "text": "now.",
+          "start": 116.03,
+          "end": 116.35,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 116.95,
+      "end": 118.87,
+      "displayText": "We've got workmen coming in next week",
+      "tokens": [
+        {
+          "text": "We've",
+          "start": 117.03,
+          "end": 117.205,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 117.205,
+          "end": 117.31,
+          "alternates": []
+        },
+        {
+          "text": "workmen",
+          "start": 117.31,
+          "end": 117.71,
+          "alternates": []
+        },
+        {
+          "text": "coming",
+          "start": 117.71,
+          "end": 117.95,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 117.95,
+          "end": 118.11,
+          "alternates": []
+        },
+        {
+          "text": "next",
+          "start": 118.11,
+          "end": 118.43,
+          "alternates": []
+        },
+        {
+          "text": "week",
+          "start": 118.43,
+          "end": 118.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 119.63,
+      "end": 121.27,
+      "displayText": "When were you thinking of staying?",
+      "tokens": [
+        {
+          "text": "When",
+          "start": 119.71,
+          "end": 119.95,
+          "alternates": []
+        },
+        {
+          "text": "were",
+          "start": 119.95,
+          "end": 120.03,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 120.03,
+          "end": 120.19,
+          "alternates": []
+        },
+        {
+          "text": "thinking",
+          "start": 120.19,
+          "end": 120.51,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 120.51,
+          "end": 120.59,
+          "alternates": []
+        },
+        {
+          "text": "staying?",
+          "start": 120.59,
+          "end": 121.15,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 121.63,
+      "end": 124.71,
+      "displayText": "In three weeks' time, the 28th of September.",
+      "tokens": [
+        {
+          "text": "In",
+          "start": 121.71,
+          "end": 122.11,
+          "alternates": []
+        },
+        {
+          "text": "three",
+          "start": 122.11,
+          "end": 122.35,
+          "alternates": []
+        },
+        {
+          "text": "weeks'",
+          "start": 122.35,
+          "end": 122.67,
+          "alternates": []
+        },
+        {
+          "text": "time,",
+          "start": 122.67,
+          "end": 123.15,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 123.15,
+          "end": 123.39,
+          "alternates": []
+        },
+        {
+          "text": "28th",
+          "start": 123.39,
+          "end": 124.11,
+          "alternates": [
+            "twenty-eighth",
+            "twenty eighth"
+          ]
+        },
+        {
+          "text": "of",
+          "start": 124.19,
+          "end": 124.27,
+          "alternates": []
+        },
+        {
+          "text": "September.",
+          "start": 124.27,
+          "end": 124.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 124.87,
+      "end": 126.55,
+      "displayText": "Oh, it should be OK by then.",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 124.95,
+          "end": 125.054,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 125.054,
+          "end": 125.158,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 125.158,
+          "end": 125.47,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 125.47,
+          "end": 125.55,
+          "alternates": []
+        },
+        {
+          "text": "OK",
+          "start": 125.55,
+          "end": 125.87,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 125.87,
+          "end": 126.11,
+          "alternates": []
+        },
+        {
+          "text": "then.",
+          "start": 126.11,
+          "end": 126.43,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 127.39,
+      "end": 128.99,
+      "displayText": "Oh, well, that's OK then",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 127.47,
+          "end": 127.63,
+          "alternates": []
+        },
+        {
+          "text": "well,",
+          "start": 127.63,
+          "end": 127.87,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 127.87,
+          "end": 128.19,
+          "alternates": []
+        },
+        {
+          "text": "OK",
+          "start": 128.19,
+          "end": 128.59,
+          "alternates": []
+        },
+        {
+          "text": "then",
+          "start": 128.59,
+          "end": 128.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 128.91,
+      "end": 130.79,
+      "displayText": "And what about food",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 128.99,
+          "end": 129.47,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 129.71,
+          "end": 129.87,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 129.87,
+          "end": 130.11,
+          "alternates": []
+        },
+        {
+          "text": "food",
+          "start": 130.11,
+          "end": 130.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 131.07,
+      "end": 134.67,
+      "displayText": "Do you provide meals or is it self-catering?",
+      "tokens": [
+        {
+          "text": "Do",
+          "start": 131.15,
+          "end": 131.23,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 131.23,
+          "end": 131.39,
+          "alternates": []
+        },
+        {
+          "text": "provide",
+          "start": 131.39,
+          "end": 131.79,
+          "alternates": []
+        },
+        {
+          "text": "meals",
+          "start": 131.79,
+          "end": 132.35,
+          "alternates": []
+        },
+        {
+          "text": "or",
+          "start": 132.35,
+          "end": 132.59,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 132.59,
+          "end": 132.75,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 132.75,
+          "end": 132.91,
+          "alternates": []
+        },
+        {
+          "text": "self-catering?",
+          "start": 132.91,
+          "end": 134.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 133.77,
+      "end": 135.51,
+      "displayText": "We're very flexible",
+      "tokens": [
+        {
+          "text": "We're",
+          "start": 133.77,
+          "end": 134.27,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 134.27,
+          "end": 134.67,
+          "alternates": []
+        },
+        {
+          "text": "flexible",
+          "start": 134.67,
+          "end": 135.39,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 135.71,
+      "end": 145.11,
+      "displayText": "As long as you give us enough notice, we can cater for you or, if you prefer, you can just bring your own food and use the kitchen facilities.",
+      "tokens": [
+        {
+          "text": "As",
+          "start": 135.79,
+          "end": 136.03,
+          "alternates": []
+        },
+        {
+          "text": "long",
+          "start": 136.03,
+          "end": 136.19,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 136.27,
+          "end": 136.35,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 136.35,
+          "end": 136.51,
+          "alternates": []
+        },
+        {
+          "text": "give",
+          "start": 136.51,
+          "end": 136.67,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 136.67,
+          "end": 136.83,
+          "alternates": []
+        },
+        {
+          "text": "enough",
+          "start": 136.83,
+          "end": 137.07,
+          "alternates": []
+        },
+        {
+          "text": "notice,",
+          "start": 137.07,
+          "end": 137.63,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 137.71,
+          "end": 137.95,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 138.03,
+          "end": 138.35,
+          "alternates": []
+        },
+        {
+          "text": "cater",
+          "start": 138.35,
+          "end": 138.83,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 138.83,
+          "end": 139.07,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 139.07,
+          "end": 139.31,
+          "alternates": []
+        },
+        {
+          "text": "or,",
+          "start": 139.79,
+          "end": 140.19,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 140.35,
+          "end": 140.59,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 140.59,
+          "end": 140.75,
+          "alternates": []
+        },
+        {
+          "text": "prefer,",
+          "start": 140.75,
+          "end": 141.31,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 141.31,
+          "end": 141.55,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 141.55,
+          "end": 141.79,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 141.79,
+          "end": 142.11,
+          "alternates": []
+        },
+        {
+          "text": "bring",
+          "start": 142.19,
+          "end": 142.43,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 142.43,
+          "end": 142.59,
+          "alternates": []
+        },
+        {
+          "text": "own",
+          "start": 142.59,
+          "end": 142.91,
+          "alternates": []
+        },
+        {
+          "text": "food",
+          "start": 142.91,
+          "end": 143.31,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 143.31,
+          "end": 143.47,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 143.47,
+          "end": 143.87,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 143.87,
+          "end": 143.95,
+          "alternates": []
+        },
+        {
+          "text": "kitchen",
+          "start": 143.95,
+          "end": 144.27,
+          "alternates": []
+        },
+        {
+          "text": "facilities.",
+          "start": 144.27,
+          "end": 144.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 145.51,
+      "end": 148.87,
+      "displayText": "And some people prefer to eat out, which is also fine.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 145.59,
+          "end": 145.79,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 145.79,
+          "end": 146.03,
+          "alternates": []
+        },
+        {
+          "text": "people",
+          "start": 146.03,
+          "end": 146.43,
+          "alternates": []
+        },
+        {
+          "text": "prefer",
+          "start": 146.43,
+          "end": 146.75,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 146.83,
+          "end": 146.91,
+          "alternates": []
+        },
+        {
+          "text": "eat",
+          "start": 146.99,
+          "end": 147.15,
+          "alternates": []
+        },
+        {
+          "text": "out,",
+          "start": 147.15,
+          "end": 147.47,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 147.47,
+          "end": 147.71,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 147.71,
+          "end": 147.87,
+          "alternates": []
+        },
+        {
+          "text": "also",
+          "start": 147.95,
+          "end": 148.27,
+          "alternates": []
+        },
+        {
+          "text": "fine.",
+          "start": 148.27,
+          "end": 148.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 149.55,
+      "end": 150.07,
+      "displayText": "Fine",
+      "tokens": [
+        {
+          "text": "Fine",
+          "start": 149.63,
+          "end": 149.95,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 150.35,
+      "end": 153.11,
+      "displayText": "And I heard that your farm is organic",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 150.43,
+          "end": 150.99,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 151.07,
+          "end": 151.23,
+          "alternates": []
+        },
+        {
+          "text": "heard",
+          "start": 151.23,
+          "end": 151.47,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 151.47,
+          "end": 151.55,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 151.55,
+          "end": 151.63,
+          "alternates": []
+        },
+        {
+          "text": "farm",
+          "start": 151.63,
+          "end": 151.95,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 151.95,
+          "end": 152.03,
+          "alternates": []
+        },
+        {
+          "text": "organic",
+          "start": 152.35,
+          "end": 152.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 153.31,
+      "end": 156.35,
+      "displayText": "Does that mean that you only have crops and no animals?",
+      "tokens": [
+        {
+          "text": "Does",
+          "start": 153.39,
+          "end": 153.55,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 153.55,
+          "end": 153.79,
+          "alternates": []
+        },
+        {
+          "text": "mean",
+          "start": 153.79,
+          "end": 154.27,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 154.27,
+          "end": 154.43,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 154.43,
+          "end": 154.51,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 154.51,
+          "end": 154.75,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 154.75,
+          "end": 154.99,
+          "alternates": []
+        },
+        {
+          "text": "crops",
+          "start": 154.99,
+          "end": 155.47,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 155.47,
+          "end": 155.63,
+          "alternates": []
+        },
+        {
+          "text": "no",
+          "start": 155.63,
+          "end": 155.79,
+          "alternates": []
+        },
+        {
+          "text": "animals?",
+          "start": 155.79,
+          "end": 156.35,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 156.23,
+      "end": 158.39,
+      "displayText": "It doesn't, actually",
+      "tokens": [
+        {
+          "text": "It",
+          "start": 156.23,
+          "end": 157.31,
+          "alternates": []
+        },
+        {
+          "text": "doesn't,",
+          "start": 157.31,
+          "end": 157.71,
+          "alternates": []
+        },
+        {
+          "text": "actually",
+          "start": 157.71,
+          "end": 158.27,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 158.59,
+      "end": 162.79,
+      "displayText": "A lot of people seem to think that, but we do rear livestock as well",
+      "tokens": [
+        {
+          "text": "A",
+          "start": 158.67,
+          "end": 158.75,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 158.75,
+          "end": 158.91,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 158.91,
+          "end": 159.07,
+          "alternates": []
+        },
+        {
+          "text": "people",
+          "start": 159.07,
+          "end": 159.31,
+          "alternates": []
+        },
+        {
+          "text": "seem",
+          "start": 159.31,
+          "end": 159.55,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 159.63,
+          "end": 159.67,
+          "alternates": []
+        },
+        {
+          "text": "think",
+          "start": 159.67,
+          "end": 159.95,
+          "alternates": []
+        },
+        {
+          "text": "that,",
+          "start": 159.95,
+          "end": 160.19,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 160.43,
+          "end": 160.67,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 160.67,
+          "end": 160.91,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 160.91,
+          "end": 161.15,
+          "alternates": []
+        },
+        {
+          "text": "rear",
+          "start": 161.23,
+          "end": 161.55,
+          "alternates": []
+        },
+        {
+          "text": "livestock",
+          "start": 161.55,
+          "end": 162.19,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 162.19,
+          "end": 162.35,
+          "alternates": []
+        },
+        {
+          "text": "well",
+          "start": 162.35,
+          "end": 162.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 163.07,
+      "end": 165.35,
+      "displayText": "And so we have a wide range of food.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 163.15,
+          "end": 163.47,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 163.47,
+          "end": 163.63,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 163.63,
+          "end": 163.87,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 163.87,
+          "end": 164.03,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 164.03,
+          "end": 164.07,
+          "alternates": []
+        },
+        {
+          "text": "wide",
+          "start": 164.07,
+          "end": 164.35,
+          "alternates": []
+        },
+        {
+          "text": "range",
+          "start": 164.35,
+          "end": 164.67,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 164.67,
+          "end": 164.83,
+          "alternates": []
+        },
+        {
+          "text": "food.",
+          "start": 164.83,
+          "end": 165.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 166.05,
+      "end": 171.75,
+      "displayText": "Organic means it's all produced without the use of artificial fertilizers or pesticides.",
+      "tokens": [
+        {
+          "text": "Organic",
+          "start": 166.13,
+          "end": 166.67,
+          "alternates": []
+        },
+        {
+          "text": "means",
+          "start": 166.67,
+          "end": 166.91,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 166.91,
+          "end": 167.07,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 167.23,
+          "end": 167.47,
+          "alternates": []
+        },
+        {
+          "text": "produced",
+          "start": 167.47,
+          "end": 168.03,
+          "alternates": []
+        },
+        {
+          "text": "without",
+          "start": 168.03,
+          "end": 168.43,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 168.43,
+          "end": 168.51,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 168.51,
+          "end": 168.83,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 168.83,
+          "end": 168.91,
+          "alternates": []
+        },
+        {
+          "text": "artificial",
+          "start": 168.91,
+          "end": 169.55,
+          "alternates": []
+        },
+        {
+          "text": "fertilizers",
+          "start": 169.55,
+          "end": 170.43,
+          "alternates": []
+        },
+        {
+          "text": "or",
+          "start": 170.51,
+          "end": 170.75,
+          "alternates": []
+        },
+        {
+          "text": "pesticides.",
+          "start": 170.75,
+          "end": 171.63,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 172.07,
+      "end": 172.75,
+      "displayText": "I see",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 172.15,
+          "end": 172.3,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 172.3,
+          "end": 172.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 172.75,
+      "end": 173.91,
+      "displayText": "That sounds good",
+      "tokens": [
+        {
+          "text": "That",
+          "start": 172.75,
+          "end": 172.99,
+          "alternates": []
+        },
+        {
+          "text": "sounds",
+          "start": 172.99,
+          "end": 173.39,
+          "alternates": []
+        },
+        {
+          "text": "good",
+          "start": 173.39,
+          "end": 173.79,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 174.35,
+      "end": 181.31,
+      "displayText": "Could you tell me what sort of recreational activities are available, either at the centre or in the area?",
+      "tokens": [
+        {
+          "text": "Could",
+          "start": 174.43,
+          "end": 175.23,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 175.23,
+          "end": 175.55,
+          "alternates": []
+        },
+        {
+          "text": "tell",
+          "start": 175.87,
+          "end": 176.19,
+          "alternates": []
+        },
+        {
+          "text": "me",
+          "start": 176.19,
+          "end": 176.27,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 176.27,
+          "end": 176.43,
+          "alternates": []
+        },
+        {
+          "text": "sort",
+          "start": 176.43,
+          "end": 176.75,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 176.75,
+          "end": 176.99,
+          "alternates": []
+        },
+        {
+          "text": "recreational",
+          "start": 176.99,
+          "end": 177.79,
+          "alternates": []
+        },
+        {
+          "text": "activities",
+          "start": 177.79,
+          "end": 178.43,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 178.43,
+          "end": 178.51,
+          "alternates": []
+        },
+        {
+          "text": "available,",
+          "start": 178.59,
+          "end": 179.15,
+          "alternates": []
+        },
+        {
+          "text": "either",
+          "start": 179.23,
+          "end": 179.55,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 179.55,
+          "end": 179.71,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 179.71,
+          "end": 179.79,
+          "alternates": []
+        },
+        {
+          "text": "centre",
+          "start": 179.79,
+          "end": 180.27,
+          "alternates": []
+        },
+        {
+          "text": "or",
+          "start": 180.27,
+          "end": 180.59,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 180.59,
+          "end": 180.75,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 180.75,
+          "end": 180.99,
+          "alternates": []
+        },
+        {
+          "text": "area?",
+          "start": 180.99,
+          "end": 181.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 181.27,
+      "end": 182.75,
+      "displayText": "Yes",
+      "tokens": [
+        {
+          "text": "Yes",
+          "start": 181.27,
+          "end": 182.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 182.75,
+      "end": 185.67,
+      "displayText": "Here at the centre, we offer farm tours",
+      "tokens": [
+        {
+          "text": "Here",
+          "start": 182.75,
+          "end": 183.07,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 183.07,
+          "end": 183.15,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 183.15,
+          "end": 183.23,
+          "alternates": []
+        },
+        {
+          "text": "centre,",
+          "start": 183.23,
+          "end": 183.79,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 183.79,
+          "end": 184.03,
+          "alternates": []
+        },
+        {
+          "text": "offer",
+          "start": 184.03,
+          "end": 184.35,
+          "alternates": []
+        },
+        {
+          "text": "farm",
+          "start": 184.35,
+          "end": 184.91,
+          "alternates": []
+        },
+        {
+          "text": "tours",
+          "start": 184.91,
+          "end": 185.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 185.63,
+      "end": 187.03,
+      "displayText": "They're very popular.",
+      "tokens": [
+        {
+          "text": "They're",
+          "start": 185.71,
+          "end": 185.87,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 185.95,
+          "end": 186.27,
+          "alternates": []
+        },
+        {
+          "text": "popular.",
+          "start": 186.27,
+          "end": 186.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 187.37,
+      "end": 193.03,
+      "displayText": "One of the farm managers shows people around and explains some of the principles of organic farming.",
+      "tokens": [
+        {
+          "text": "One",
+          "start": 187.45,
+          "end": 187.606,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 187.606,
+          "end": 187.71,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 187.71,
+          "end": 187.79,
+          "alternates": []
+        },
+        {
+          "text": "farm",
+          "start": 187.79,
+          "end": 188.19,
+          "alternates": []
+        },
+        {
+          "text": "managers",
+          "start": 188.19,
+          "end": 188.59,
+          "alternates": []
+        },
+        {
+          "text": "shows",
+          "start": 188.59,
+          "end": 188.99,
+          "alternates": []
+        },
+        {
+          "text": "people",
+          "start": 188.99,
+          "end": 189.23,
+          "alternates": []
+        },
+        {
+          "text": "around",
+          "start": 189.23,
+          "end": 189.71,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 189.79,
+          "end": 190.03,
+          "alternates": []
+        },
+        {
+          "text": "explains",
+          "start": 190.03,
+          "end": 190.59,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 190.59,
+          "end": 190.83,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 190.83,
+          "end": 190.87,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 190.87,
+          "end": 190.91,
+          "alternates": []
+        },
+        {
+          "text": "principles",
+          "start": 190.91,
+          "end": 191.71,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 191.71,
+          "end": 191.79,
+          "alternates": []
+        },
+        {
+          "text": "organic",
+          "start": 191.79,
+          "end": 192.27,
+          "alternates": []
+        },
+        {
+          "text": "farming.",
+          "start": 192.27,
+          "end": 192.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 193.53,
+      "end": 201.75,
+      "displayText": "And for any visitors who are really keen, you let them drive a tractor or feed the animals and so on, with supervision, of course.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 193.61,
+          "end": 193.87,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 193.87,
+          "end": 193.95,
+          "alternates": []
+        },
+        {
+          "text": "any",
+          "start": 193.95,
+          "end": 194.11,
+          "alternates": []
+        },
+        {
+          "text": "visitors",
+          "start": 194.11,
+          "end": 194.59,
+          "alternates": []
+        },
+        {
+          "text": "who",
+          "start": 194.59,
+          "end": 194.67,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 194.67,
+          "end": 194.75,
+          "alternates": []
+        },
+        {
+          "text": "really",
+          "start": 194.75,
+          "end": 195.07,
+          "alternates": []
+        },
+        {
+          "text": "keen,",
+          "start": 195.07,
+          "end": 195.39,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 195.63,
+          "end": 195.71,
+          "alternates": []
+        },
+        {
+          "text": "let",
+          "start": 195.71,
+          "end": 195.87,
+          "alternates": []
+        },
+        {
+          "text": "them",
+          "start": 195.87,
+          "end": 196.03,
+          "alternates": []
+        },
+        {
+          "text": "drive",
+          "start": 196.03,
+          "end": 196.43,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 196.43,
+          "end": 196.47,
+          "alternates": []
+        },
+        {
+          "text": "tractor",
+          "start": 196.47,
+          "end": 196.99,
+          "alternates": []
+        },
+        {
+          "text": "or",
+          "start": 197.23,
+          "end": 197.63,
+          "alternates": []
+        },
+        {
+          "text": "feed",
+          "start": 197.63,
+          "end": 197.87,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 197.87,
+          "end": 198.03,
+          "alternates": []
+        },
+        {
+          "text": "animals",
+          "start": 198.03,
+          "end": 198.51,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 198.67,
+          "end": 198.75,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 198.75,
+          "end": 198.99,
+          "alternates": []
+        },
+        {
+          "text": "on,",
+          "start": 198.99,
+          "end": 199.15,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 199.55,
+          "end": 200.11,
+          "alternates": []
+        },
+        {
+          "text": "supervision,",
+          "start": 200.11,
+          "end": 200.99,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 200.99,
+          "end": 201.15,
+          "alternates": []
+        },
+        {
+          "text": "course.",
+          "start": 201.15,
+          "end": 201.63,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 201.83,
+      "end": 204.55,
+      "displayText": "I think a lot of our group would be interested in that",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 201.91,
+          "end": 201.984,
+          "alternates": []
+        },
+        {
+          "text": "think",
+          "start": 201.984,
+          "end": 202.356,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 202.356,
+          "end": 202.43,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 202.43,
+          "end": 202.75,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 202.75,
+          "end": 202.91,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 202.91,
+          "end": 203.07,
+          "alternates": []
+        },
+        {
+          "text": "group",
+          "start": 203.07,
+          "end": 203.31,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 203.31,
+          "end": 203.39,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 203.39,
+          "end": 203.63,
+          "alternates": []
+        },
+        {
+          "text": "interested",
+          "start": 203.63,
+          "end": 204.03,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 204.03,
+          "end": 204.19,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 204.19,
+          "end": 204.43,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 204.91,
+      "end": 207.23,
+      "displayText": "It'd make a change from factory work.",
+      "tokens": [
+        {
+          "text": "It'd",
+          "start": 204.99,
+          "end": 205.15,
+          "alternates": []
+        },
+        {
+          "text": "make",
+          "start": 205.15,
+          "end": 205.39,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 205.39,
+          "end": 205.47,
+          "alternates": []
+        },
+        {
+          "text": "change",
+          "start": 205.47,
+          "end": 205.95,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 205.95,
+          "end": 206.27,
+          "alternates": []
+        },
+        {
+          "text": "factory",
+          "start": 206.27,
+          "end": 206.75,
+          "alternates": []
+        },
+        {
+          "text": "work.",
+          "start": 206.75,
+          "end": 207.15,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 207.15,
+      "end": 210.15,
+      "displayText": "Well, if they fancy it, tell them to come prepared.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 207.23,
+          "end": 207.71,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 207.71,
+          "end": 207.95,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 207.95,
+          "end": 208.19,
+          "alternates": []
+        },
+        {
+          "text": "fancy",
+          "start": 208.19,
+          "end": 208.67,
+          "alternates": []
+        },
+        {
+          "text": "it,",
+          "start": 208.67,
+          "end": 208.75,
+          "alternates": []
+        },
+        {
+          "text": "tell",
+          "start": 208.83,
+          "end": 208.99,
+          "alternates": []
+        },
+        {
+          "text": "them",
+          "start": 208.99,
+          "end": 209.15,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 209.15,
+          "end": 209.23,
+          "alternates": []
+        },
+        {
+          "text": "come",
+          "start": 209.23,
+          "end": 209.47,
+          "alternates": []
+        },
+        {
+          "text": "prepared.",
+          "start": 209.47,
+          "end": 210.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 210.49,
+      "end": 213.67,
+      "displayText": "Plenty of old clothing, especially footwear.",
+      "tokens": [
+        {
+          "text": "Plenty",
+          "start": 210.57,
+          "end": 210.91,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 210.91,
+          "end": 210.99,
+          "alternates": []
+        },
+        {
+          "text": "old",
+          "start": 211.07,
+          "end": 211.55,
+          "alternates": []
+        },
+        {
+          "text": "clothing,",
+          "start": 211.55,
+          "end": 212.03,
+          "alternates": []
+        },
+        {
+          "text": "especially",
+          "start": 212.27,
+          "end": 212.91,
+          "alternates": []
+        },
+        {
+          "text": "footwear.",
+          "start": 212.91,
+          "end": 213.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 213.67,
+      "end": 216.15,
+      "displayText": "It can be very messy and wet.",
+      "tokens": [
+        {
+          "text": "It",
+          "start": 213.75,
+          "end": 213.874,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 213.874,
+          "end": 214.059,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 214.059,
+          "end": 214.183,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 214.183,
+          "end": 214.43,
+          "alternates": []
+        },
+        {
+          "text": "messy",
+          "start": 214.43,
+          "end": 214.83,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 215.23,
+          "end": 215.47,
+          "alternates": []
+        },
+        {
+          "text": "wet.",
+          "start": 215.47,
+          "end": 216.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 216.43,
+      "end": 216.99,
+      "displayText": "OK",
+      "tokens": [
+        {
+          "text": "OK",
+          "start": 216.51,
+          "end": 216.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 216.99,
+      "end": 217.79,
+      "displayText": "I'll warn them.",
+      "tokens": [
+        {
+          "text": "I'll",
+          "start": 216.99,
+          "end": 217.23,
+          "alternates": []
+        },
+        {
+          "text": "warn",
+          "start": 217.23,
+          "end": 217.63,
+          "alternates": []
+        },
+        {
+          "text": "them.",
+          "start": 217.63,
+          "end": 217.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 221.31,
+      "end": 223.51,
+      "displayText": "Before you hear the rest of the conversation,",
+      "tokens": [
+        {
+          "text": "Before",
+          "start": 221.39,
+          "end": 221.71,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 221.71,
+          "end": 221.87,
+          "alternates": []
+        },
+        {
+          "text": "hear",
+          "start": 221.87,
+          "end": 222.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 222.03,
+          "end": 222.11,
+          "alternates": []
+        },
+        {
+          "text": "rest",
+          "start": 222.11,
+          "end": 222.43,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 222.43,
+          "end": 222.47,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 222.47,
+          "end": 222.51,
+          "alternates": []
+        },
+        {
+          "text": "conversation,",
+          "start": 222.51,
+          "end": 223.39,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 223.75,
+      "end": 227.35,
+      "displayText": "you have some time to look at questions 5 to 10",
+      "tokens": [
+        {
+          "text": "you",
+          "start": 223.83,
+          "end": 223.95,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 223.95,
+          "end": 224.11,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 224.11,
+          "end": 224.27,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 224.27,
+          "end": 224.67,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 224.75,
+          "end": 224.83,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 224.83,
+          "end": 224.99,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 224.99,
+          "end": 225.15,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 225.15,
+          "end": 225.79,
+          "alternates": []
+        },
+        {
+          "text": "5",
+          "start": 226.03,
+          "end": 226.75,
+          "alternates": [
+            "five"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 226.75,
+          "end": 226.79,
+          "alternates": []
+        },
+        {
+          "text": "10",
+          "start": 226.79,
+          "end": 227.23,
+          "alternates": [
+            "ten"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "speaker": "B",
+      "isInstruction": true,
+      "start": 259.31,
+      "end": 262.79,
+      "displayText": "Now listen and answer questions 5 to 10",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 259.39,
+          "end": 259.63,
+          "alternates": []
+        },
+        {
+          "text": "listen",
+          "start": 259.63,
+          "end": 260.11,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 260.27,
+          "end": 260.43,
+          "alternates": []
+        },
+        {
+          "text": "answer",
+          "start": 260.43,
+          "end": 260.75,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 260.75,
+          "end": 261.39,
+          "alternates": []
+        },
+        {
+          "text": "5",
+          "start": 261.39,
+          "end": 261.47,
+          "alternates": [
+            "five"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 262.03,
+          "end": 262.11,
+          "alternates": []
+        },
+        {
+          "text": "10",
+          "start": 262.11,
+          "end": 262.67,
+          "alternates": [
+            "ten"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 265.49,
+      "end": 272.21,
+      "displayText": "And another type of activity we do is survival courses, but that's only for groups of five",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 265.57,
+          "end": 266.19,
+          "alternates": []
+        },
+        {
+          "text": "another",
+          "start": 266.19,
+          "end": 266.51,
+          "alternates": []
+        },
+        {
+          "text": "type",
+          "start": 266.91,
+          "end": 267.15,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 267.15,
+          "end": 267.31,
+          "alternates": []
+        },
+        {
+          "text": "activity",
+          "start": 267.31,
+          "end": 267.95,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 267.95,
+          "end": 268.11,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 268.11,
+          "end": 268.43,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 268.43,
+          "end": 268.59,
+          "alternates": []
+        },
+        {
+          "text": "survival",
+          "start": 268.59,
+          "end": 269.23,
+          "alternates": []
+        },
+        {
+          "text": "courses,",
+          "start": 269.23,
+          "end": 269.87,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 270.35,
+          "end": 270.51,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 270.51,
+          "end": 270.75,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 270.75,
+          "end": 271.07,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 271.07,
+          "end": 271.23,
+          "alternates": []
+        },
+        {
+          "text": "groups",
+          "start": 271.23,
+          "end": 271.63,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 271.63,
+          "end": 271.71,
+          "alternates": []
+        },
+        {
+          "text": "five",
+          "start": 271.71,
+          "end": 272.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 272.19,
+      "end": 275.11,
+      "displayText": "or more, and they've got to be acquaintances.",
+      "tokens": [
+        {
+          "text": "or",
+          "start": 272.21,
+          "end": 272.603,
+          "alternates": []
+        },
+        {
+          "text": "more,",
+          "start": 272.603,
+          "end": 273.39,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 273.39,
+          "end": 273.63,
+          "alternates": []
+        },
+        {
+          "text": "they've",
+          "start": 273.63,
+          "end": 273.79,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 273.79,
+          "end": 274.03,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 274.03,
+          "end": 274.07,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 274.07,
+          "end": 274.19,
+          "alternates": []
+        },
+        {
+          "text": "acquaintances.",
+          "start": 274.19,
+          "end": 274.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 275.23,
+      "end": 277.43,
+      "displayText": "They have to cooperate closely.",
+      "tokens": [
+        {
+          "text": "They",
+          "start": 275.31,
+          "end": 275.55,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 275.55,
+          "end": 275.79,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 275.79,
+          "end": 275.87,
+          "alternates": []
+        },
+        {
+          "text": "cooperate",
+          "start": 275.87,
+          "end": 276.67,
+          "alternates": []
+        },
+        {
+          "text": "closely.",
+          "start": 276.67,
+          "end": 277.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 277.95,
+      "end": 283.11,
+      "displayText": "These courses are very popular, especially with school groups, but adults seem to enjoy",
+      "tokens": [
+        {
+          "text": "These",
+          "start": 278.03,
+          "end": 278.19,
+          "alternates": []
+        },
+        {
+          "text": "courses",
+          "start": 278.19,
+          "end": 278.59,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 278.59,
+          "end": 278.83,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 278.83,
+          "end": 279.07,
+          "alternates": []
+        },
+        {
+          "text": "popular,",
+          "start": 279.07,
+          "end": 279.63,
+          "alternates": []
+        },
+        {
+          "text": "especially",
+          "start": 279.71,
+          "end": 280.19,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 280.19,
+          "end": 280.27,
+          "alternates": []
+        },
+        {
+          "text": "school",
+          "start": 280.27,
+          "end": 280.75,
+          "alternates": []
+        },
+        {
+          "text": "groups,",
+          "start": 280.75,
+          "end": 281.23,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 281.47,
+          "end": 281.87,
+          "alternates": []
+        },
+        {
+          "text": "adults",
+          "start": 281.87,
+          "end": 282.35,
+          "alternates": []
+        },
+        {
+          "text": "seem",
+          "start": 282.35,
+          "end": 282.51,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 282.59,
+          "end": 282.67,
+          "alternates": []
+        },
+        {
+          "text": "enjoy",
+          "start": 282.67,
+          "end": 282.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 283.95,
+      "end": 284.59,
+      "displayText": "them too.",
+      "tokens": [
+        {
+          "text": "them",
+          "start": 284.03,
+          "end": 284.35,
+          "alternates": []
+        },
+        {
+          "text": "too.",
+          "start": 284.35,
+          "end": 284.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 284.25,
+      "end": 287.11,
+      "displayText": "What do they involve, things like map reading?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 284.25,
+          "end": 284.477,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 284.477,
+          "end": 284.59,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 284.59,
+          "end": 284.75,
+          "alternates": []
+        },
+        {
+          "text": "involve,",
+          "start": 284.75,
+          "end": 285.31,
+          "alternates": []
+        },
+        {
+          "text": "things",
+          "start": 285.87,
+          "end": 286.11,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 286.11,
+          "end": 286.19,
+          "alternates": []
+        },
+        {
+          "text": "map",
+          "start": 286.19,
+          "end": 286.51,
+          "alternates": []
+        },
+        {
+          "text": "reading?",
+          "start": 286.51,
+          "end": 286.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 287.45,
+      "end": 289.67,
+      "displayText": "Well, not exactly.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 287.53,
+          "end": 288.59,
+          "alternates": []
+        },
+        {
+          "text": "not",
+          "start": 288.59,
+          "end": 288.75,
+          "alternates": []
+        },
+        {
+          "text": "exactly.",
+          "start": 288.75,
+          "end": 289.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 289.99,
+      "end": 296.15,
+      "displayText": "What it is, we've got a large area of woodland on the farm, and we run this course there.",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 290.07,
+          "end": 290.59,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 290.59,
+          "end": 290.75,
+          "alternates": []
+        },
+        {
+          "text": "is,",
+          "start": 290.75,
+          "end": 290.91,
+          "alternates": []
+        },
+        {
+          "text": "we've",
+          "start": 291.15,
+          "end": 291.47,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 291.47,
+          "end": 291.71,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 291.79,
+          "end": 291.87,
+          "alternates": []
+        },
+        {
+          "text": "large",
+          "start": 291.87,
+          "end": 292.43,
+          "alternates": []
+        },
+        {
+          "text": "area",
+          "start": 292.43,
+          "end": 292.75,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 292.83,
+          "end": 292.99,
+          "alternates": []
+        },
+        {
+          "text": "woodland",
+          "start": 292.99,
+          "end": 293.47,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 293.47,
+          "end": 293.63,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 293.63,
+          "end": 293.71,
+          "alternates": []
+        },
+        {
+          "text": "farm,",
+          "start": 293.71,
+          "end": 294.11,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 294.51,
+          "end": 294.75,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 294.75,
+          "end": 294.91,
+          "alternates": []
+        },
+        {
+          "text": "run",
+          "start": 294.91,
+          "end": 295.07,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 295.07,
+          "end": 295.23,
+          "alternates": []
+        },
+        {
+          "text": "course",
+          "start": 295.23,
+          "end": 295.63,
+          "alternates": []
+        },
+        {
+          "text": "there.",
+          "start": 295.63,
+          "end": 296.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 296.75,
+      "end": 303.35,
+      "displayText": "It's mainly about collecting food and water, lighting a fire without any equipment, that",
+      "tokens": [
+        {
+          "text": "It's",
+          "start": 296.83,
+          "end": 296.91,
+          "alternates": []
+        },
+        {
+          "text": "mainly",
+          "start": 296.91,
+          "end": 297.39,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 297.39,
+          "end": 297.87,
+          "alternates": []
+        },
+        {
+          "text": "collecting",
+          "start": 297.95,
+          "end": 298.43,
+          "alternates": []
+        },
+        {
+          "text": "food",
+          "start": 298.43,
+          "end": 298.99,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 298.99,
+          "end": 299.23,
+          "alternates": []
+        },
+        {
+          "text": "water,",
+          "start": 299.23,
+          "end": 300.11,
+          "alternates": []
+        },
+        {
+          "text": "lighting",
+          "start": 300.59,
+          "end": 301.07,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 301.07,
+          "end": 301.15,
+          "alternates": []
+        },
+        {
+          "text": "fire",
+          "start": 301.15,
+          "end": 301.63,
+          "alternates": []
+        },
+        {
+          "text": "without",
+          "start": 301.63,
+          "end": 301.95,
+          "alternates": []
+        },
+        {
+          "text": "any",
+          "start": 301.95,
+          "end": 302.11,
+          "alternates": []
+        },
+        {
+          "text": "equipment,",
+          "start": 302.11,
+          "end": 302.67,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 303.15,
+          "end": 303.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 303.41,
+      "end": 304.27,
+      "displayText": "kind of thing.",
+      "tokens": [
+        {
+          "text": "kind",
+          "start": 303.49,
+          "end": 303.73,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 303.73,
+          "end": 303.87,
+          "alternates": []
+        },
+        {
+          "text": "thing.",
+          "start": 303.87,
+          "end": 304.15,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 304.99,
+      "end": 306.95,
+      "displayText": "This weekend could be hard work.",
+      "tokens": [
+        {
+          "text": "This",
+          "start": 305.07,
+          "end": 305.47,
+          "alternates": []
+        },
+        {
+          "text": "weekend",
+          "start": 305.47,
+          "end": 305.95,
+          "alternates": []
+        },
+        {
+          "text": "could",
+          "start": 305.95,
+          "end": 306.03,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 306.03,
+          "end": 306.19,
+          "alternates": []
+        },
+        {
+          "text": "hard",
+          "start": 306.19,
+          "end": 306.43,
+          "alternates": []
+        },
+        {
+          "text": "work.",
+          "start": 306.43,
+          "end": 306.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 307.97,
+      "end": 310.31,
+      "displayText": "What about the area around the centre?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 308.05,
+          "end": 308.51,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 308.51,
+          "end": 308.75,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 308.75,
+          "end": 308.91,
+          "alternates": []
+        },
+        {
+          "text": "area",
+          "start": 308.91,
+          "end": 309.23,
+          "alternates": []
+        },
+        {
+          "text": "around",
+          "start": 309.23,
+          "end": 309.63,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 309.63,
+          "end": 309.67,
+          "alternates": []
+        },
+        {
+          "text": "centre?",
+          "start": 309.67,
+          "end": 310.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 311.47,
+      "end": 311.95,
+      "displayText": "What is there to do?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 311.55,
+          "end": 311.657,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 311.657,
+          "end": 311.71,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 311.71,
+          "end": 311.843,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 311.843,
+          "end": 311.897,
+          "alternates": []
+        },
+        {
+          "text": "do?",
+          "start": 311.897,
+          "end": 311.95,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 311.55,
+      "end": 315.03,
+      "displayText": "If you look at a map, you'll see that we're very well situated here.",
+      "tokens": [
+        {
+          "text": "If",
+          "start": 311.55,
+          "end": 311.71,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 311.71,
+          "end": 311.95,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 311.95,
+          "end": 312.11,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 312.11,
+          "end": 312.15,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 312.15,
+          "end": 312.19,
+          "alternates": []
+        },
+        {
+          "text": "map,",
+          "start": 312.19,
+          "end": 312.59,
+          "alternates": []
+        },
+        {
+          "text": "you'll",
+          "start": 312.59,
+          "end": 312.75,
+          "alternates": []
+        },
+        {
+          "text": "see",
+          "start": 312.75,
+          "end": 312.99,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 312.99,
+          "end": 313.07,
+          "alternates": []
+        },
+        {
+          "text": "we're",
+          "start": 313.07,
+          "end": 313.23,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 313.31,
+          "end": 313.63,
+          "alternates": []
+        },
+        {
+          "text": "well",
+          "start": 313.63,
+          "end": 313.87,
+          "alternates": []
+        },
+        {
+          "text": "situated",
+          "start": 313.87,
+          "end": 314.59,
+          "alternates": []
+        },
+        {
+          "text": "here.",
+          "start": 314.59,
+          "end": 314.91,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 315.71,
+      "end": 321.41,
+      "displayText": "Our centre's about midway between the Exmoor National Park, which is very popular for hill",
+      "tokens": [
+        {
+          "text": "Our",
+          "start": 315.79,
+          "end": 315.87,
+          "alternates": []
+        },
+        {
+          "text": "centre's",
+          "start": 315.87,
+          "end": 316.27,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 316.27,
+          "end": 316.67,
+          "alternates": []
+        },
+        {
+          "text": "midway",
+          "start": 316.67,
+          "end": 317.31,
+          "alternates": []
+        },
+        {
+          "text": "between",
+          "start": 317.31,
+          "end": 317.79,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 317.79,
+          "end": 318.03,
+          "alternates": []
+        },
+        {
+          "text": "Exmoor",
+          "start": 318.03,
+          "end": 318.43,
+          "alternates": []
+        },
+        {
+          "text": "National",
+          "start": 318.43,
+          "end": 318.91,
+          "alternates": []
+        },
+        {
+          "text": "Park,",
+          "start": 318.91,
+          "end": 319.55,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 319.79,
+          "end": 319.95,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 319.95,
+          "end": 320.11,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 320.27,
+          "end": 320.51,
+          "alternates": []
+        },
+        {
+          "text": "popular",
+          "start": 320.51,
+          "end": 320.99,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 320.99,
+          "end": 321.07,
+          "alternates": []
+        },
+        {
+          "text": "hill",
+          "start": 321.07,
+          "end": 321.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 321.33,
+      "end": 324.95,
+      "displayText": "walking, and the South Coast, which has very good beaches.",
+      "tokens": [
+        {
+          "text": "walking,",
+          "start": 321.41,
+          "end": 322.068,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 322.068,
+          "end": 322.35,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 322.35,
+          "end": 322.43,
+          "alternates": []
+        },
+        {
+          "text": "South",
+          "start": 322.43,
+          "end": 322.83,
+          "alternates": []
+        },
+        {
+          "text": "Coast,",
+          "start": 322.83,
+          "end": 323.31,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 323.47,
+          "end": 323.63,
+          "alternates": []
+        },
+        {
+          "text": "has",
+          "start": 323.63,
+          "end": 323.79,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 323.79,
+          "end": 324.03,
+          "alternates": []
+        },
+        {
+          "text": "good",
+          "start": 324.03,
+          "end": 324.27,
+          "alternates": []
+        },
+        {
+          "text": "beaches.",
+          "start": 324.27,
+          "end": 324.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 325.27,
+      "end": 327.35,
+      "displayText": "Are they both within walking distance?",
+      "tokens": [
+        {
+          "text": "Are",
+          "start": 325.35,
+          "end": 325.504,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 325.504,
+          "end": 325.71,
+          "alternates": []
+        },
+        {
+          "text": "both",
+          "start": 325.71,
+          "end": 326.11,
+          "alternates": []
+        },
+        {
+          "text": "within",
+          "start": 326.11,
+          "end": 326.43,
+          "alternates": []
+        },
+        {
+          "text": "walking",
+          "start": 326.43,
+          "end": 326.67,
+          "alternates": []
+        },
+        {
+          "text": "distance?",
+          "start": 326.67,
+          "end": 327.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 327.45,
+      "end": 332.59,
+      "displayText": "Well, they're both a bit far, unless you're very fit, but they're only about 30 minutes",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 327.53,
+          "end": 328.03,
+          "alternates": []
+        },
+        {
+          "text": "they're",
+          "start": 328.03,
+          "end": 328.27,
+          "alternates": []
+        },
+        {
+          "text": "both",
+          "start": 328.27,
+          "end": 328.51,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 328.59,
+          "end": 328.63,
+          "alternates": []
+        },
+        {
+          "text": "bit",
+          "start": 328.63,
+          "end": 328.75,
+          "alternates": []
+        },
+        {
+          "text": "far,",
+          "start": 328.75,
+          "end": 329.31,
+          "alternates": []
+        },
+        {
+          "text": "unless",
+          "start": 329.39,
+          "end": 329.87,
+          "alternates": []
+        },
+        {
+          "text": "you're",
+          "start": 329.87,
+          "end": 329.95,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 329.95,
+          "end": 330.27,
+          "alternates": []
+        },
+        {
+          "text": "fit,",
+          "start": 330.27,
+          "end": 330.67,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 331.07,
+          "end": 331.15,
+          "alternates": []
+        },
+        {
+          "text": "they're",
+          "start": 331.15,
+          "end": 331.31,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 331.31,
+          "end": 331.55,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 331.55,
+          "end": 331.87,
+          "alternates": []
+        },
+        {
+          "text": "30",
+          "start": 331.95,
+          "end": 332.27,
+          "alternates": [
+            "thirty"
+          ]
+        },
+        {
+          "text": "minutes",
+          "start": 332.27,
+          "end": 332.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 332.59,
+      "end": 338.71,
+      "displayText": "by road, and there's also a cycle path, which starts quite near here, about 10 minutes walk",
+      "tokens": [
+        {
+          "text": "by",
+          "start": 332.59,
+          "end": 332.963,
+          "alternates": []
+        },
+        {
+          "text": "road,",
+          "start": 332.963,
+          "end": 333.71,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 333.71,
+          "end": 333.87,
+          "alternates": []
+        },
+        {
+          "text": "there's",
+          "start": 333.87,
+          "end": 334.03,
+          "alternates": []
+        },
+        {
+          "text": "also",
+          "start": 334.03,
+          "end": 334.35,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 334.35,
+          "end": 334.39,
+          "alternates": []
+        },
+        {
+          "text": "cycle",
+          "start": 334.39,
+          "end": 334.91,
+          "alternates": []
+        },
+        {
+          "text": "path,",
+          "start": 334.91,
+          "end": 335.39,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 335.39,
+          "end": 335.63,
+          "alternates": []
+        },
+        {
+          "text": "starts",
+          "start": 335.63,
+          "end": 336.11,
+          "alternates": []
+        },
+        {
+          "text": "quite",
+          "start": 336.11,
+          "end": 336.35,
+          "alternates": []
+        },
+        {
+          "text": "near",
+          "start": 336.35,
+          "end": 336.91,
+          "alternates": []
+        },
+        {
+          "text": "here,",
+          "start": 336.91,
+          "end": 336.95,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 337.31,
+          "end": 337.79,
+          "alternates": []
+        },
+        {
+          "text": "10",
+          "start": 337.87,
+          "end": 338.03,
+          "alternates": [
+            "ten"
+          ]
+        },
+        {
+          "text": "minutes",
+          "start": 338.03,
+          "end": 338.27,
+          "alternates": []
+        },
+        {
+          "text": "walk",
+          "start": 338.27,
+          "end": 338.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 339.39,
+      "end": 340.03,
+      "displayText": "away.",
+      "tokens": [
+        {
+          "text": "away.",
+          "start": 339.47,
+          "end": 340.03,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 339.35,
+      "end": 341.67,
+      "displayText": "You can hire bikes at the starting point.",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 339.35,
+          "end": 339.554,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 339.554,
+          "end": 339.758,
+          "alternates": []
+        },
+        {
+          "text": "hire",
+          "start": 339.758,
+          "end": 340.03,
+          "alternates": []
+        },
+        {
+          "text": "bikes",
+          "start": 340.03,
+          "end": 340.51,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 340.51,
+          "end": 340.67,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 340.67,
+          "end": 340.71,
+          "alternates": []
+        },
+        {
+          "text": "starting",
+          "start": 340.71,
+          "end": 341.15,
+          "alternates": []
+        },
+        {
+          "text": "point.",
+          "start": 341.15,
+          "end": 341.55,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 342.59,
+      "end": 344.71,
+      "displayText": "What is there to do if the weather's bad?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 342.67,
+          "end": 343.07,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 343.07,
+          "end": 343.23,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 343.23,
+          "end": 343.31,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 343.31,
+          "end": 343.39,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 343.39,
+          "end": 343.55,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 343.55,
+          "end": 343.63,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 343.63,
+          "end": 343.71,
+          "alternates": []
+        },
+        {
+          "text": "weather's",
+          "start": 343.71,
+          "end": 344.11,
+          "alternates": []
+        },
+        {
+          "text": "bad?",
+          "start": 344.11,
+          "end": 344.59,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 344.91,
+      "end": 347.11,
+      "displayText": "I hope it won't be, but you never know.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 344.99,
+          "end": 345.059,
+          "alternates": []
+        },
+        {
+          "text": "hope",
+          "start": 345.059,
+          "end": 345.333,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 345.333,
+          "end": 345.47,
+          "alternates": []
+        },
+        {
+          "text": "won't",
+          "start": 345.47,
+          "end": 345.71,
+          "alternates": []
+        },
+        {
+          "text": "be,",
+          "start": 345.71,
+          "end": 345.95,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 345.95,
+          "end": 346.19,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 346.19,
+          "end": 346.43,
+          "alternates": []
+        },
+        {
+          "text": "never",
+          "start": 346.43,
+          "end": 346.67,
+          "alternates": []
+        },
+        {
+          "text": "know.",
+          "start": 346.67,
+          "end": 346.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 348.59,
+      "end": 348.99,
+      "displayText": "Yes, that's right.",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 348.67,
+          "end": 348.739,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 348.739,
+          "end": 348.876,
+          "alternates": []
+        },
+        {
+          "text": "right.",
+          "start": 348.876,
+          "end": 348.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 348.79,
+      "end": 354.59,
+      "displayText": "Well, on most Saturday evenings we show films here, and then once a month a group of local",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 348.79,
+          "end": 348.99,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 348.99,
+          "end": 349.23,
+          "alternates": []
+        },
+        {
+          "text": "most",
+          "start": 349.23,
+          "end": 349.63,
+          "alternates": []
+        },
+        {
+          "text": "Saturday",
+          "start": 349.63,
+          "end": 350.35,
+          "alternates": []
+        },
+        {
+          "text": "evenings",
+          "start": 350.35,
+          "end": 350.67,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 350.67,
+          "end": 350.75,
+          "alternates": []
+        },
+        {
+          "text": "show",
+          "start": 350.75,
+          "end": 350.99,
+          "alternates": []
+        },
+        {
+          "text": "films",
+          "start": 350.99,
+          "end": 351.47,
+          "alternates": []
+        },
+        {
+          "text": "here,",
+          "start": 351.47,
+          "end": 351.79,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 352.27,
+          "end": 352.51,
+          "alternates": []
+        },
+        {
+          "text": "then",
+          "start": 352.51,
+          "end": 352.83,
+          "alternates": []
+        },
+        {
+          "text": "once",
+          "start": 352.91,
+          "end": 353.23,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 353.23,
+          "end": 353.31,
+          "alternates": []
+        },
+        {
+          "text": "month",
+          "start": 353.31,
+          "end": 353.63,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 353.63,
+          "end": 353.71,
+          "alternates": []
+        },
+        {
+          "text": "group",
+          "start": 353.71,
+          "end": 354.03,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 354.03,
+          "end": 354.19,
+          "alternates": []
+        },
+        {
+          "text": "local",
+          "start": 354.19,
+          "end": 354.51,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 354.51,
+      "end": 357.35,
+      "displayText": "musicians performs in our meeting room.",
+      "tokens": [
+        {
+          "text": "musicians",
+          "start": 354.59,
+          "end": 355.225,
+          "alternates": []
+        },
+        {
+          "text": "performs",
+          "start": 355.225,
+          "end": 355.79,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 355.79,
+          "end": 355.87,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 355.87,
+          "end": 356.03,
+          "alternates": []
+        },
+        {
+          "text": "meeting",
+          "start": 356.03,
+          "end": 356.43,
+          "alternates": []
+        },
+        {
+          "text": "room.",
+          "start": 356.43,
+          "end": 357.23,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 357.87,
+      "end": 360.87,
+      "displayText": "And then Sherborne is only 14 miles away.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 357.95,
+          "end": 358.19,
+          "alternates": []
+        },
+        {
+          "text": "then",
+          "start": 358.19,
+          "end": 358.35,
+          "alternates": []
+        },
+        {
+          "text": "Sherborne",
+          "start": 358.35,
+          "end": 359.07,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 359.07,
+          "end": 359.15,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 359.15,
+          "end": 359.39,
+          "alternates": []
+        },
+        {
+          "text": "14",
+          "start": 359.39,
+          "end": 359.95,
+          "alternates": [
+            "fourteen"
+          ]
+        },
+        {
+          "text": "miles",
+          "start": 359.95,
+          "end": 360.35,
+          "alternates": []
+        },
+        {
+          "text": "away.",
+          "start": 360.35,
+          "end": 360.75,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 361.13,
+      "end": 366.31,
+      "displayText": "It's only a small town, but it's got a very good museum and an old abbey, which is well",
+      "tokens": [
+        {
+          "text": "It's",
+          "start": 361.21,
+          "end": 361.38,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 361.38,
+          "end": 361.55,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 361.55,
+          "end": 361.63,
+          "alternates": []
+        },
+        {
+          "text": "small",
+          "start": 361.63,
+          "end": 362.03,
+          "alternates": []
+        },
+        {
+          "text": "town,",
+          "start": 362.03,
+          "end": 362.51,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 362.51,
+          "end": 362.59,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 362.59,
+          "end": 362.75,
+          "alternates": []
+        },
+        {
+          "text": "got",
+          "start": 362.75,
+          "end": 362.91,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 362.91,
+          "end": 362.99,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 363.15,
+          "end": 363.39,
+          "alternates": []
+        },
+        {
+          "text": "good",
+          "start": 363.39,
+          "end": 363.63,
+          "alternates": []
+        },
+        {
+          "text": "museum",
+          "start": 363.63,
+          "end": 364.19,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 364.51,
+          "end": 364.67,
+          "alternates": []
+        },
+        {
+          "text": "an",
+          "start": 364.75,
+          "end": 364.83,
+          "alternates": []
+        },
+        {
+          "text": "old",
+          "start": 364.83,
+          "end": 365.07,
+          "alternates": []
+        },
+        {
+          "text": "abbey,",
+          "start": 365.07,
+          "end": 365.39,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 365.39,
+          "end": 365.63,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 365.63,
+          "end": 365.95,
+          "alternates": []
+        },
+        {
+          "text": "well",
+          "start": 365.95,
+          "end": 366.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 367.15,
+      "end": 367.63,
+      "displayText": "worth a visit.",
+      "tokens": [
+        {
+          "text": "worth",
+          "start": 367.23,
+          "end": 367.412,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 367.412,
+          "end": 367.452,
+          "alternates": []
+        },
+        {
+          "text": "visit.",
+          "start": 367.452,
+          "end": 367.63,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 367.31,
+      "end": 369.51,
+      "displayText": "Well, it sounds perfect for our purposes.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 367.31,
+          "end": 367.523,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 367.523,
+          "end": 367.63,
+          "alternates": []
+        },
+        {
+          "text": "sounds",
+          "start": 367.63,
+          "end": 367.95,
+          "alternates": []
+        },
+        {
+          "text": "perfect",
+          "start": 367.95,
+          "end": 368.43,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 368.43,
+          "end": 368.59,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 368.59,
+          "end": 368.75,
+          "alternates": []
+        },
+        {
+          "text": "purposes.",
+          "start": 368.75,
+          "end": 369.39,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 370.23,
+      "end": 372.95,
+      "displayText": "One last thing, what about prices?",
+      "tokens": [
+        {
+          "text": "One",
+          "start": 370.31,
+          "end": 370.59,
+          "alternates": []
+        },
+        {
+          "text": "last",
+          "start": 370.59,
+          "end": 370.91,
+          "alternates": []
+        },
+        {
+          "text": "thing,",
+          "start": 370.91,
+          "end": 371.39,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 371.39,
+          "end": 371.87,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 371.87,
+          "end": 372.19,
+          "alternates": []
+        },
+        {
+          "text": "prices?",
+          "start": 372.19,
+          "end": 372.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 373.31,
+      "end": 377.43,
+      "displayText": "I'm not sure yet, but there'll probably be about 15 of us.",
+      "tokens": [
+        {
+          "text": "I'm",
+          "start": 373.39,
+          "end": 373.63,
+          "alternates": []
+        },
+        {
+          "text": "not",
+          "start": 373.63,
+          "end": 373.79,
+          "alternates": []
+        },
+        {
+          "text": "sure",
+          "start": 373.79,
+          "end": 374.11,
+          "alternates": []
+        },
+        {
+          "text": "yet,",
+          "start": 374.11,
+          "end": 374.43,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 374.43,
+          "end": 374.67,
+          "alternates": []
+        },
+        {
+          "text": "there'll",
+          "start": 374.67,
+          "end": 375.15,
+          "alternates": []
+        },
+        {
+          "text": "probably",
+          "start": 375.15,
+          "end": 375.71,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 375.71,
+          "end": 375.95,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 375.95,
+          "end": 376.35,
+          "alternates": []
+        },
+        {
+          "text": "15",
+          "start": 376.35,
+          "end": 376.67,
+          "alternates": [
+            "fifteen"
+          ]
+        },
+        {
+          "text": "of",
+          "start": 376.75,
+          "end": 377.07,
+          "alternates": []
+        },
+        {
+          "text": "us.",
+          "start": 377.07,
+          "end": 377.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 378.27,
+      "end": 384.95,
+      "displayText": "We charge a standard £14 a head for accommodation, whether there are 10 or 20 of you or whatever,",
+      "tokens": [
+        {
+          "text": "We",
+          "start": 378.35,
+          "end": 378.39,
+          "alternates": []
+        },
+        {
+          "text": "charge",
+          "start": 378.39,
+          "end": 378.83,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 378.83,
+          "end": 378.91,
+          "alternates": []
+        },
+        {
+          "text": "standard",
+          "start": 378.91,
+          "end": 379.47,
+          "alternates": []
+        },
+        {
+          "text": "£14",
+          "start": 379.47,
+          "end": 379.79,
+          "alternates": [
+            "fourteen pounds",
+            "14"
+          ]
+        },
+        {
+          "text": "a",
+          "start": 379.79,
+          "end": 379.83,
+          "alternates": []
+        },
+        {
+          "text": "head",
+          "start": 380.43,
+          "end": 380.83,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 380.83,
+          "end": 380.99,
+          "alternates": []
+        },
+        {
+          "text": "accommodation,",
+          "start": 380.99,
+          "end": 381.79,
+          "alternates": []
+        },
+        {
+          "text": "whether",
+          "start": 382.11,
+          "end": 382.43,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 382.43,
+          "end": 382.67,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 382.67,
+          "end": 382.75,
+          "alternates": []
+        },
+        {
+          "text": "10",
+          "start": 382.75,
+          "end": 383.39,
+          "alternates": [
+            "ten"
+          ]
+        },
+        {
+          "text": "or",
+          "start": 383.39,
+          "end": 383.55,
+          "alternates": []
+        },
+        {
+          "text": "20",
+          "start": 383.55,
+          "end": 384.03,
+          "alternates": [
+            "twenty"
+          ]
+        },
+        {
+          "text": "of",
+          "start": 384.03,
+          "end": 384.19,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 384.19,
+          "end": 384.27,
+          "alternates": []
+        },
+        {
+          "text": "or",
+          "start": 384.27,
+          "end": 384.59,
+          "alternates": []
+        },
+        {
+          "text": "whatever,",
+          "start": 384.59,
+          "end": 384.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 386.19,
+      "end": 390.31,
+      "displayText": "and about £7 for cooked meals, depending on the menu you want.",
+      "tokens": [
+        {
+          "text": "and",
+          "start": 386.27,
+          "end": 386.366,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 386.366,
+          "end": 386.526,
+          "alternates": []
+        },
+        {
+          "text": "£7",
+          "start": 386.526,
+          "end": 386.59,
+          "alternates": [
+            "seven pounds"
+          ]
+        },
+        {
+          "text": "for",
+          "start": 386.59,
+          "end": 386.63,
+          "alternates": []
+        },
+        {
+          "text": "cooked",
+          "start": 386.63,
+          "end": 386.83,
+          "alternates": []
+        },
+        {
+          "text": "meals,",
+          "start": 387.79,
+          "end": 387.83,
+          "alternates": []
+        },
+        {
+          "text": "depending",
+          "start": 388.59,
+          "end": 388.63,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 389.07,
+          "end": 389.23,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 389.23,
+          "end": 389.31,
+          "alternates": []
+        },
+        {
+          "text": "menu",
+          "start": 389.31,
+          "end": 389.71,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 389.71,
+          "end": 389.87,
+          "alternates": []
+        },
+        {
+          "text": "want.",
+          "start": 389.87,
+          "end": 390.19,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 390.97,
+      "end": 395.43,
+      "displayText": "Use of the kitchen facilities is extra, as is the hire of the meeting room.",
+      "tokens": [
+        {
+          "text": "Use",
+          "start": 391.05,
+          "end": 391.31,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 391.31,
+          "end": 391.39,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 391.39,
+          "end": 391.47,
+          "alternates": []
+        },
+        {
+          "text": "kitchen",
+          "start": 391.47,
+          "end": 391.79,
+          "alternates": []
+        },
+        {
+          "text": "facilities",
+          "start": 391.79,
+          "end": 392.43,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 392.51,
+          "end": 392.67,
+          "alternates": []
+        },
+        {
+          "text": "extra,",
+          "start": 392.67,
+          "end": 393.39,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 393.71,
+          "end": 393.87,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 393.87,
+          "end": 394.11,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 394.11,
+          "end": 394.19,
+          "alternates": []
+        },
+        {
+          "text": "hire",
+          "start": 394.19,
+          "end": 394.51,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 394.51,
+          "end": 394.59,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 394.59,
+          "end": 394.67,
+          "alternates": []
+        },
+        {
+          "text": "meeting",
+          "start": 394.67,
+          "end": 395.07,
+          "alternates": []
+        },
+        {
+          "text": "room.",
+          "start": 395.07,
+          "end": 395.31,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 396.13,
+      "end": 399.99,
+      "displayText": "It depends really what exactly you want and for how many people.",
+      "tokens": [
+        {
+          "text": "It",
+          "start": 396.21,
+          "end": 396.27,
+          "alternates": []
+        },
+        {
+          "text": "depends",
+          "start": 396.27,
+          "end": 396.75,
+          "alternates": []
+        },
+        {
+          "text": "really",
+          "start": 396.75,
+          "end": 397.07,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 397.07,
+          "end": 397.47,
+          "alternates": []
+        },
+        {
+          "text": "exactly",
+          "start": 397.47,
+          "end": 397.87,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 397.87,
+          "end": 398.03,
+          "alternates": []
+        },
+        {
+          "text": "want",
+          "start": 398.03,
+          "end": 398.67,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 398.67,
+          "end": 398.83,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 398.83,
+          "end": 398.99,
+          "alternates": []
+        },
+        {
+          "text": "how",
+          "start": 398.99,
+          "end": 399.15,
+          "alternates": []
+        },
+        {
+          "text": "many",
+          "start": 399.15,
+          "end": 399.39,
+          "alternates": []
+        },
+        {
+          "text": "people.",
+          "start": 399.39,
+          "end": 399.87,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 400.43,
+      "end": 404.95,
+      "displayText": "Right, well, I've made a note of all that and I'll discuss it with the rest of the group.",
+      "tokens": [
+        {
+          "text": "Right,",
+          "start": 400.51,
+          "end": 400.99,
+          "alternates": []
+        },
+        {
+          "text": "well,",
+          "start": 400.99,
+          "end": 401.47,
+          "alternates": []
+        },
+        {
+          "text": "I've",
+          "start": 401.47,
+          "end": 401.79,
+          "alternates": []
+        },
+        {
+          "text": "made",
+          "start": 401.79,
+          "end": 401.95,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 401.95,
+          "end": 401.99,
+          "alternates": []
+        },
+        {
+          "text": "note",
+          "start": 401.99,
+          "end": 402.27,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 402.27,
+          "end": 402.43,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 402.43,
+          "end": 402.59,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 402.59,
+          "end": 402.99,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 402.99,
+          "end": 403.23,
+          "alternates": []
+        },
+        {
+          "text": "I'll",
+          "start": 403.23,
+          "end": 403.39,
+          "alternates": []
+        },
+        {
+          "text": "discuss",
+          "start": 403.39,
+          "end": 403.87,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 403.87,
+          "end": 403.91,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 403.91,
+          "end": 404.03,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 404.03,
+          "end": 404.11,
+          "alternates": []
+        },
+        {
+          "text": "rest",
+          "start": 404.11,
+          "end": 404.35,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 404.35,
+          "end": 404.51,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 404.51,
+          "end": 404.55,
+          "alternates": []
+        },
+        {
+          "text": "group.",
+          "start": 404.55,
+          "end": 404.83,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 405.61,
+      "end": 407.51,
+      "displayText": "Then I'll get back to you with a firm booking.",
+      "tokens": [
+        {
+          "text": "Then",
+          "start": 405.69,
+          "end": 405.95,
+          "alternates": []
+        },
+        {
+          "text": "I'll",
+          "start": 405.95,
+          "end": 405.99,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 405.99,
+          "end": 406.11,
+          "alternates": []
+        },
+        {
+          "text": "back",
+          "start": 406.11,
+          "end": 406.35,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 406.43,
+          "end": 406.47,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 406.47,
+          "end": 406.51,
+          "alternates": []
+        },
+        {
+          "text": "with",
+          "start": 406.51,
+          "end": 406.67,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 406.67,
+          "end": 406.75,
+          "alternates": []
+        },
+        {
+          "text": "firm",
+          "start": 406.75,
+          "end": 406.99,
+          "alternates": []
+        },
+        {
+          "text": "booking.",
+          "start": 406.99,
+          "end": 407.39,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 408.11,
+      "end": 409.11,
+      "displayText": "Can I do that by phone?",
+      "tokens": [
+        {
+          "text": "Can",
+          "start": 408.19,
+          "end": 408.35,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 408.35,
+          "end": 408.39,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 408.39,
+          "end": 408.43,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 408.43,
+          "end": 408.59,
+          "alternates": []
+        },
+        {
+          "text": "by",
+          "start": 408.59,
+          "end": 408.67,
+          "alternates": []
+        },
+        {
+          "text": "phone?",
+          "start": 408.67,
+          "end": 408.99,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 409.33,
+      "end": 414.79,
+      "displayText": "Yes, you can, but once you've made a booking we would need a deposit within five days to",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 409.41,
+          "end": 409.79,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 409.79,
+          "end": 409.83,
+          "alternates": []
+        },
+        {
+          "text": "can,",
+          "start": 409.83,
+          "end": 410.27,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 410.59,
+          "end": 410.83,
+          "alternates": []
+        },
+        {
+          "text": "once",
+          "start": 410.83,
+          "end": 411.07,
+          "alternates": []
+        },
+        {
+          "text": "you've",
+          "start": 411.07,
+          "end": 411.23,
+          "alternates": []
+        },
+        {
+          "text": "made",
+          "start": 411.23,
+          "end": 411.55,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 411.55,
+          "end": 411.59,
+          "alternates": []
+        },
+        {
+          "text": "booking",
+          "start": 411.59,
+          "end": 412.11,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 412.11,
+          "end": 412.19,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 412.19,
+          "end": 412.35,
+          "alternates": []
+        },
+        {
+          "text": "need",
+          "start": 412.35,
+          "end": 412.67,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 412.67,
+          "end": 412.75,
+          "alternates": []
+        },
+        {
+          "text": "deposit",
+          "start": 412.75,
+          "end": 413.31,
+          "alternates": []
+        },
+        {
+          "text": "within",
+          "start": 413.39,
+          "end": 413.71,
+          "alternates": []
+        },
+        {
+          "text": "five",
+          "start": 413.71,
+          "end": 414.11,
+          "alternates": []
+        },
+        {
+          "text": "days",
+          "start": 414.19,
+          "end": 414.51,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 414.59,
+          "end": 414.67,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 415.795,
+      "end": 416.515,
+      "displayText": "secure it.",
+      "tokens": [
+        {
+          "text": "secure",
+          "start": 415.875,
+          "end": 416.355,
+          "alternates": []
+        },
+        {
+          "text": "it.",
+          "start": 416.355,
+          "end": 416.515,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 415.715,
+      "end": 417.995,
+      "displayText": "Then you just pay the balance when you're here.",
+      "tokens": [
+        {
+          "text": "Then",
+          "start": 415.715,
+          "end": 416.006,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 416.006,
+          "end": 416.224,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 416.224,
+          "end": 416.515,
+          "alternates": []
+        },
+        {
+          "text": "pay",
+          "start": 416.515,
+          "end": 416.755,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 416.755,
+          "end": 416.835,
+          "alternates": []
+        },
+        {
+          "text": "balance",
+          "start": 416.835,
+          "end": 417.235,
+          "alternates": []
+        },
+        {
+          "text": "when",
+          "start": 417.235,
+          "end": 417.395,
+          "alternates": []
+        },
+        {
+          "text": "you're",
+          "start": 417.395,
+          "end": 417.475,
+          "alternates": []
+        },
+        {
+          "text": "here.",
+          "start": 417.475,
+          "end": 417.875,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 418.135,
+      "end": 419.355,
+      "displayText": "Oh, yes, of course.",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 418.215,
+          "end": 418.431,
+          "alternates": []
+        },
+        {
+          "text": "yes,",
+          "start": 418.431,
+          "end": 418.755,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 418.755,
+          "end": 418.835,
+          "alternates": []
+        },
+        {
+          "text": "course.",
+          "start": 418.835,
+          "end": 419.235,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 419.715,
+      "end": 422.875,
+      "displayText": "Could you give me the address, please?",
+      "tokens": [
+        {
+          "text": "Could",
+          "start": 419.795,
+          "end": 420.435,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 420.435,
+          "end": 420.595,
+          "alternates": []
+        },
+        {
+          "text": "give",
+          "start": 420.595,
+          "end": 420.915,
+          "alternates": []
+        },
+        {
+          "text": "me",
+          "start": 420.915,
+          "end": 421.555,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 421.555,
+          "end": 421.795,
+          "alternates": []
+        },
+        {
+          "text": "address,",
+          "start": 421.795,
+          "end": 422.275,
+          "alternates": []
+        },
+        {
+          "text": "please?",
+          "start": 422.275,
+          "end": 422.755,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 422.855,
+      "end": 423.795,
+      "displayText": "Yes",
+      "tokens": [
+        {
+          "text": "Yes",
+          "start": 422.935,
+          "end": 423.795,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 423.795,
+      "end": 428.155,
+      "displayText": "It's Winsham Farm, Cotehele Road.",
+      "tokens": [
+        {
+          "text": "It's",
+          "start": 423.795,
+          "end": 424.115,
+          "alternates": []
+        },
+        {
+          "text": "Winsham",
+          "start": 424.355,
+          "end": 424.995,
+          "alternates": []
+        },
+        {
+          "text": "Farm,",
+          "start": 424.995,
+          "end": 425.715,
+          "alternates": []
+        },
+        {
+          "text": "Cotehele",
+          "start": 426.835,
+          "end": 427.395,
+          "alternates": []
+        },
+        {
+          "text": "Road.",
+          "start": 427.395,
+          "end": 428.035,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 429.715,
+      "end": 432.915,
+      "displayText": "That's C-O-T-E-H-E-L-E, near Sherborne.",
+      "tokens": [
+        {
+          "text": "That's",
+          "start": 429.795,
+          "end": 429.978,
+          "alternates": []
+        },
+        {
+          "text": "C-O-T-E-H-E-L-E,",
+          "start": 429.978,
+          "end": 430.435,
+          "alternates": []
+        },
+        {
+          "text": "near",
+          "start": 430.435,
+          "end": 431.475,
+          "alternates": []
+        },
+        {
+          "text": "Sherborne.",
+          "start": 432.755,
+          "end": 432.795,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 438.355,
+      "end": 442.731,
+      "displayText": "And the postcode is S-H-12-1-L-Q.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 438.435,
+          "end": 438.778,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 438.778,
+          "end": 439.121,
+          "alternates": []
+        },
+        {
+          "text": "postcode",
+          "start": 439.121,
+          "end": 440.035,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 440.24,
+          "end": 440.446,
+          "alternates": []
+        },
+        {
+          "text": "S-H-12-1-L-Q.",
+          "start": 440.652,
+          "end": 442.611,
+          "alternates": [
+            "the end of part"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 443.507,
+      "end": 444.683,
+      "displayText": "Thank you.",
+      "tokens": [
+        {
+          "text": "Thank",
+          "start": 443.587,
+          "end": 444.197,
+          "alternates": []
+        },
+        {
+          "text": "you.",
+          "start": 444.197,
+          "end": 444.563,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 449.795,
+      "end": 450.168,
+      "displayText": "That is the end of part one.",
+      "tokens": [
+        {
+          "text": "That",
+          "start": 449.875,
+          "end": 449.928,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 449.928,
+          "end": 449.968,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 449.968,
+          "end": 450.008,
+          "alternates": []
+        },
+        {
+          "text": "end",
+          "start": 450.008,
+          "end": 450.048,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 450.048,
+          "end": 450.088,
+          "alternates": []
+        },
+        {
+          "text": "part",
+          "start": 450.088,
+          "end": 450.128,
+          "alternates": []
+        },
+        {
+          "text": "one.",
+          "start": 450.128,
+          "end": 450.168,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 449.755,
+      "end": 452.155,
+      "displayText": "You now have some time to check your answers.",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 449.755,
+          "end": 449.944,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 449.944,
+          "end": 450.133,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 450.133,
+          "end": 450.262,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 450.391,
+          "end": 450.521,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 450.65,
+          "end": 450.779,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 450.908,
+          "end": 451.038,
+          "alternates": []
+        },
+        {
+          "text": "check",
+          "start": 451.167,
+          "end": 451.296,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 451.425,
+          "end": 451.555,
+          "alternates": []
+        },
+        {
+          "text": "answers.",
+          "start": 451.555,
+          "end": 452.035,
+          "alternates": []
+        }
+      ]
+    }
+  ],
+  "spellingItems": [
+    {
+      "id": "sp-1",
+      "kind": "number",
+      "start": 83.23,
+      "end": 89.59,
+      "prompt": "Number",
+      "answer": "38",
+      "acceptedAnswers": [
+        "38"
+      ]
+    },
+    {
+      "id": "sp-2",
+      "kind": "number",
+      "start": 223.75,
+      "end": 227.73,
+      "prompt": "Number",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ]
+    },
+    {
+      "id": "sp-3",
+      "kind": "number",
+      "start": 327.45,
+      "end": 332.77,
+      "prompt": "Number",
+      "answer": "30",
+      "acceptedAnswers": [
+        "30"
+      ]
+    },
+    {
+      "id": "sp-4",
+      "kind": "number",
+      "start": 332.59,
+      "end": 338.71,
+      "prompt": "Number",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ]
+    },
+    {
+      "id": "sp-5",
+      "kind": "number",
+      "start": 357.87,
+      "end": 360.87,
+      "prompt": "Number",
+      "answer": "14",
+      "acceptedAnswers": [
+        "14"
+      ]
+    },
+    {
+      "id": "sp-6",
+      "kind": "number",
+      "start": 373.31,
+      "end": 377.43,
+      "prompt": "Number",
+      "answer": "15",
+      "acceptedAnswers": [
+        "15"
+      ]
+    },
+    {
+      "id": "sp-7",
+      "kind": "price",
+      "start": 378.27,
+      "end": 384.95,
+      "prompt": "Price",
+      "answer": "£14",
+      "acceptedAnswers": [
+        "£14",
+        "14"
+      ]
+    },
+    {
+      "id": "sp-8",
+      "kind": "number",
+      "start": 378.27,
+      "end": 384.95,
+      "prompt": "Number",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ]
+    },
+    {
+      "id": "sp-9",
+      "kind": "number",
+      "start": 378.27,
+      "end": 384.95,
+      "prompt": "Number",
+      "answer": "20",
+      "acceptedAnswers": [
+        "20"
+      ]
+    },
+    {
+      "id": "sp-10",
+      "kind": "price",
+      "start": 386.026,
+      "end": 390.31,
+      "prompt": "Price",
+      "answer": "£7",
+      "acceptedAnswers": [
+        "£7",
+        "7"
+      ]
+    },
+    {
+      "id": "sp-11",
+      "kind": "name",
+      "start": 429.478,
+      "end": 432.915,
+      "prompt": "Name",
+      "answer": "Cotehele",
+      "acceptedAnswers": [
+        "Cotehele"
+      ]
+    },
+    {
+      "id": "spell-sh121lq",
+      "kind": "postcode",
+      "start": 438.3,
+      "end": 443.0,
+      "prompt": "Postcode",
+      "answer": "SH12 1LQ",
+      "acceptedAnswers": [
+        "SH12 1LQ",
+        "SH121LQ"
+      ]
+    },
+    {
+      "id": "sp-12",
+      "kind": "number",
+      "start": 438.355,
+      "end": 443.111,
+      "prompt": "Number",
+      "answer": "12",
+      "acceptedAnswers": [
+        "12"
+      ]
+    }
+  ],
+  "answerItems": [
+    {
+      "questionNumber": 1,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "The centre has enough accommodation for ____",
+      "options": [
+        "A 18 people.",
+        "B 20 people.",
+        "C 38 people."
+      ],
+      "windowStart": 80.0,
+      "windowEnd": 95.0,
+      "acceptedAnswers": [
+        "C"
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "The meeting room is currently ____",
+      "options": [
+        "A unavailable",
+        "B flooded",
+        "C booked"
+      ],
+      "windowStart": 102.0,
+      "windowEnd": 119.0,
+      "acceptedAnswers": [
+        "A"
+      ],
+      "distractor": {
+        "trapText": "large meeting room, which can be booked by groups in advance",
+        "trapTime": 105.0,
+        "answerTime": 114.0,
+        "pattern": "negation",
+        "explanation": "Speaker mentions booking the meeting room, then clarifies it was flooded and is out of use just now."
+      }
+    },
+    {
+      "questionNumber": 3,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "Visitors must tell the centre in advance if they want to ____",
+      "options": [
+        "A use the centre's kitchen.",
+        "B have meals cooked for them.",
+        "C eat at restaurants outside."
+      ],
+      "windowStart": 130.0,
+      "windowEnd": 149.0,
+      "acceptedAnswers": [
+        "B"
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "All visitors on the tour of the farm can ____",
+      "options": [
+        "A get information about organic farming.",
+        "B help to feed the animals.",
+        "C watch a tractor demonstration."
+      ],
+      "windowStart": 182.0,
+      "windowEnd": 202.0,
+      "acceptedAnswers": [
+        "B"
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "On the survival course people have to ____",
+      "options": [
+        "A learn to use a map.",
+        "B find their own food.",
+        "C run through woodland."
+      ],
+      "windowStart": 284.0,
+      "windowEnd": 304.5,
+      "acceptedAnswers": [
+        "B"
+      ],
+      "distractor": {
+        "trapText": "things like map reading?",
+        "trapTime": 285.5,
+        "answerTime": 298.0,
+        "pattern": "negation",
+        "explanation": "Caller asks about map reading; host replies 'Well, not exactly' and explains collecting food and water."
+      }
+    },
+    {
+      "questionNumber": 6,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "From the centre it is easy to walk to ____",
+      "options": [
+        "A Exmoor National Park.",
+        "B the beach.",
+        "C a cycling route."
+      ],
+      "windowStart": 325.0,
+      "windowEnd": 342.0,
+      "acceptedAnswers": [
+        "C"
+      ],
+      "distractor": {
+        "trapText": "Exmoor National Park ... South Coast ... Are they both within walking distance?",
+        "trapTime": 326.0,
+        "answerTime": 335.0,
+        "pattern": "negation",
+        "explanation": "Both Exmoor and the beaches are 'a bit far', whereas the cycle path starts about 10 minutes' walk away."
+      }
+    },
+    {
+      "questionNumber": 7,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "If the weather is bad visitors can go to a ____",
+      "options": [
+        "A cinema",
+        "B theatre",
+        "C museum"
+      ],
+      "windowStart": 348.0,
+      "windowEnd": 368.0,
+      "acceptedAnswers": [
+        "C"
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "questionType": "multiple_choice",
+      "promptWithBlank": "Groups who wish to stay at the centre must pay ____",
+      "options": [
+        "A part of the cost in advance.",
+        "B all of the cost in advance.",
+        "C all of the cost on arrival."
+      ],
+      "windowStart": 408.0,
+      "windowEnd": 419.0,
+      "acceptedAnswers": [
+        "A"
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "label": "Write ONE WORD AND/OR NUMBERS for each answer."
+      },
+      "promptWithBlank": "Address: Winsham Farm, ____ Rd, Near Sherborne",
+      "windowStart": 422.5,
+      "windowEnd": 434.0,
+      "acceptedAnswers": [
+        "COTEHELE"
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "label": "Write ONE WORD AND/OR NUMBERS for each answer."
+      },
+      "promptWithBlank": "Postcode: ____",
+      "windowStart": 436.0,
+      "windowEnd": 444.5,
+      "acceptedAnswers": [
+        "SH12 1LQ"
+      ]
+    }
+  ]
+}

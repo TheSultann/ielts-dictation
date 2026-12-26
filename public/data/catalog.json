@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26T14:34:49Z",
+  "lessons": [
+    {
+      "id": "practice-t1-p1",
+      "slug": "practice-test-1-part-1",
+      "book": "IELTS Practice Test 1",
+      "testNumber": 1,
+      "partNumber": 1,
+      "title": "Winsham Farm Residential Centre",
+      "level": "B2",
+      "durationSec": 453.3,
+      "dataPath": "data/lessons/practice-t1/practice-t1-p1.json",
+      "counts": {
+        "segments": 103,
+        "spelling": 13,
+        "answers": 10,
+        "distractors": 3
+      }
+    },
+    {
+      "id": "practice-t1-p2",
+      "slug": "practice-test-1-part-2",
+      "book": "IELTS Practice Test 1",
+      "testNumber": 1,
+      "partNumber": 2,
+      "title": "Student Vacation Jobs Survey",
+      "level": "B2",
+      "durationSec": 328.4,
+      "dataPath": "data/lessons/practice-t1/practice-t1-p2.json",
+      "counts": {
+        "segments": 57,
+        "spelling": 0,
+        "answers": 10,
+        "distractors": 0
+      }
+    },
+    {
+      "id": "practice-t1-p3",
+      "slug": "practice-test-1-part-3",
+      "book": "IELTS Practice Test 1",
+      "testNumber": 1,
+      "partNumber": 3,
+      "title": "Geology Study Syndicate",
+      "level": "B2",
+      "durationSec": 337.8,
+      "dataPath": "data/lessons/practice-t1/practice-t1-p3.json",
+      "counts": {
+        "segments": 101,
+        "spelling": 9,
+        "answers": 10,
+        "distractors": 3
+      }
+    },
+    {
+      "id": "practice-t1-p4",
+      "slug": "practice-test-1-part-4",
+      "book": "IELTS Practice Test 1",
+      "testNumber": 1,
+      "partNumber": 4,
+      "title": "Health on the Night Shift",
+      "level": "B2",
+      "durationSec": 445.0,
+      "dataPath": "data/lessons/practice-t1/practice-t1-p4.json",
+      "counts": {
+        "segments": 66,
+        "spelling": 3,
+        "answers": 10,
+        "distractors": 0
+      }
+    }
+  ]
+}

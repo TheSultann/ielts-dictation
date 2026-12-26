@@ -1,0 +1,6364 @@
+{
+  "schemaVersion": 1,
+  "id": "practice-t1-p3",
+  "book": "IELTS Practice Test 1",
+  "testNumber": 1,
+  "partNumber": 3,
+  "title": "Geology Study Syndicate",
+  "level": "B2",
+  "audioPath": "ielts/practice/test1-part3.m4a",
+  "durationSec": 337.8,
+  "peaks": [
+    0.0,
+    0.0,
+    0.7502,
+    0.7513,
+    0.6991,
+    0.7467,
+    0.0324,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.547,
+    0.6733,
+    0.4123,
+    0.7117,
+    0.5579,
+    0.564,
+    0.94,
+    0.886,
+    0.8484,
+    0.488,
+    0.4705,
+    0.6605,
+    0.8357,
+    0.6356,
+    0.4859,
+    0.6092,
+    0.6145,
+    0.1718,
+    0.7861,
+    0.7447,
+    0.6414,
+    0.452,
+    0.3003,
+    0.0003,
+    0.0,
+    0.7164,
+    0.5146,
+    0.7753,
+    0.855,
+    0.6175,
+    0.6879,
+    0.5212,
+    0.5362,
+    0.6432,
+    0.5574,
+    0.6967,
+    0.3244,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.446,
+    0.9171,
+    0.7484,
+    0.7797,
+    0.5848,
+    0.6943,
+    0.4669,
+    0.6282,
+    0.5123,
+    0.7402,
+    0.5448,
+    0.037,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.7179,
+    0.5631,
+    0.7179,
+    0.6226,
+    0.6638,
+    0.7388,
+    0.3755,
+    0.3144,
+    0.0518,
+    0.4317,
+    0.2867,
+    0.3607,
+    0.3644,
+    0.0825,
+    0.4142,
+    0.3745,
+    0.2839,
+    0.1703,
+    0.6617,
+    0.4945,
+    0.3506,
+    0.3044,
+    0.3873,
+    0.2113,
+    0.4757,
+    0.4441,
+    0.3352,
+    0.2168,
+    0.6822,
+    0.4819,
+    0.5286,
+    0.4785,
+    0.4531,
+    0.5199,
+    0.3736,
+    0.2552,
+    0.1326,
+    0.28,
+    0.3884,
+    0.0025,
+    0.5369,
+    0.4687,
+    0.4083,
+    0.4426,
+    0.1559,
+    0.0643,
+    0.4448,
+    0.4711,
+    0.5173,
+    0.7412,
+    0.6401,
+    0.5898,
+    0.2776,
+    0.4461,
+    0.5365,
+    0.3471,
+    0.6605,
+    0.5116,
+    0.4436,
+    0.2595,
+    0.391,
+    0.7795,
+    0.2542,
+    0.2612,
+    0.7443,
+    0.6737,
+    0.6797,
+    0.5158,
+    0.4718,
+    0.4722,
+    0.5529,
+    0.4826,
+    0.7023,
+    0.578,
+    0.5403,
+    0.4597,
+    0.5943,
+    0.483,
+    0.5385,
+    0.5892,
+    0.1316,
+    0.7143,
+    0.6313,
+    0.4715,
+    0.5218,
+    0.5794,
+    0.4152,
+    0.4131,
+    0.441,
+    0.0017,
+    0.0005,
+    0.6834,
+    0.6729,
+    0.5833,
+    0.3025,
+    0.6321,
+    0.6458,
+    0.2805,
+    0.2319,
+    0.2051,
+    0.2959,
+    0.477,
+    0.4833,
+    0.2885,
+    0.1817,
+    0.7584,
+    0.5985,
+    0.6002,
+    0.6488,
+    0.5262,
+    0.616,
+    0.4443,
+    0.0009,
+    0.6096,
+    0.4585,
+    0.0218,
+    0.6228,
+    0.6567,
+    0.5624,
+    0.6699,
+    0.4204,
+    0.4125,
+    0.4877,
+    0.5665,
+    0.4385,
+    0.4729,
+    0.1631,
+    0.0097,
+    0.4872,
+    0.3913,
+    0.4685,
+    0.5128,
+    0.5442,
+    0.3826,
+    0.6945,
+    0.4094,
+    0.3917,
+    0.1568,
+    0.3887,
+    0.6225,
+    0.4313,
+    0.4333,
+    0.6204,
+    0.5382,
+    0.4076,
+    0.4998,
+    0.4833,
+    0.6478,
+    0.3851,
+    0.5635,
+    0.6552,
+    0.2213,
+    0.213,
+    0.0154,
+    0.0042,
+    0.0436,
+    0.646,
+    0.7119,
+    0.6646,
+    0.7186,
+    0.5823,
+    0.6559,
+    0.5323,
+    0.5529,
+    0.4751,
+    0.2599,
+    0.5704,
+    0.6458,
+    0.6571,
+    0.6895,
+    0.5107,
+    0.0201,
+    0.7919,
+    0.5199,
+    0.6398,
+    0.5006,
+    0.6234,
+    0.4708,
+    0.0135,
+    0.5552,
+    0.6729,
+    0.6,
+    0.5715,
+    0.4104,
+    0.5319,
+    0.6555,
+    0.3221,
+    0.3526,
+    0.3929,
+    0.5353,
+    0.445,
+    0.6356,
+    0.389,
+    0.0254,
+    0.0007,
+    0.6382,
+    0.6267,
+    0.6816,
+    0.652,
+    0.5708,
+    0.6616,
+    0.4393,
+    0.124,
+    0.5257,
+    0.3235,
+    0.5432,
+    0.4778,
+    0.3578,
+    0.7836,
+    0.54,
+    0.5486,
+    0.6666,
+    0.15,
+    0.4133,
+    0.4553,
+    0.4666,
+    0.11,
+    0.4961,
+    0.12,
+    0.0024,
+    0.0308,
+    0.6853,
+    0.4849,
+    0.487,
+    0.3446,
+    0.3329,
+    0.0739,
+    0.3536,
+    0.2242,
+    0.4416,
+    0.6979,
+    0.6239,
+    0.5042,
+    0.3937,
+    0.5279,
+    0.4512,
+    0.6405,
+    0.58,
+    0.5388,
+    0.4337,
+    0.585,
+    0.571,
+    0.3956,
+    0.5775,
+    0.7345,
+    0.5233,
+    0.3187,
+    0.4918,
+    0.3323,
+    0.2068,
+    0.0017,
+    0.4527,
+    0.4931,
+    0.0823,
+    0.5838,
+    0.5059,
+    0.5659,
+    0.6226,
+    0.5825,
+    0.509,
+    0.0872,
+    0.6211,
+    0.5084,
+    0.4513,
+    0.2281,
+    0.5139,
+    0.3833,
+    0.4237,
+    0.485,
+    0.4032,
+    0.3464,
+    0.3384,
+    0.2531,
+    0.7565,
+    0.4784,
+    0.615,
+    0.3073,
+    0.5479,
+    0.6398,
+    0.655,
+    0.555,
+    0.8596,
+    0.7161,
+    0.5383,
+    0.6817,
+    0.0345,
+    0.7743,
+    0.6522,
+    0.5258,
+    0.4601,
+    0.4119,
+    0.5157,
+    0.4023,
+    0.3529,
+    0.045,
+    0.4071,
+    0.435,
+    0.5042,
+    0.4483,
+    0.2534,
+    0.3312,
+    0.7142,
+    0.4042,
+    0.8553,
+    0.6586,
+    0.382,
+    0.4313,
+    0.2707,
+    0.2118,
+    0.31,
+    0.3774,
+    0.2118,
+    0.493,
+    0.0128,
+    0.3385,
+    0.2575,
+    0.3406,
+    0.2264,
+    0.1369,
+    0.3762,
+    0.3261,
+    0.3377,
+    0.3058,
+    0.3887,
+    0.4147,
+    0.0212,
+    0.6802,
+    0.6442,
+    0.4974,
+    0.5432,
+    0.4188,
+    0.4513,
+    0.2557,
+    0.4103,
+    0.3567,
+    0.3703,
+    0.496,
+    0.4726,
+    0.4577,
+    0.5205,
+    0.4834,
+    0.1513,
+    0.5611,
+    0.4359,
+    0.41,
+    0.0144,
+    0.5107,
+    0.4013,
+    0.4868,
+    0.5667,
+    0.0939,
+    0.3395,
+    0.4997,
+    0.3483,
+    0.4633,
+    0.009,
+    0.5361,
+    0.4516,
+    0.327,
+    0.0031,
+    0.5101,
+    0.5479,
+    0.7405,
+    0.5973,
+    0.4813,
+    0.5091,
+    0.5771,
+    0.3819,
+    0.0008,
+    0.6656,
+    0.6533,
+    0.6952,
+    0.2378,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.3642,
+    0.7227,
+    0.7795,
+    0.4549,
+    0.6562,
+    0.3964,
+    0.657,
+    0.6821,
+    0.7924,
+    0.7148,
+    0.4829,
+    0.5416,
+    0.5926,
+    0.6356,
+    0.7396,
+    0.0081,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.031,
+    0.8549,
+    0.4725,
+    0.6205,
+    0.6645,
+    0.6057,
+    0.689,
+    0.5967,
+    0.6615,
+    0.3499,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0002,
+    0.5762,
+    0.566,
+    0.6507,
+    0.4664,
+    0.5098,
+    0.378,
+    0.3251,
+    0.67,
+    0.6747,
+    0.5077,
+    0.5276,
+    0.4039,
+    0.4741,
+    0.3733,
+    0.5099,
+    0.3152,
+    0.3493,
+    0.2733,
+    0.2986,
+    0.373,
+    0.3314,
+    0.2098,
+    0.2064,
+    0.5445,
+    0.425,
+    0.2142,
+    0.233,
+    0.1856,
+    0.1721,
+    0.0586,
+    0.4554,
+    0.3748,
+    0.5174,
+    0.4426,
+    0.3975,
+    0.5582,
+    0.4862,
+    0.3625,
+    0.8702,
+    0.5552,
+    0.6277,
+    0.4163,
+    0.2899,
+    0.8105,
+    0.3827,
+    0.3044,
+    0.6355,
+    0.3716,
+    0.6991,
+    0.3853,
+    0.3076,
+    0.2722,
+    0.1744,
+    0.4781,
+    0.2681,
+    0.2775,
+    0.2755,
+    0.2739,
+    0.1903,
+    0.2663,
+    0.275,
+    0.2543,
+    0.2401,
+    0.551,
+    0.6097,
+    0.4832,
+    0.5513,
+    0.4653,
+    0.4355,
+    0.4549,
+    0.5332,
+    0.3477,
+    0.6106,
+    0.4609,
+    0.4841,
+    0.5916,
+    0.3595,
+    0.2361,
+    0.5836,
+    0.686,
+    0.6953,
+    0.3823,
+    0.7888,
+    0.5049,
+    0.3926,
+    0.4201,
+    0.4593,
+    0.3898,
+    0.1455,
+    0.164,
+    0.3242,
+    0.7665,
+    0.2073,
+    0.4901,
+    0.4992,
+    0.2471,
+    0.1831,
+    0.0015,
+    0.6738,
+    0.5234,
+    0.5212,
+    0.3735,
+    0.3153,
+    0.4607,
+    0.5315,
+    0.5928,
+    0.3083,
+    0.0244,
+    0.7043,
+    0.6804,
+    0.6368,
+    0.4875,
+    0.4169,
+    0.4309,
+    0.5337,
+    0.5718,
+    0.2991,
+    0.6683,
+    0.6687,
+    0.5224,
+    0.5615,
+    0.5078,
+    0.1733,
+    0.4804,
+    0.5686,
+    0.3212,
+    0.2858,
+    0.3966,
+    0.4176,
+    0.4021,
+    0.5964,
+    0.5014,
+    0.2986,
+    0.1639,
+    0.8171,
+    0.6463,
+    0.6825,
+    0.5396,
+    0.6577,
+    0.6274,
+    0.4445,
+    0.3795,
+    0.4518,
+    0.6254,
+    0.002,
+    0.6043,
+    0.4957,
+    0.4761,
+    0.25,
+    0.0028,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0,
+    0.7697,
+    0.8155,
+    0.5987,
+    0.9049,
+    0.5525,
+    0.0,
+    1.0,
+    0.7815,
+    0.6961,
+    0.7604,
+    0.7576,
+    0.447,
+    0.0094,
+    0.0,
+    0.0
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 3.08,
+      "end": 10.94,
+      "displayText": "You will hear three geology students, Andy, Bob and Helen, talking about forming a study",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 3.16,
+          "end": 3.411,
+          "alternates": []
+        },
+        {
+          "text": "will",
+          "start": 3.411,
+          "end": 3.746,
+          "alternates": []
+        },
+        {
+          "text": "hear",
+          "start": 3.746,
+          "end": 4.081,
+          "alternates": []
+        },
+        {
+          "text": "three",
+          "start": 4.081,
+          "end": 4.5,
+          "alternates": []
+        },
+        {
+          "text": "geology",
+          "start": 4.5,
+          "end": 4.54,
+          "alternates": []
+        },
+        {
+          "text": "students,",
+          "start": 4.54,
+          "end": 4.74,
+          "alternates": []
+        },
+        {
+          "text": "Andy,",
+          "start": 7.06,
+          "end": 7.1,
+          "alternates": []
+        },
+        {
+          "text": "Bob",
+          "start": 8.02,
+          "end": 8.06,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 8.06,
+          "end": 8.18,
+          "alternates": []
+        },
+        {
+          "text": "Helen,",
+          "start": 8.18,
+          "end": 8.66,
+          "alternates": []
+        },
+        {
+          "text": "talking",
+          "start": 9.06,
+          "end": 9.46,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 9.46,
+          "end": 9.78,
+          "alternates": []
+        },
+        {
+          "text": "forming",
+          "start": 9.78,
+          "end": 10.18,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 10.18,
+          "end": 10.34,
+          "alternates": []
+        },
+        {
+          "text": "study",
+          "start": 10.34,
+          "end": 10.82,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 10.86,
+      "end": 13.98,
+      "displayText": "syndicate for their forthcoming examinations.",
+      "tokens": [
+        {
+          "text": "syndicate",
+          "start": 10.94,
+          "end": 11.78,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 11.78,
+          "end": 11.86,
+          "alternates": []
+        },
+        {
+          "text": "their",
+          "start": 11.86,
+          "end": 12.02,
+          "alternates": []
+        },
+        {
+          "text": "forthcoming",
+          "start": 12.02,
+          "end": 12.66,
+          "alternates": []
+        },
+        {
+          "text": "examinations.",
+          "start": 12.74,
+          "end": 13.86,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "B",
+      "isInstruction": true,
+      "start": 14.82,
+      "end": 19.66,
+      "displayText": "First, you have some time to look at questions 21 to 25.",
+      "tokens": [
+        {
+          "text": "First,",
+          "start": 14.9,
+          "end": 15.38,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 15.62,
+          "end": 15.78,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 15.78,
+          "end": 15.94,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 15.94,
+          "end": 16.1,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 16.1,
+          "end": 16.5,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 16.58,
+          "end": 16.66,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 16.66,
+          "end": 16.82,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 16.82,
+          "end": 16.98,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 16.98,
+          "end": 17.62,
+          "alternates": []
+        },
+        {
+          "text": "21",
+          "start": 17.78,
+          "end": 18.58,
+          "alternates": [
+            "twenty one"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 18.58,
+          "end": 18.66,
+          "alternates": []
+        },
+        {
+          "text": "25.",
+          "start": 18.66,
+          "end": 19.54,
+          "alternates": [
+            "twenty five"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 51.38,
+      "end": 55.54,
+      "displayText": "Now listen carefully and answer questions 21 to 25.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 51.46,
+          "end": 51.7,
+          "alternates": []
+        },
+        {
+          "text": "listen",
+          "start": 51.7,
+          "end": 52.02,
+          "alternates": []
+        },
+        {
+          "text": "carefully",
+          "start": 52.02,
+          "end": 52.5,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 52.74,
+          "end": 52.82,
+          "alternates": []
+        },
+        {
+          "text": "answer",
+          "start": 52.82,
+          "end": 53.22,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 53.22,
+          "end": 53.86,
+          "alternates": []
+        },
+        {
+          "text": "21",
+          "start": 53.94,
+          "end": 54.9,
+          "alternates": [
+            "twenty one"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 54.9,
+          "end": 55.38,
+          "alternates": []
+        },
+        {
+          "text": "25.",
+          "start": 55.38,
+          "end": 55.42,
+          "alternates": [
+            "twenty five"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 59.06,
+      "end": 61.74,
+      "displayText": "Right then, are we ready, Bob, Helen?",
+      "tokens": [
+        {
+          "text": "Right",
+          "start": 59.14,
+          "end": 59.54,
+          "alternates": []
+        },
+        {
+          "text": "then,",
+          "start": 59.54,
+          "end": 59.86,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 59.86,
+          "end": 60.1,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 60.1,
+          "end": 60.26,
+          "alternates": []
+        },
+        {
+          "text": "ready,",
+          "start": 60.26,
+          "end": 60.66,
+          "alternates": []
+        },
+        {
+          "text": "Bob,",
+          "start": 60.74,
+          "end": 60.98,
+          "alternates": []
+        },
+        {
+          "text": "Helen?",
+          "start": 61.22,
+          "end": 61.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 62.82,
+      "end": 63.14,
+      "displayText": "Yeah.",
+      "tokens": [
+        {
+          "text": "Yeah.",
+          "start": 62.9,
+          "end": 63.14,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 62.92,
+      "end": 64.86,
+      "displayText": "And is someone taking notes for John?",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 62.92,
+          "end": 63.14,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 63.14,
+          "end": 63.22,
+          "alternates": []
+        },
+        {
+          "text": "someone",
+          "start": 63.22,
+          "end": 63.54,
+          "alternates": []
+        },
+        {
+          "text": "taking",
+          "start": 63.54,
+          "end": 63.86,
+          "alternates": []
+        },
+        {
+          "text": "notes",
+          "start": 63.86,
+          "end": 64.1,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 64.1,
+          "end": 64.26,
+          "alternates": []
+        },
+        {
+          "text": "John?",
+          "start": 64.26,
+          "end": 64.74,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 65.02,
+      "end": 66.72,
+      "displayText": "He's at a tutorial, isn't he?",
+      "tokens": [
+        {
+          "text": "He's",
+          "start": 65.1,
+          "end": 65.351,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 65.351,
+          "end": 65.477,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 65.477,
+          "end": 65.54,
+          "alternates": []
+        },
+        {
+          "text": "tutorial,",
+          "start": 65.54,
+          "end": 66.18,
+          "alternates": []
+        },
+        {
+          "text": "isn't",
+          "start": 66.18,
+          "end": 66.42,
+          "alternates": []
+        },
+        {
+          "text": "he?",
+          "start": 66.66,
+          "end": 66.7,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 66.7,
+      "end": 68.38,
+      "displayText": "Yeah, I'll let him know what we agree.",
+      "tokens": [
+        {
+          "text": "Yeah,",
+          "start": 66.72,
+          "end": 66.96,
+          "alternates": []
+        },
+        {
+          "text": "I'll",
+          "start": 66.96,
+          "end": 67.2,
+          "alternates": []
+        },
+        {
+          "text": "let",
+          "start": 67.2,
+          "end": 67.38,
+          "alternates": []
+        },
+        {
+          "text": "him",
+          "start": 67.38,
+          "end": 67.54,
+          "alternates": []
+        },
+        {
+          "text": "know",
+          "start": 67.54,
+          "end": 67.62,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 67.62,
+          "end": 67.78,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 67.78,
+          "end": 67.94,
+          "alternates": []
+        },
+        {
+          "text": "agree.",
+          "start": 67.94,
+          "end": 68.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 69.14,
+      "end": 69.86,
+      "displayText": "Good.",
+      "tokens": [
+        {
+          "text": "Good.",
+          "start": 69.22,
+          "end": 69.86,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 69.26,
+      "end": 74.14,
+      "displayText": "OK, well first thing is, has anyone apart from me actually been in a study syndicate",
+      "tokens": [
+        {
+          "text": "OK,",
+          "start": 69.26,
+          "end": 69.46,
+          "alternates": []
+        },
+        {
+          "text": "well",
+          "start": 69.46,
+          "end": 69.86,
+          "alternates": []
+        },
+        {
+          "text": "first",
+          "start": 69.86,
+          "end": 70.18,
+          "alternates": []
+        },
+        {
+          "text": "thing",
+          "start": 70.18,
+          "end": 70.34,
+          "alternates": []
+        },
+        {
+          "text": "is,",
+          "start": 70.34,
+          "end": 70.66,
+          "alternates": []
+        },
+        {
+          "text": "has",
+          "start": 71.14,
+          "end": 71.3,
+          "alternates": []
+        },
+        {
+          "text": "anyone",
+          "start": 71.3,
+          "end": 71.54,
+          "alternates": []
+        },
+        {
+          "text": "apart",
+          "start": 71.54,
+          "end": 71.94,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 71.94,
+          "end": 72.1,
+          "alternates": []
+        },
+        {
+          "text": "me",
+          "start": 72.1,
+          "end": 72.26,
+          "alternates": []
+        },
+        {
+          "text": "actually",
+          "start": 72.26,
+          "end": 72.58,
+          "alternates": []
+        },
+        {
+          "text": "been",
+          "start": 72.58,
+          "end": 72.9,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 72.9,
+          "end": 73.06,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 73.06,
+          "end": 73.1,
+          "alternates": []
+        },
+        {
+          "text": "study",
+          "start": 73.14,
+          "end": 73.54,
+          "alternates": []
+        },
+        {
+          "text": "syndicate",
+          "start": 73.54,
+          "end": 74.02,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 74.98,
+      "end": 75.5,
+      "displayText": "before?",
+      "tokens": [
+        {
+          "text": "before?",
+          "start": 75.06,
+          "end": 75.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 76.02,
+      "end": 76.34,
+      "displayText": "No.",
+      "tokens": [
+        {
+          "text": "No.",
+          "start": 76.1,
+          "end": 76.34,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 76.24,
+      "end": 78.22,
+      "displayText": "What does it actually involve, Andy?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 76.24,
+          "end": 76.34,
+          "alternates": []
+        },
+        {
+          "text": "does",
+          "start": 76.34,
+          "end": 76.5,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 76.5,
+          "end": 76.58,
+          "alternates": []
+        },
+        {
+          "text": "actually",
+          "start": 76.58,
+          "end": 76.98,
+          "alternates": []
+        },
+        {
+          "text": "involve,",
+          "start": 76.98,
+          "end": 77.62,
+          "alternates": []
+        },
+        {
+          "text": "Andy?",
+          "start": 77.62,
+          "end": 78.1,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 78.74,
+      "end": 84.38,
+      "displayText": "Well, the idea is that it's a way for us, for students to study together without a teacher.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 78.82,
+          "end": 79.06,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 79.06,
+          "end": 79.3,
+          "alternates": []
+        },
+        {
+          "text": "idea",
+          "start": 79.3,
+          "end": 79.78,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 79.78,
+          "end": 80.1,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 80.1,
+          "end": 80.26,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 80.26,
+          "end": 80.42,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 80.42,
+          "end": 80.5,
+          "alternates": []
+        },
+        {
+          "text": "way",
+          "start": 80.5,
+          "end": 80.74,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 80.74,
+          "end": 80.9,
+          "alternates": []
+        },
+        {
+          "text": "us,",
+          "start": 80.9,
+          "end": 81.22,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 81.54,
+          "end": 81.78,
+          "alternates": []
+        },
+        {
+          "text": "students",
+          "start": 81.78,
+          "end": 82.5,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 82.58,
+          "end": 82.74,
+          "alternates": []
+        },
+        {
+          "text": "study",
+          "start": 82.74,
+          "end": 83.14,
+          "alternates": []
+        },
+        {
+          "text": "together",
+          "start": 83.14,
+          "end": 83.46,
+          "alternates": []
+        },
+        {
+          "text": "without",
+          "start": 83.46,
+          "end": 83.78,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 83.78,
+          "end": 83.82,
+          "alternates": []
+        },
+        {
+          "text": "teacher.",
+          "start": 83.82,
+          "end": 84.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 84.52,
+      "end": 85.54,
+      "displayText": "Oh yeah, right.",
+      "tokens": [
+        {
+          "text": "Oh",
+          "start": 84.6,
+          "end": 84.86,
+          "alternates": []
+        },
+        {
+          "text": "yeah,",
+          "start": 84.86,
+          "end": 85.38,
+          "alternates": []
+        },
+        {
+          "text": "right.",
+          "start": 85.38,
+          "end": 85.42,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 86.26,
+      "end": 91.16,
+      "displayText": "When I did it last time, I found it helpful because, well, as I said, there's no teacher,",
+      "tokens": [
+        {
+          "text": "When",
+          "start": 86.34,
+          "end": 86.58,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 86.58,
+          "end": 86.66,
+          "alternates": []
+        },
+        {
+          "text": "did",
+          "start": 86.74,
+          "end": 86.9,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 86.9,
+          "end": 86.98,
+          "alternates": []
+        },
+        {
+          "text": "last",
+          "start": 86.98,
+          "end": 87.3,
+          "alternates": []
+        },
+        {
+          "text": "time,",
+          "start": 87.3,
+          "end": 87.46,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 87.46,
+          "end": 87.54,
+          "alternates": []
+        },
+        {
+          "text": "found",
+          "start": 87.54,
+          "end": 87.86,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 87.86,
+          "end": 87.94,
+          "alternates": []
+        },
+        {
+          "text": "helpful",
+          "start": 87.94,
+          "end": 88.26,
+          "alternates": []
+        },
+        {
+          "text": "because,",
+          "start": 88.26,
+          "end": 88.66,
+          "alternates": []
+        },
+        {
+          "text": "well,",
+          "start": 88.98,
+          "end": 89.3,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 89.7,
+          "end": 89.86,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 89.86,
+          "end": 89.94,
+          "alternates": []
+        },
+        {
+          "text": "said,",
+          "start": 89.94,
+          "end": 90.26,
+          "alternates": []
+        },
+        {
+          "text": "there's",
+          "start": 90.26,
+          "end": 90.42,
+          "alternates": []
+        },
+        {
+          "text": "no",
+          "start": 90.42,
+          "end": 90.58,
+          "alternates": []
+        },
+        {
+          "text": "teacher,",
+          "start": 90.58,
+          "end": 91.06,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 91.08,
+      "end": 93.1,
+      "displayText": "so it means we're teaching one another.",
+      "tokens": [
+        {
+          "text": "so",
+          "start": 91.16,
+          "end": 91.283,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 91.283,
+          "end": 91.406,
+          "alternates": []
+        },
+        {
+          "text": "means",
+          "start": 91.406,
+          "end": 91.713,
+          "alternates": []
+        },
+        {
+          "text": "we're",
+          "start": 91.713,
+          "end": 92.02,
+          "alternates": []
+        },
+        {
+          "text": "teaching",
+          "start": 92.02,
+          "end": 92.42,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 92.42,
+          "end": 92.5,
+          "alternates": []
+        },
+        {
+          "text": "another.",
+          "start": 92.5,
+          "end": 92.98,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 93.24,
+      "end": 96.7,
+      "displayText": "And I found I really learnt a lot through having to teach it myself.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 93.32,
+          "end": 93.86,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 93.86,
+          "end": 94.1,
+          "alternates": []
+        },
+        {
+          "text": "found",
+          "start": 94.1,
+          "end": 94.167,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 94.167,
+          "end": 94.207,
+          "alternates": []
+        },
+        {
+          "text": "really",
+          "start": 94.207,
+          "end": 94.42,
+          "alternates": []
+        },
+        {
+          "text": "learnt",
+          "start": 94.42,
+          "end": 94.66,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 94.66,
+          "end": 94.7,
+          "alternates": []
+        },
+        {
+          "text": "lot",
+          "start": 94.7,
+          "end": 94.98,
+          "alternates": []
+        },
+        {
+          "text": "through",
+          "start": 94.98,
+          "end": 95.3,
+          "alternates": []
+        },
+        {
+          "text": "having",
+          "start": 95.3,
+          "end": 95.54,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 95.62,
+          "end": 95.66,
+          "alternates": []
+        },
+        {
+          "text": "teach",
+          "start": 95.66,
+          "end": 95.94,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 95.94,
+          "end": 96.02,
+          "alternates": []
+        },
+        {
+          "text": "myself.",
+          "start": 96.02,
+          "end": 96.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 97.62,
+      "end": 99.34,
+      "displayText": "It seemed a very good way to learn.",
+      "tokens": [
+        {
+          "text": "It",
+          "start": 97.7,
+          "end": 97.78,
+          "alternates": []
+        },
+        {
+          "text": "seemed",
+          "start": 97.78,
+          "end": 98.18,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 98.18,
+          "end": 98.26,
+          "alternates": []
+        },
+        {
+          "text": "very",
+          "start": 98.26,
+          "end": 98.5,
+          "alternates": []
+        },
+        {
+          "text": "good",
+          "start": 98.5,
+          "end": 98.66,
+          "alternates": []
+        },
+        {
+          "text": "way",
+          "start": 98.66,
+          "end": 98.82,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 98.82,
+          "end": 98.9,
+          "alternates": []
+        },
+        {
+          "text": "learn.",
+          "start": 98.9,
+          "end": 99.22,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 99.56,
+      "end": 103.2,
+      "displayText": "And presumably it gives us the chance to share ideas as well.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 99.64,
+          "end": 99.912,
+          "alternates": []
+        },
+        {
+          "text": "presumably",
+          "start": 99.912,
+          "end": 100.82,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 100.82,
+          "end": 100.9,
+          "alternates": []
+        },
+        {
+          "text": "gives",
+          "start": 100.9,
+          "end": 101.14,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 101.14,
+          "end": 101.3,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 101.3,
+          "end": 101.38,
+          "alternates": []
+        },
+        {
+          "text": "chance",
+          "start": 101.38,
+          "end": 101.78,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 101.78,
+          "end": 101.86,
+          "alternates": []
+        },
+        {
+          "text": "share",
+          "start": 101.86,
+          "end": 102.18,
+          "alternates": []
+        },
+        {
+          "text": "ideas",
+          "start": 102.18,
+          "end": 102.66,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 102.66,
+          "end": 102.74,
+          "alternates": []
+        },
+        {
+          "text": "well.",
+          "start": 102.74,
+          "end": 103.14,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 103.14,
+      "end": 106.46,
+      "displayText": "And you get fuller notes if you're all doing the reading.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 103.2,
+          "end": 103.61,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 103.61,
+          "end": 104.02,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 104.02,
+          "end": 104.26,
+          "alternates": []
+        },
+        {
+          "text": "fuller",
+          "start": 104.26,
+          "end": 104.58,
+          "alternates": []
+        },
+        {
+          "text": "notes",
+          "start": 104.58,
+          "end": 104.98,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 105.22,
+          "end": 105.38,
+          "alternates": []
+        },
+        {
+          "text": "you're",
+          "start": 105.38,
+          "end": 105.54,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 105.54,
+          "end": 105.7,
+          "alternates": []
+        },
+        {
+          "text": "doing",
+          "start": 105.7,
+          "end": 105.94,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 105.94,
+          "end": 106.02,
+          "alternates": []
+        },
+        {
+          "text": "reading.",
+          "start": 106.02,
+          "end": 106.34,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 107.18,
+      "end": 107.74,
+      "displayText": "That's right.",
+      "tokens": [
+        {
+          "text": "That's",
+          "start": 107.26,
+          "end": 107.38,
+          "alternates": []
+        },
+        {
+          "text": "right.",
+          "start": 107.38,
+          "end": 107.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 108.16,
+      "end": 112.7,
+      "displayText": "And as well as that, because of that, really, you can do, you know, much deeper research.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 108.24,
+          "end": 108.355,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 108.355,
+          "end": 108.431,
+          "alternates": []
+        },
+        {
+          "text": "well",
+          "start": 108.431,
+          "end": 108.584,
+          "alternates": []
+        },
+        {
+          "text": "as",
+          "start": 108.584,
+          "end": 108.66,
+          "alternates": []
+        },
+        {
+          "text": "that,",
+          "start": 108.66,
+          "end": 108.9,
+          "alternates": []
+        },
+        {
+          "text": "because",
+          "start": 108.98,
+          "end": 109.38,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 109.38,
+          "end": 109.46,
+          "alternates": []
+        },
+        {
+          "text": "that,",
+          "start": 109.7,
+          "end": 109.86,
+          "alternates": []
+        },
+        {
+          "text": "really,",
+          "start": 109.86,
+          "end": 110.1,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 110.1,
+          "end": 110.42,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 110.42,
+          "end": 110.58,
+          "alternates": []
+        },
+        {
+          "text": "do,",
+          "start": 110.58,
+          "end": 110.74,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 110.74,
+          "end": 110.98,
+          "alternates": []
+        },
+        {
+          "text": "know,",
+          "start": 110.98,
+          "end": 111.06,
+          "alternates": []
+        },
+        {
+          "text": "much",
+          "start": 111.14,
+          "end": 111.54,
+          "alternates": []
+        },
+        {
+          "text": "deeper",
+          "start": 111.54,
+          "end": 111.78,
+          "alternates": []
+        },
+        {
+          "text": "research.",
+          "start": 111.78,
+          "end": 112.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 113.1,
+      "end": 117.26,
+      "displayText": "So I thought we could try to revise what we've done on the geology course.",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 113.18,
+          "end": 113.38,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 113.38,
+          "end": 113.54,
+          "alternates": []
+        },
+        {
+          "text": "thought",
+          "start": 113.54,
+          "end": 113.7,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 113.7,
+          "end": 113.86,
+          "alternates": []
+        },
+        {
+          "text": "could",
+          "start": 113.86,
+          "end": 113.94,
+          "alternates": []
+        },
+        {
+          "text": "try",
+          "start": 113.94,
+          "end": 114.34,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 114.34,
+          "end": 114.42,
+          "alternates": []
+        },
+        {
+          "text": "revise",
+          "start": 114.58,
+          "end": 115.3,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 115.3,
+          "end": 115.62,
+          "alternates": []
+        },
+        {
+          "text": "we've",
+          "start": 115.62,
+          "end": 115.78,
+          "alternates": []
+        },
+        {
+          "text": "done",
+          "start": 115.78,
+          "end": 116.02,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 116.02,
+          "end": 116.18,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 116.18,
+          "end": 116.26,
+          "alternates": []
+        },
+        {
+          "text": "geology",
+          "start": 116.26,
+          "end": 116.74,
+          "alternates": []
+        },
+        {
+          "text": "course.",
+          "start": 116.74,
+          "end": 117.14,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 117.6,
+      "end": 122.22,
+      "displayText": "Because I know this is the one that most of us are worried about, the geology exam.",
+      "tokens": [
+        {
+          "text": "Because",
+          "start": 117.68,
+          "end": 117.972,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 117.972,
+          "end": 118.013,
+          "alternates": []
+        },
+        {
+          "text": "know",
+          "start": 118.013,
+          "end": 118.18,
+          "alternates": []
+        },
+        {
+          "text": "this",
+          "start": 118.18,
+          "end": 118.34,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 118.34,
+          "end": 118.5,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 118.82,
+          "end": 118.98,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 118.98,
+          "end": 119.46,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 119.46,
+          "end": 119.62,
+          "alternates": []
+        },
+        {
+          "text": "most",
+          "start": 119.62,
+          "end": 119.94,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 120.02,
+          "end": 120.1,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 120.1,
+          "end": 120.18,
+          "alternates": []
+        },
+        {
+          "text": "are",
+          "start": 120.18,
+          "end": 120.26,
+          "alternates": []
+        },
+        {
+          "text": "worried",
+          "start": 120.26,
+          "end": 120.58,
+          "alternates": []
+        },
+        {
+          "text": "about,",
+          "start": 120.58,
+          "end": 120.9,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 121.06,
+          "end": 121.14,
+          "alternates": []
+        },
+        {
+          "text": "geology",
+          "start": 121.14,
+          "end": 121.7,
+          "alternates": []
+        },
+        {
+          "text": "exam.",
+          "start": 121.7,
+          "end": 122.1,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 122.42,
+      "end": 123.38,
+      "displayText": "Oh, yes.",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 122.5,
+          "end": 122.72,
+          "alternates": []
+        },
+        {
+          "text": "yes.",
+          "start": 122.82,
+          "end": 123.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 124.84,
+      "end": 130.72,
+      "displayText": "So the idea is we all look at a different topic, a different topic from the geology",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 124.92,
+          "end": 125.62,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 125.62,
+          "end": 126.02,
+          "alternates": []
+        },
+        {
+          "text": "idea",
+          "start": 126.02,
+          "end": 126.34,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 126.34,
+          "end": 126.5,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 126.5,
+          "end": 126.82,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 126.82,
+          "end": 127.22,
+          "alternates": []
+        },
+        {
+          "text": "look",
+          "start": 127.22,
+          "end": 127.38,
+          "alternates": []
+        },
+        {
+          "text": "at",
+          "start": 127.38,
+          "end": 127.46,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 127.46,
+          "end": 127.5,
+          "alternates": []
+        },
+        {
+          "text": "different",
+          "start": 127.5,
+          "end": 127.78,
+          "alternates": []
+        },
+        {
+          "text": "topic,",
+          "start": 127.78,
+          "end": 128.26,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 128.42,
+          "end": 128.82,
+          "alternates": []
+        },
+        {
+          "text": "different",
+          "start": 129.3,
+          "end": 129.7,
+          "alternates": []
+        },
+        {
+          "text": "topic",
+          "start": 129.7,
+          "end": 129.94,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 129.94,
+          "end": 130.18,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 130.18,
+          "end": 130.26,
+          "alternates": []
+        },
+        {
+          "text": "geology",
+          "start": 130.26,
+          "end": 130.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 130.66,
+      "end": 134.38,
+      "displayText": "course, and then give a presentation and talk about it.",
+      "tokens": [
+        {
+          "text": "course,",
+          "start": 130.72,
+          "end": 131.78,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 131.78,
+          "end": 132.18,
+          "alternates": []
+        },
+        {
+          "text": "then",
+          "start": 132.18,
+          "end": 132.58,
+          "alternates": []
+        },
+        {
+          "text": "give",
+          "start": 132.66,
+          "end": 132.82,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 132.82,
+          "end": 132.9,
+          "alternates": []
+        },
+        {
+          "text": "presentation",
+          "start": 132.9,
+          "end": 133.7,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 133.7,
+          "end": 133.74,
+          "alternates": []
+        },
+        {
+          "text": "talk",
+          "start": 133.74,
+          "end": 133.94,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 133.94,
+          "end": 134.18,
+          "alternates": []
+        },
+        {
+          "text": "it.",
+          "start": 134.18,
+          "end": 134.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 135.22,
+      "end": 136.58,
+      "displayText": "That's right.",
+      "tokens": [
+        {
+          "text": "That's",
+          "start": 135.3,
+          "end": 135.998,
+          "alternates": []
+        },
+        {
+          "text": "right.",
+          "start": 135.998,
+          "end": 136.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 135.36,
+      "end": 138.38,
+      "displayText": "I've drawn up the framework of a table which might be useful.",
+      "tokens": [
+        {
+          "text": "I've",
+          "start": 135.36,
+          "end": 135.572,
+          "alternates": []
+        },
+        {
+          "text": "drawn",
+          "start": 135.572,
+          "end": 135.837,
+          "alternates": []
+        },
+        {
+          "text": "up",
+          "start": 135.837,
+          "end": 135.943,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 135.943,
+          "end": 136.103,
+          "alternates": []
+        },
+        {
+          "text": "framework",
+          "start": 136.103,
+          "end": 136.58,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 136.58,
+          "end": 136.66,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 136.66,
+          "end": 136.74,
+          "alternates": []
+        },
+        {
+          "text": "table",
+          "start": 136.74,
+          "end": 137.06,
+          "alternates": []
+        },
+        {
+          "text": "which",
+          "start": 137.06,
+          "end": 137.3,
+          "alternates": []
+        },
+        {
+          "text": "might",
+          "start": 137.3,
+          "end": 137.54,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 137.54,
+          "end": 137.7,
+          "alternates": []
+        },
+        {
+          "text": "useful.",
+          "start": 137.7,
+          "end": 138.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 138.48,
+      "end": 139.8,
+      "displayText": "Here, I've made a copy.",
+      "tokens": [
+        {
+          "text": "Here,",
+          "start": 138.56,
+          "end": 138.78,
+          "alternates": []
+        },
+        {
+          "text": "I've",
+          "start": 138.78,
+          "end": 139.0,
+          "alternates": []
+        },
+        {
+          "text": "made",
+          "start": 139.0,
+          "end": 139.22,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 139.22,
+          "end": 139.26,
+          "alternates": []
+        },
+        {
+          "text": "copy.",
+          "start": 139.26,
+          "end": 139.7,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 139.72,
+      "end": 140.62,
+      "displayText": "Oh, thanks.",
+      "tokens": [
+        {
+          "text": "Oh,",
+          "start": 139.8,
+          "end": 140.1,
+          "alternates": []
+        },
+        {
+          "text": "thanks.",
+          "start": 140.2,
+          "end": 140.5,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 141.46,
+      "end": 144.62,
+      "displayText": "For the first topic, I thought we could maybe do mountain building.",
+      "tokens": [
+        {
+          "text": "For",
+          "start": 141.54,
+          "end": 141.86,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 141.86,
+          "end": 141.94,
+          "alternates": []
+        },
+        {
+          "text": "first",
+          "start": 141.94,
+          "end": 142.26,
+          "alternates": []
+        },
+        {
+          "text": "topic,",
+          "start": 142.26,
+          "end": 142.58,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 142.58,
+          "end": 142.66,
+          "alternates": []
+        },
+        {
+          "text": "thought",
+          "start": 142.66,
+          "end": 142.9,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 142.9,
+          "end": 142.98,
+          "alternates": []
+        },
+        {
+          "text": "could",
+          "start": 142.98,
+          "end": 143.14,
+          "alternates": []
+        },
+        {
+          "text": "maybe",
+          "start": 143.14,
+          "end": 143.46,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 143.46,
+          "end": 143.62,
+          "alternates": []
+        },
+        {
+          "text": "mountain",
+          "start": 143.62,
+          "end": 144.1,
+          "alternates": []
+        },
+        {
+          "text": "building.",
+          "start": 144.1,
+          "end": 144.5,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 144.78,
+      "end": 145.74,
+      "displayText": "Is that all right?",
+      "tokens": [
+        {
+          "text": "Is",
+          "start": 144.86,
+          "end": 145.007,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 145.007,
+          "end": 145.3,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 145.3,
+          "end": 145.46,
+          "alternates": []
+        },
+        {
+          "text": "right?",
+          "start": 145.46,
+          "end": 145.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 146.74,
+      "end": 147.38,
+      "displayText": "Yeah, sure.",
+      "tokens": [
+        {
+          "text": "Yeah,",
+          "start": 146.82,
+          "end": 147.1,
+          "alternates": []
+        },
+        {
+          "text": "sure.",
+          "start": 147.1,
+          "end": 147.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 146.98,
+      "end": 148.78,
+      "displayText": "Actually, would you mind if I did that?",
+      "tokens": [
+        {
+          "text": "Actually,",
+          "start": 146.98,
+          "end": 147.54,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 147.54,
+          "end": 147.86,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 147.86,
+          "end": 147.94,
+          "alternates": []
+        },
+        {
+          "text": "mind",
+          "start": 147.94,
+          "end": 148.1,
+          "alternates": []
+        },
+        {
+          "text": "if",
+          "start": 148.1,
+          "end": 148.18,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 148.18,
+          "end": 148.26,
+          "alternates": []
+        },
+        {
+          "text": "did",
+          "start": 148.26,
+          "end": 148.42,
+          "alternates": []
+        },
+        {
+          "text": "that?",
+          "start": 148.5,
+          "end": 148.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 149.12,
+      "end": 150.34,
+      "displayText": "I'm quite interested in it.",
+      "tokens": [
+        {
+          "text": "I'm",
+          "start": 149.2,
+          "end": 149.337,
+          "alternates": []
+        },
+        {
+          "text": "quite",
+          "start": 149.337,
+          "end": 149.564,
+          "alternates": []
+        },
+        {
+          "text": "interested",
+          "start": 149.564,
+          "end": 150.02,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 150.02,
+          "end": 150.18,
+          "alternates": []
+        },
+        {
+          "text": "it.",
+          "start": 150.18,
+          "end": 150.22,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 150.72,
+      "end": 151.12,
+      "displayText": "Right.",
+      "tokens": [
+        {
+          "text": "Right.",
+          "start": 150.8,
+          "end": 151.12,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 151.12,
+      "end": 151.48,
+      "displayText": "Right.",
+      "tokens": [
+        {
+          "text": "Right.",
+          "start": 151.12,
+          "end": 151.36,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 152.34,
+      "end": 154.78,
+      "displayText": "So is May 9th OK for that?",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 152.42,
+          "end": 152.74,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 152.74,
+          "end": 152.98,
+          "alternates": []
+        },
+        {
+          "text": "May",
+          "start": 153.06,
+          "end": 153.38,
+          "alternates": []
+        },
+        {
+          "text": "9th",
+          "start": 153.38,
+          "end": 153.78,
+          "alternates": [
+            "ninth"
+          ]
+        },
+        {
+          "text": "OK",
+          "start": 153.78,
+          "end": 153.94,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 154.26,
+          "end": 154.58,
+          "alternates": []
+        },
+        {
+          "text": "that?",
+          "start": 154.58,
+          "end": 154.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 155.86,
+      "end": 156.66,
+      "displayText": "Yeah.",
+      "tokens": [
+        {
+          "text": "Yeah.",
+          "start": 155.94,
+          "end": 156.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 156.0,
+      "end": 157.06,
+      "displayText": "I'll just write that down.",
+      "tokens": [
+        {
+          "text": "I'll",
+          "start": 156.0,
+          "end": 156.155,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 156.155,
+          "end": 156.311,
+          "alternates": []
+        },
+        {
+          "text": "write",
+          "start": 156.311,
+          "end": 156.505,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 156.505,
+          "end": 156.66,
+          "alternates": []
+        },
+        {
+          "text": "down.",
+          "start": 156.66,
+          "end": 157.06,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 157.04,
+      "end": 158.66,
+      "displayText": "And it's Bob for mountain building.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 157.04,
+          "end": 157.229,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 157.229,
+          "end": 157.482,
+          "alternates": []
+        },
+        {
+          "text": "Bob",
+          "start": 157.482,
+          "end": 157.671,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 157.671,
+          "end": 157.86,
+          "alternates": []
+        },
+        {
+          "text": "mountain",
+          "start": 157.86,
+          "end": 158.18,
+          "alternates": []
+        },
+        {
+          "text": "building.",
+          "start": 158.18,
+          "end": 158.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 158.62,
+      "end": 163.1,
+      "displayText": "And the following week, it can't be May 16th because of our tutorial.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 158.62,
+          "end": 159.04,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 159.04,
+          "end": 159.46,
+          "alternates": []
+        },
+        {
+          "text": "following",
+          "start": 159.46,
+          "end": 159.86,
+          "alternates": []
+        },
+        {
+          "text": "week,",
+          "start": 159.86,
+          "end": 160.1,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 160.1,
+          "end": 160.26,
+          "alternates": []
+        },
+        {
+          "text": "can't",
+          "start": 160.26,
+          "end": 160.74,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 160.74,
+          "end": 160.9,
+          "alternates": []
+        },
+        {
+          "text": "May",
+          "start": 160.9,
+          "end": 161.22,
+          "alternates": []
+        },
+        {
+          "text": "16th",
+          "start": 161.22,
+          "end": 161.78,
+          "alternates": [
+            "sixteenth"
+          ]
+        },
+        {
+          "text": "because",
+          "start": 161.78,
+          "end": 162.1,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 162.1,
+          "end": 162.18,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 162.18,
+          "end": 162.34,
+          "alternates": []
+        },
+        {
+          "text": "tutorial.",
+          "start": 162.34,
+          "end": 162.98,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 163.22,
+      "end": 164.78,
+      "displayText": "But what about the 17th?",
+      "tokens": [
+        {
+          "text": "But",
+          "start": 163.3,
+          "end": 163.42,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 163.42,
+          "end": 163.58,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 163.58,
+          "end": 163.78,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 163.78,
+          "end": 163.82,
+          "alternates": []
+        },
+        {
+          "text": "17th?",
+          "start": 163.82,
+          "end": 164.66,
+          "alternates": [
+            "seventeenth"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 165.58,
+      "end": 166.38,
+      "displayText": "OK.",
+      "tokens": [
+        {
+          "text": "OK.",
+          "start": 165.66,
+          "end": 166.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 166.86,
+      "end": 168.94,
+      "displayText": "And what about the next topic?",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 166.94,
+          "end": 167.124,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 167.124,
+          "end": 167.369,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 167.369,
+          "end": 167.676,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 167.676,
+          "end": 167.86,
+          "alternates": []
+        },
+        {
+          "text": "next",
+          "start": 167.86,
+          "end": 167.9,
+          "alternates": []
+        },
+        {
+          "text": "topic?",
+          "start": 168.34,
+          "end": 168.82,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 169.26,
+      "end": 170.7,
+      "displayText": "What would be the next priority?",
+      "tokens": [
+        {
+          "text": "What",
+          "start": 169.34,
+          "end": 169.471,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 169.471,
+          "end": 169.635,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 169.635,
+          "end": 169.7,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 169.7,
+          "end": 169.78,
+          "alternates": []
+        },
+        {
+          "text": "next",
+          "start": 169.78,
+          "end": 170.02,
+          "alternates": []
+        },
+        {
+          "text": "priority?",
+          "start": 170.02,
+          "end": 170.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 171.44,
+      "end": 173.9,
+      "displayText": "Well, there's glaciated areas.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 171.52,
+          "end": 171.7,
+          "alternates": []
+        },
+        {
+          "text": "there's",
+          "start": 171.7,
+          "end": 172.26,
+          "alternates": []
+        },
+        {
+          "text": "glaciated",
+          "start": 172.26,
+          "end": 173.3,
+          "alternates": []
+        },
+        {
+          "text": "areas.",
+          "start": 173.3,
+          "end": 173.78,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 174.34,
+      "end": 176.46,
+      "displayText": "But I don't want to do that.",
+      "tokens": [
+        {
+          "text": "But",
+          "start": 174.42,
+          "end": 174.9,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 174.9,
+          "end": 174.94,
+          "alternates": []
+        },
+        {
+          "text": "don't",
+          "start": 174.94,
+          "end": 175.06,
+          "alternates": []
+        },
+        {
+          "text": "want",
+          "start": 175.54,
+          "end": 175.86,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 175.86,
+          "end": 175.94,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 175.94,
+          "end": 176.1,
+          "alternates": []
+        },
+        {
+          "text": "that.",
+          "start": 176.1,
+          "end": 176.34,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 177.78,
+      "end": 178.28,
+      "displayText": "Fair enough.",
+      "tokens": [
+        {
+          "text": "Fair",
+          "start": 177.86,
+          "end": 178.028,
+          "alternates": []
+        },
+        {
+          "text": "enough.",
+          "start": 178.028,
+          "end": 178.28,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 177.96,
+      "end": 179.5,
+      "displayText": "Actually, I don't mind having a bash.",
+      "tokens": [
+        {
+          "text": "Actually,",
+          "start": 177.96,
+          "end": 178.369,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 178.369,
+          "end": 178.42,
+          "alternates": []
+        },
+        {
+          "text": "don't",
+          "start": 178.42,
+          "end": 178.58,
+          "alternates": []
+        },
+        {
+          "text": "mind",
+          "start": 178.58,
+          "end": 178.62,
+          "alternates": []
+        },
+        {
+          "text": "having",
+          "start": 178.74,
+          "end": 178.98,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 178.98,
+          "end": 179.06,
+          "alternates": []
+        },
+        {
+          "text": "bash.",
+          "start": 179.06,
+          "end": 179.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 179.82,
+      "end": 181.18,
+      "displayText": "I did an assignment on them.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 179.9,
+          "end": 179.99,
+          "alternates": []
+        },
+        {
+          "text": "did",
+          "start": 179.99,
+          "end": 180.26,
+          "alternates": []
+        },
+        {
+          "text": "an",
+          "start": 180.26,
+          "end": 180.3,
+          "alternates": []
+        },
+        {
+          "text": "assignment",
+          "start": 180.3,
+          "end": 180.66,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 180.66,
+          "end": 180.82,
+          "alternates": []
+        },
+        {
+          "text": "them.",
+          "start": 180.82,
+          "end": 181.06,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 181.46,
+      "end": 183.18,
+      "displayText": "Glaciated areas, Andy.",
+      "tokens": [
+        {
+          "text": "Glaciated",
+          "start": 181.54,
+          "end": 182.209,
+          "alternates": []
+        },
+        {
+          "text": "areas,",
+          "start": 182.209,
+          "end": 182.58,
+          "alternates": []
+        },
+        {
+          "text": "Andy.",
+          "start": 182.58,
+          "end": 183.06,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 183.78,
+      "end": 185.82,
+      "displayText": "Then we need someone to do rock formation.",
+      "tokens": [
+        {
+          "text": "Then",
+          "start": 183.86,
+          "end": 183.94,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 183.94,
+          "end": 184.1,
+          "alternates": []
+        },
+        {
+          "text": "need",
+          "start": 184.1,
+          "end": 184.26,
+          "alternates": []
+        },
+        {
+          "text": "someone",
+          "start": 184.26,
+          "end": 184.5,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 184.58,
+          "end": 184.66,
+          "alternates": []
+        },
+        {
+          "text": "do",
+          "start": 184.66,
+          "end": 184.74,
+          "alternates": []
+        },
+        {
+          "text": "rock",
+          "start": 184.74,
+          "end": 184.98,
+          "alternates": []
+        },
+        {
+          "text": "formation.",
+          "start": 184.98,
+          "end": 185.7,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 186.58,
+      "end": 187.1,
+      "displayText": "Helen?",
+      "tokens": [
+        {
+          "text": "Helen?",
+          "start": 186.66,
+          "end": 186.98,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 187.14,
+      "end": 187.86,
+      "displayText": "Yeah, OK.",
+      "tokens": [
+        {
+          "text": "Yeah,",
+          "start": 187.22,
+          "end": 187.647,
+          "alternates": []
+        },
+        {
+          "text": "OK.",
+          "start": 187.647,
+          "end": 187.86,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 187.04,
+      "end": 190.7,
+      "displayText": "And John said he'd like to too, so you can put us both down for that.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 187.04,
+          "end": 187.391,
+          "alternates": []
+        },
+        {
+          "text": "John",
+          "start": 187.391,
+          "end": 187.86,
+          "alternates": []
+        },
+        {
+          "text": "said",
+          "start": 187.86,
+          "end": 188.18,
+          "alternates": []
+        },
+        {
+          "text": "he'd",
+          "start": 188.18,
+          "end": 188.34,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 188.34,
+          "end": 188.58,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 188.66,
+          "end": 188.7,
+          "alternates": []
+        },
+        {
+          "text": "too,",
+          "start": 188.7,
+          "end": 188.98,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 188.98,
+          "end": 189.14,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 189.14,
+          "end": 189.3,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 189.3,
+          "end": 189.54,
+          "alternates": []
+        },
+        {
+          "text": "put",
+          "start": 189.54,
+          "end": 189.62,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 189.62,
+          "end": 189.7,
+          "alternates": []
+        },
+        {
+          "text": "both",
+          "start": 189.78,
+          "end": 190.02,
+          "alternates": []
+        },
+        {
+          "text": "down",
+          "start": 190.02,
+          "end": 190.18,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 190.18,
+          "end": 190.34,
+          "alternates": []
+        },
+        {
+          "text": "that.",
+          "start": 190.34,
+          "end": 190.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 191.7,
+      "end": 192.18,
+      "displayText": "When?",
+      "tokens": [
+        {
+          "text": "When?",
+          "start": 191.78,
+          "end": 192.18,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 191.86,
+      "end": 193.74,
+      "displayText": "May 23rd would be best.",
+      "tokens": [
+        {
+          "text": "May",
+          "start": 191.86,
+          "end": 192.18,
+          "alternates": []
+        },
+        {
+          "text": "23rd",
+          "start": 192.18,
+          "end": 192.42,
+          "alternates": [
+            "twenty-third",
+            "twenty third"
+          ]
+        },
+        {
+          "text": "would",
+          "start": 192.42,
+          "end": 192.98,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 192.98,
+          "end": 193.06,
+          "alternates": []
+        },
+        {
+          "text": "best.",
+          "start": 193.06,
+          "end": 193.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 194.08,
+      "end": 196.22,
+      "displayText": "Rock formation, Helen and John, right.",
+      "tokens": [
+        {
+          "text": "Rock",
+          "start": 194.16,
+          "end": 194.437,
+          "alternates": []
+        },
+        {
+          "text": "formation,",
+          "start": 194.437,
+          "end": 195.06,
+          "alternates": []
+        },
+        {
+          "text": "Helen",
+          "start": 195.06,
+          "end": 195.38,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 195.38,
+          "end": 195.54,
+          "alternates": []
+        },
+        {
+          "text": "John,",
+          "start": 195.54,
+          "end": 195.94,
+          "alternates": []
+        },
+        {
+          "text": "right.",
+          "start": 195.94,
+          "end": 196.1,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 196.8,
+      "end": 199.58,
+      "displayText": "That really only leaves one week before the exams.",
+      "tokens": [
+        {
+          "text": "That",
+          "start": 196.88,
+          "end": 197.048,
+          "alternates": []
+        },
+        {
+          "text": "really",
+          "start": 197.048,
+          "end": 197.3,
+          "alternates": []
+        },
+        {
+          "text": "only",
+          "start": 197.3,
+          "end": 197.54,
+          "alternates": []
+        },
+        {
+          "text": "leaves",
+          "start": 197.54,
+          "end": 197.7,
+          "alternates": []
+        },
+        {
+          "text": "one",
+          "start": 197.7,
+          "end": 198.02,
+          "alternates": []
+        },
+        {
+          "text": "week",
+          "start": 198.02,
+          "end": 198.18,
+          "alternates": []
+        },
+        {
+          "text": "before",
+          "start": 198.26,
+          "end": 198.58,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 198.58,
+          "end": 198.74,
+          "alternates": []
+        },
+        {
+          "text": "exams.",
+          "start": 198.74,
+          "end": 199.46,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 199.78,
+      "end": 201.18,
+      "displayText": "Shall we make it on the 30th?",
+      "tokens": [
+        {
+          "text": "Shall",
+          "start": 199.86,
+          "end": 200.042,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 200.042,
+          "end": 200.115,
+          "alternates": []
+        },
+        {
+          "text": "make",
+          "start": 200.115,
+          "end": 200.26,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 200.26,
+          "end": 200.34,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 200.34,
+          "end": 200.5,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 200.5,
+          "end": 200.54,
+          "alternates": []
+        },
+        {
+          "text": "30th?",
+          "start": 200.54,
+          "end": 201.06,
+          "alternates": [
+            "thirtieth"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 201.56,
+      "end": 203.34,
+      "displayText": "I can't make it, I'm afraid.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 201.64,
+          "end": 202.18,
+          "alternates": []
+        },
+        {
+          "text": "can't",
+          "start": 202.18,
+          "end": 202.42,
+          "alternates": []
+        },
+        {
+          "text": "make",
+          "start": 202.42,
+          "end": 202.66,
+          "alternates": []
+        },
+        {
+          "text": "it,",
+          "start": 202.66,
+          "end": 202.74,
+          "alternates": []
+        },
+        {
+          "text": "I'm",
+          "start": 202.74,
+          "end": 202.9,
+          "alternates": []
+        },
+        {
+          "text": "afraid.",
+          "start": 202.9,
+          "end": 203.22,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 203.78,
+      "end": 204.86,
+      "displayText": "29th of May?",
+      "tokens": [
+        {
+          "text": "29th",
+          "start": 203.86,
+          "end": 204.1,
+          "alternates": [
+            "twenty-ninth",
+            "twenty ninth"
+          ]
+        },
+        {
+          "text": "of",
+          "start": 204.1,
+          "end": 204.14,
+          "alternates": []
+        },
+        {
+          "text": "May?",
+          "start": 204.14,
+          "end": 204.74,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 205.18,
+      "end": 206.94,
+      "displayText": "The exams on June 3rd?",
+      "tokens": [
+        {
+          "text": "The",
+          "start": 205.26,
+          "end": 205.455,
+          "alternates": []
+        },
+        {
+          "text": "exams",
+          "start": 205.455,
+          "end": 205.78,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 205.78,
+          "end": 206.02,
+          "alternates": []
+        },
+        {
+          "text": "June",
+          "start": 206.18,
+          "end": 206.42,
+          "alternates": []
+        },
+        {
+          "text": "3rd?",
+          "start": 206.42,
+          "end": 206.82,
+          "alternates": [
+            "third"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 207.5,
+      "end": 208.14,
+      "displayText": "Have to be.",
+      "tokens": [
+        {
+          "text": "Have",
+          "start": 207.58,
+          "end": 207.767,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 207.767,
+          "end": 207.86,
+          "alternates": []
+        },
+        {
+          "text": "be.",
+          "start": 207.86,
+          "end": 208.02,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 208.44,
+      "end": 208.92,
+      "displayText": "OK.",
+      "tokens": [
+        {
+          "text": "OK.",
+          "start": 208.52,
+          "end": 208.8,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 209.58,
+      "end": 210.82,
+      "displayText": "Any ideas for a topic?",
+      "tokens": [
+        {
+          "text": "Any",
+          "start": 209.66,
+          "end": 209.74,
+          "alternates": []
+        },
+        {
+          "text": "ideas",
+          "start": 209.74,
+          "end": 210.14,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 210.14,
+          "end": 210.22,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 210.22,
+          "end": 210.26,
+          "alternates": []
+        },
+        {
+          "text": "topic?",
+          "start": 210.26,
+          "end": 210.7,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 211.4,
+      "end": 214.5,
+      "displayText": "John said he wouldn't mind doing something on volcanoes.",
+      "tokens": [
+        {
+          "text": "John",
+          "start": 211.48,
+          "end": 211.98,
+          "alternates": []
+        },
+        {
+          "text": "said",
+          "start": 211.98,
+          "end": 212.3,
+          "alternates": []
+        },
+        {
+          "text": "he",
+          "start": 212.3,
+          "end": 212.46,
+          "alternates": []
+        },
+        {
+          "text": "wouldn't",
+          "start": 212.46,
+          "end": 212.78,
+          "alternates": []
+        },
+        {
+          "text": "mind",
+          "start": 212.78,
+          "end": 213.1,
+          "alternates": []
+        },
+        {
+          "text": "doing",
+          "start": 213.1,
+          "end": 213.26,
+          "alternates": []
+        },
+        {
+          "text": "something",
+          "start": 213.26,
+          "end": 213.58,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 213.58,
+          "end": 213.74,
+          "alternates": []
+        },
+        {
+          "text": "volcanoes.",
+          "start": 213.74,
+          "end": 214.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 215.06,
+      "end": 216.42,
+      "displayText": "Great, that's everyone then.",
+      "tokens": [
+        {
+          "text": "Great,",
+          "start": 215.14,
+          "end": 215.5,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 215.5,
+          "end": 215.74,
+          "alternates": []
+        },
+        {
+          "text": "everyone",
+          "start": 215.74,
+          "end": 216.14,
+          "alternates": []
+        },
+        {
+          "text": "then.",
+          "start": 216.14,
+          "end": 216.3,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "speaker": "A",
+      "isInstruction": true,
+      "start": 257.5,
+      "end": 261.009,
+      "displayText": "Now listen and answer questions 26 to 30.",
+      "tokens": [
+        {
+          "text": "Now",
+          "start": 257.58,
+          "end": 257.82,
+          "alternates": []
+        },
+        {
+          "text": "listen",
+          "start": 257.82,
+          "end": 258.3,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 258.46,
+          "end": 258.62,
+          "alternates": []
+        },
+        {
+          "text": "answer",
+          "start": 258.62,
+          "end": 258.94,
+          "alternates": []
+        },
+        {
+          "text": "questions",
+          "start": 258.94,
+          "end": 259.58,
+          "alternates": []
+        },
+        {
+          "text": "26",
+          "start": 259.798,
+          "end": 260.016,
+          "alternates": [
+            "twenty six"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 260.234,
+          "end": 260.452,
+          "alternates": []
+        },
+        {
+          "text": "30.",
+          "start": 260.67,
+          "end": 260.889,
+          "alternates": [
+            "thirty"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 264.572,
+      "end": 266.5,
+      "displayText": "And how long should these presentations be?",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 264.652,
+          "end": 264.796,
+          "alternates": []
+        },
+        {
+          "text": "how",
+          "start": 264.796,
+          "end": 264.94,
+          "alternates": []
+        },
+        {
+          "text": "long",
+          "start": 264.94,
+          "end": 265.132,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 265.132,
+          "end": 265.42,
+          "alternates": []
+        },
+        {
+          "text": "these",
+          "start": 265.42,
+          "end": 265.66,
+          "alternates": []
+        },
+        {
+          "text": "presentations",
+          "start": 265.66,
+          "end": 266.284,
+          "alternates": []
+        },
+        {
+          "text": "be?",
+          "start": 266.284,
+          "end": 266.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 267.52,
+      "end": 269.7,
+      "displayText": "Well, it's obviously up to us",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 267.6,
+          "end": 268.0,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 268.1,
+          "end": 268.24,
+          "alternates": []
+        },
+        {
+          "text": "obviously",
+          "start": 268.24,
+          "end": 268.72,
+          "alternates": []
+        },
+        {
+          "text": "up",
+          "start": 268.72,
+          "end": 268.96,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 268.96,
+          "end": 269.2,
+          "alternates": []
+        },
+        {
+          "text": "us",
+          "start": 269.2,
+          "end": 269.58,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 269.86,
+      "end": 272.2,
+      "displayText": "In my experience 30 minutes is about enough.",
+      "tokens": [
+        {
+          "text": "In",
+          "start": 269.94,
+          "end": 270.02,
+          "alternates": []
+        },
+        {
+          "text": "my",
+          "start": 270.02,
+          "end": 270.22,
+          "alternates": []
+        },
+        {
+          "text": "experience",
+          "start": 270.22,
+          "end": 270.66,
+          "alternates": []
+        },
+        {
+          "text": "30",
+          "start": 270.66,
+          "end": 271.02,
+          "alternates": [
+            "thirty"
+          ]
+        },
+        {
+          "text": "minutes",
+          "start": 271.02,
+          "end": 271.3,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 271.3,
+          "end": 271.52,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 271.52,
+          "end": 271.72,
+          "alternates": []
+        },
+        {
+          "text": "enough.",
+          "start": 271.72,
+          "end": 272.08,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 272.6,
+      "end": 273.74,
+      "displayText": "Hmm, maybe a bit short",
+      "tokens": [
+        {
+          "text": "Hmm,",
+          "start": 272.68,
+          "end": 272.905,
+          "alternates": []
+        },
+        {
+          "text": "maybe",
+          "start": 272.905,
+          "end": 273.28,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 273.28,
+          "end": 273.355,
+          "alternates": []
+        },
+        {
+          "text": "bit",
+          "start": 273.355,
+          "end": 273.58,
+          "alternates": []
+        },
+        {
+          "text": "short",
+          "start": 273.58,
+          "end": 273.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 274.38,
+      "end": 277.16,
+      "displayText": "I'd have thought 40 minutes would be more like it.",
+      "tokens": [
+        {
+          "text": "I'd",
+          "start": 274.46,
+          "end": 274.5,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 274.78,
+          "end": 274.82,
+          "alternates": []
+        },
+        {
+          "text": "thought",
+          "start": 274.82,
+          "end": 275.18,
+          "alternates": []
+        },
+        {
+          "text": "40",
+          "start": 275.18,
+          "end": 275.372,
+          "alternates": [
+            "forty"
+          ]
+        },
+        {
+          "text": "minutes",
+          "start": 275.564,
+          "end": 275.756,
+          "alternates": []
+        },
+        {
+          "text": "would",
+          "start": 275.948,
+          "end": 276.14,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 276.14,
+          "end": 276.246,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 276.353,
+          "end": 276.46,
+          "alternates": []
+        },
+        {
+          "text": "like",
+          "start": 276.566,
+          "end": 276.673,
+          "alternates": []
+        },
+        {
+          "text": "it.",
+          "start": 276.78,
+          "end": 277.04,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 277.44,
+      "end": 279.86,
+      "displayText": "Well, should we say 30 to 40 minutes?",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 277.52,
+          "end": 277.736,
+          "alternates": []
+        },
+        {
+          "text": "should",
+          "start": 277.736,
+          "end": 278.06,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 278.06,
+          "end": 278.1,
+          "alternates": []
+        },
+        {
+          "text": "say",
+          "start": 278.14,
+          "end": 278.46,
+          "alternates": []
+        },
+        {
+          "text": "30",
+          "start": 278.46,
+          "end": 278.78,
+          "alternates": [
+            "thirty"
+          ]
+        },
+        {
+          "text": "to",
+          "start": 278.78,
+          "end": 279.26,
+          "alternates": []
+        },
+        {
+          "text": "40",
+          "start": 279.38,
+          "end": 279.5,
+          "alternates": [
+            "forty"
+          ]
+        },
+        {
+          "text": "minutes?",
+          "start": 279.62,
+          "end": 279.74,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 279.86,
+      "end": 283.06,
+      "displayText": "Okay, and presumably time for questions.",
+      "tokens": [
+        {
+          "text": "Okay,",
+          "start": 279.94,
+          "end": 280.86,
+          "alternates": []
+        },
+        {
+          "text": "and",
+          "start": 280.86,
+          "end": 281.18,
+          "alternates": []
+        },
+        {
+          "text": "presumably",
+          "start": 281.26,
+          "end": 281.9,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 281.98,
+          "end": 282.3,
+          "alternates": []
+        },
+        {
+          "text": "for",
+          "start": 282.3,
+          "end": 282.38,
+          "alternates": []
+        },
+        {
+          "text": "questions.",
+          "start": 282.38,
+          "end": 282.94,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 284.22,
+      "end": 285.26,
+      "displayText": "And discussion.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 284.3,
+          "end": 284.522,
+          "alternates": []
+        },
+        {
+          "text": "discussion.",
+          "start": 284.522,
+          "end": 285.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 284.4,
+      "end": 287.22,
+      "displayText": "Yes, together they usually take about 20 minutes.",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 284.4,
+          "end": 284.635,
+          "alternates": []
+        },
+        {
+          "text": "together",
+          "start": 284.635,
+          "end": 285.26,
+          "alternates": []
+        },
+        {
+          "text": "they",
+          "start": 285.26,
+          "end": 285.42,
+          "alternates": []
+        },
+        {
+          "text": "usually",
+          "start": 285.42,
+          "end": 285.9,
+          "alternates": []
+        },
+        {
+          "text": "take",
+          "start": 285.9,
+          "end": 286.22,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 286.22,
+          "end": 286.46,
+          "alternates": []
+        },
+        {
+          "text": "20",
+          "start": 286.46,
+          "end": 286.62,
+          "alternates": [
+            "twenty"
+          ]
+        },
+        {
+          "text": "minutes.",
+          "start": 286.62,
+          "end": 287.1,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 287.34,
+      "end": 289.54,
+      "displayText": "Where shall we get the information from",
+      "tokens": [
+        {
+          "text": "Where",
+          "start": 287.42,
+          "end": 287.633,
+          "alternates": []
+        },
+        {
+          "text": "shall",
+          "start": 287.633,
+          "end": 287.847,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 287.847,
+          "end": 287.932,
+          "alternates": []
+        },
+        {
+          "text": "get",
+          "start": 287.932,
+          "end": 288.06,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 288.06,
+          "end": 288.22,
+          "alternates": []
+        },
+        {
+          "text": "information",
+          "start": 288.22,
+          "end": 288.86,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 288.86,
+          "end": 289.42,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 289.5,
+      "end": 291.38,
+      "displayText": "Is it mainly lecture notes?",
+      "tokens": [
+        {
+          "text": "Is",
+          "start": 289.58,
+          "end": 289.74,
+          "alternates": []
+        },
+        {
+          "text": "it",
+          "start": 289.74,
+          "end": 289.9,
+          "alternates": []
+        },
+        {
+          "text": "mainly",
+          "start": 289.9,
+          "end": 290.38,
+          "alternates": []
+        },
+        {
+          "text": "lecture",
+          "start": 290.38,
+          "end": 290.7,
+          "alternates": []
+        },
+        {
+          "text": "notes?",
+          "start": 290.7,
+          "end": 291.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 291.38,
+      "end": 295.44,
+      "displayText": "Well, actually I suggest we avoid those because we already have all that information.",
+      "tokens": [
+        {
+          "text": "Well,",
+          "start": 291.46,
+          "end": 291.687,
+          "alternates": []
+        },
+        {
+          "text": "actually",
+          "start": 291.687,
+          "end": 292.14,
+          "alternates": []
+        },
+        {
+          "text": "I",
+          "start": 292.14,
+          "end": 292.22,
+          "alternates": []
+        },
+        {
+          "text": "suggest",
+          "start": 292.22,
+          "end": 292.62,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 292.62,
+          "end": 292.78,
+          "alternates": []
+        },
+        {
+          "text": "avoid",
+          "start": 292.78,
+          "end": 293.18,
+          "alternates": []
+        },
+        {
+          "text": "those",
+          "start": 293.18,
+          "end": 293.5,
+          "alternates": []
+        },
+        {
+          "text": "because",
+          "start": 293.5,
+          "end": 293.82,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 293.82,
+          "end": 293.98,
+          "alternates": []
+        },
+        {
+          "text": "already",
+          "start": 293.98,
+          "end": 294.22,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 294.22,
+          "end": 294.38,
+          "alternates": []
+        },
+        {
+          "text": "all",
+          "start": 294.38,
+          "end": 294.54,
+          "alternates": []
+        },
+        {
+          "text": "that",
+          "start": 294.54,
+          "end": 294.7,
+          "alternates": []
+        },
+        {
+          "text": "information.",
+          "start": 294.7,
+          "end": 295.42,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 295.42,
+      "end": 297.26,
+      "displayText": "I think it's better to go more deeply.",
+      "tokens": [
+        {
+          "text": "I",
+          "start": 295.44,
+          "end": 295.494,
+          "alternates": []
+        },
+        {
+          "text": "think",
+          "start": 295.494,
+          "end": 295.762,
+          "alternates": []
+        },
+        {
+          "text": "it's",
+          "start": 295.762,
+          "end": 295.977,
+          "alternates": []
+        },
+        {
+          "text": "better",
+          "start": 295.977,
+          "end": 296.3,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 296.3,
+          "end": 296.34,
+          "alternates": []
+        },
+        {
+          "text": "go",
+          "start": 296.46,
+          "end": 296.62,
+          "alternates": []
+        },
+        {
+          "text": "more",
+          "start": 296.62,
+          "end": 296.78,
+          "alternates": []
+        },
+        {
+          "text": "deeply.",
+          "start": 296.78,
+          "end": 297.26,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 297.26,
+      "end": 299.3,
+      "displayText": "We could use the bibliography.",
+      "tokens": [
+        {
+          "text": "We",
+          "start": 297.26,
+          "end": 297.511,
+          "alternates": []
+        },
+        {
+          "text": "could",
+          "start": 297.511,
+          "end": 298.14,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 298.14,
+          "end": 298.38,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 298.38,
+          "end": 298.54,
+          "alternates": []
+        },
+        {
+          "text": "bibliography.",
+          "start": 298.54,
+          "end": 299.18,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 299.82,
+      "end": 302.42,
+      "displayText": "And anything else we find in the library, any other books.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 299.9,
+          "end": 299.987,
+          "alternates": []
+        },
+        {
+          "text": "anything",
+          "start": 299.987,
+          "end": 300.22,
+          "alternates": []
+        },
+        {
+          "text": "else",
+          "start": 300.22,
+          "end": 300.38,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 300.38,
+          "end": 300.46,
+          "alternates": []
+        },
+        {
+          "text": "find",
+          "start": 300.46,
+          "end": 300.78,
+          "alternates": []
+        },
+        {
+          "text": "in",
+          "start": 300.78,
+          "end": 300.86,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 300.86,
+          "end": 300.94,
+          "alternates": []
+        },
+        {
+          "text": "library,",
+          "start": 300.94,
+          "end": 301.34,
+          "alternates": []
+        },
+        {
+          "text": "any",
+          "start": 301.34,
+          "end": 301.58,
+          "alternates": []
+        },
+        {
+          "text": "other",
+          "start": 301.58,
+          "end": 301.74,
+          "alternates": []
+        },
+        {
+          "text": "books.",
+          "start": 301.74,
+          "end": 302.3,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 303.0,
+      "end": 305.78,
+      "displayText": "And articles, you know, from the journals.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 303.08,
+          "end": 303.391,
+          "alternates": []
+        },
+        {
+          "text": "articles,",
+          "start": 303.391,
+          "end": 304.22,
+          "alternates": []
+        },
+        {
+          "text": "you",
+          "start": 304.22,
+          "end": 304.38,
+          "alternates": []
+        },
+        {
+          "text": "know,",
+          "start": 304.38,
+          "end": 304.62,
+          "alternates": []
+        },
+        {
+          "text": "from",
+          "start": 304.62,
+          "end": 304.94,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 304.94,
+          "end": 305.02,
+          "alternates": []
+        },
+        {
+          "text": "journals.",
+          "start": 305.02,
+          "end": 305.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 306.14,
+      "end": 308.42,
+      "displayText": "And then of course there's lots of stuff on the internet.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 306.22,
+          "end": 306.46,
+          "alternates": []
+        },
+        {
+          "text": "then",
+          "start": 306.46,
+          "end": 306.54,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 306.54,
+          "end": 306.62,
+          "alternates": []
+        },
+        {
+          "text": "course",
+          "start": 306.62,
+          "end": 306.94,
+          "alternates": []
+        },
+        {
+          "text": "there's",
+          "start": 306.94,
+          "end": 307.18,
+          "alternates": []
+        },
+        {
+          "text": "lots",
+          "start": 307.18,
+          "end": 307.5,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 307.5,
+          "end": 307.58,
+          "alternates": []
+        },
+        {
+          "text": "stuff",
+          "start": 307.58,
+          "end": 307.74,
+          "alternates": []
+        },
+        {
+          "text": "on",
+          "start": 307.74,
+          "end": 307.82,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 307.82,
+          "end": 307.9,
+          "alternates": []
+        },
+        {
+          "text": "internet.",
+          "start": 307.9,
+          "end": 308.3,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 308.6,
+      "end": 309.78,
+      "displayText": "Yes, that's the sort of thing.",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 308.68,
+          "end": 308.804,
+          "alternates": []
+        },
+        {
+          "text": "that's",
+          "start": 308.804,
+          "end": 309.051,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 309.051,
+          "end": 309.175,
+          "alternates": []
+        },
+        {
+          "text": "sort",
+          "start": 309.175,
+          "end": 309.34,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 309.34,
+          "end": 309.42,
+          "alternates": []
+        },
+        {
+          "text": "thing.",
+          "start": 309.42,
+          "end": 309.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 310.62,
+      "end": 312.3,
+      "displayText": "And what about the presentations",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 310.7,
+          "end": 310.94,
+          "alternates": []
+        },
+        {
+          "text": "what",
+          "start": 310.94,
+          "end": 311.02,
+          "alternates": []
+        },
+        {
+          "text": "about",
+          "start": 311.02,
+          "end": 311.42,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 311.42,
+          "end": 311.5,
+          "alternates": []
+        },
+        {
+          "text": "presentations",
+          "start": 311.5,
+          "end": 312.3,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 312.3,
+      "end": 314.02,
+      "displayText": "Will we just be talking",
+      "tokens": [
+        {
+          "text": "Will",
+          "start": 312.3,
+          "end": 312.46,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 312.7,
+          "end": 312.94,
+          "alternates": []
+        },
+        {
+          "text": "just",
+          "start": 312.94,
+          "end": 313.18,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 313.18,
+          "end": 313.26,
+          "alternates": []
+        },
+        {
+          "text": "talking",
+          "start": 313.26,
+          "end": 313.9,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 314.3,
+      "end": 316.5,
+      "displayText": "Presumably we can't use slides.",
+      "tokens": [
+        {
+          "text": "Presumably",
+          "start": 314.38,
+          "end": 315.02,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 315.02,
+          "end": 315.06,
+          "alternates": []
+        },
+        {
+          "text": "can't",
+          "start": 315.26,
+          "end": 315.5,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 315.5,
+          "end": 315.66,
+          "alternates": []
+        },
+        {
+          "text": "slides.",
+          "start": 315.66,
+          "end": 316.38,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 316.6,
+      "end": 319.78,
+      "displayText": "It'd be a bit difficult but we can use the OHP.",
+      "tokens": [
+        {
+          "text": "It'd",
+          "start": 316.68,
+          "end": 316.88,
+          "alternates": []
+        },
+        {
+          "text": "be",
+          "start": 316.88,
+          "end": 316.98,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 316.98,
+          "end": 317.03,
+          "alternates": []
+        },
+        {
+          "text": "bit",
+          "start": 317.03,
+          "end": 317.18,
+          "alternates": []
+        },
+        {
+          "text": "difficult",
+          "start": 317.18,
+          "end": 317.74,
+          "alternates": []
+        },
+        {
+          "text": "but",
+          "start": 317.74,
+          "end": 317.98,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 318.14,
+          "end": 318.46,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 318.46,
+          "end": 318.7,
+          "alternates": []
+        },
+        {
+          "text": "use",
+          "start": 318.7,
+          "end": 318.94,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 318.94,
+          "end": 319.1,
+          "alternates": []
+        },
+        {
+          "text": "OHP.",
+          "start": 319.1,
+          "end": 319.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 319.76,
+      "end": 321.3,
+      "displayText": "And the whiteboard of course.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 319.84,
+          "end": 319.986,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 319.986,
+          "end": 320.132,
+          "alternates": []
+        },
+        {
+          "text": "whiteboard",
+          "start": 320.132,
+          "end": 320.62,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 320.62,
+          "end": 320.78,
+          "alternates": []
+        },
+        {
+          "text": "course.",
+          "start": 320.78,
+          "end": 321.18,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 321.56,
+      "end": 324.64,
+      "displayText": "And we can make photocopies of our notes so everyone can have a copy.",
+      "tokens": [
+        {
+          "text": "And",
+          "start": 321.64,
+          "end": 321.798,
+          "alternates": []
+        },
+        {
+          "text": "we",
+          "start": 321.798,
+          "end": 321.903,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 321.903,
+          "end": 322.06,
+          "alternates": []
+        },
+        {
+          "text": "make",
+          "start": 322.06,
+          "end": 322.14,
+          "alternates": []
+        },
+        {
+          "text": "photocopies",
+          "start": 322.14,
+          "end": 322.7,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 322.7,
+          "end": 322.78,
+          "alternates": []
+        },
+        {
+          "text": "our",
+          "start": 322.78,
+          "end": 322.94,
+          "alternates": []
+        },
+        {
+          "text": "notes",
+          "start": 322.94,
+          "end": 323.26,
+          "alternates": []
+        },
+        {
+          "text": "so",
+          "start": 323.26,
+          "end": 323.66,
+          "alternates": []
+        },
+        {
+          "text": "everyone",
+          "start": 323.66,
+          "end": 323.98,
+          "alternates": []
+        },
+        {
+          "text": "can",
+          "start": 323.98,
+          "end": 324.14,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 324.14,
+          "end": 324.22,
+          "alternates": []
+        },
+        {
+          "text": "a",
+          "start": 324.22,
+          "end": 324.3,
+          "alternates": []
+        },
+        {
+          "text": "copy.",
+          "start": 324.3,
+          "end": 324.62,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 324.62,
+      "end": 326.22,
+      "displayText": "Yes, great",
+      "tokens": [
+        {
+          "text": "Yes,",
+          "start": 324.64,
+          "end": 325.233,
+          "alternates": []
+        },
+        {
+          "text": "great",
+          "start": 325.233,
+          "end": 326.22,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "speaker": "A",
+      "isInstruction": false,
+      "start": 326.22,
+      "end": 327.78,
+      "displayText": "So is there anything else?",
+      "tokens": [
+        {
+          "text": "So",
+          "start": 326.22,
+          "end": 326.46,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 326.46,
+          "end": 326.7,
+          "alternates": []
+        },
+        {
+          "text": "there",
+          "start": 326.78,
+          "end": 326.94,
+          "alternates": []
+        },
+        {
+          "text": "anything",
+          "start": 326.94,
+          "end": 327.26,
+          "alternates": []
+        },
+        {
+          "text": "else?",
+          "start": 327.26,
+          "end": 327.66,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "speaker": "B",
+      "isInstruction": true,
+      "start": 331.66,
+      "end": 333.62,
+      "displayText": "That is the end of part three.",
+      "tokens": [
+        {
+          "text": "That",
+          "start": 331.74,
+          "end": 331.98,
+          "alternates": []
+        },
+        {
+          "text": "is",
+          "start": 331.98,
+          "end": 332.14,
+          "alternates": []
+        },
+        {
+          "text": "the",
+          "start": 332.14,
+          "end": 332.3,
+          "alternates": []
+        },
+        {
+          "text": "end",
+          "start": 332.3,
+          "end": 332.46,
+          "alternates": []
+        },
+        {
+          "text": "of",
+          "start": 332.54,
+          "end": 332.7,
+          "alternates": []
+        },
+        {
+          "text": "part",
+          "start": 332.7,
+          "end": 333.1,
+          "alternates": []
+        },
+        {
+          "text": "three.",
+          "start": 333.1,
+          "end": 333.5,
+          "alternates": []
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "speaker": "B",
+      "isInstruction": false,
+      "start": 334.1,
+      "end": 336.66,
+      "displayText": "You now have some time to check your answers.",
+      "tokens": [
+        {
+          "text": "You",
+          "start": 334.18,
+          "end": 334.36,
+          "alternates": []
+        },
+        {
+          "text": "now",
+          "start": 334.36,
+          "end": 334.54,
+          "alternates": []
+        },
+        {
+          "text": "have",
+          "start": 334.54,
+          "end": 334.78,
+          "alternates": []
+        },
+        {
+          "text": "some",
+          "start": 334.78,
+          "end": 334.94,
+          "alternates": []
+        },
+        {
+          "text": "time",
+          "start": 334.94,
+          "end": 335.34,
+          "alternates": []
+        },
+        {
+          "text": "to",
+          "start": 335.42,
+          "end": 335.5,
+          "alternates": []
+        },
+        {
+          "text": "check",
+          "start": 335.5,
+          "end": 335.82,
+          "alternates": []
+        },
+        {
+          "text": "your",
+          "start": 335.82,
+          "end": 335.98,
+          "alternates": []
+        },
+        {
+          "text": "answers.",
+          "start": 335.98,
+          "end": 336.54,
+          "alternates": []
+        }
+      ]
+    }
+  ],
+  "spellingItems": [
+    {
+      "id": "sp-1",
+      "kind": "date",
+      "start": 152.34,
+      "end": 154.78,
+      "prompt": "Date",
+      "answer": "May 9th",
+      "acceptedAnswers": [
+        "May 9th",
+        "May 9",
+        "9 May"
+      ]
+    },
+    {
+      "id": "sp-2",
+      "kind": "date",
+      "start": 158.62,
+      "end": 163.1,
+      "prompt": "Date",
+      "answer": "May 16th",
+      "acceptedAnswers": [
+        "May 16th",
+        "May 16",
+        "16 May"
+      ]
+    },
+    {
+      "id": "sp-3",
+      "kind": "date",
+      "start": 191.36,
+      "end": 193.74,
+      "prompt": "Date",
+      "answer": "May 23rd",
+      "acceptedAnswers": [
+        "May 23rd",
+        "May 23",
+        "23 May"
+      ]
+    },
+    {
+      "id": "sp-4",
+      "kind": "date",
+      "start": 205.18,
+      "end": 207.32,
+      "prompt": "Date",
+      "answer": "June 3rd",
+      "acceptedAnswers": [
+        "June 3rd",
+        "June 3",
+        "3 June"
+      ]
+    },
+    {
+      "id": "sp-5",
+      "kind": "number",
+      "start": 269.86,
+      "end": 272.2,
+      "prompt": "Number",
+      "answer": "30",
+      "acceptedAnswers": [
+        "30"
+      ]
+    },
+    {
+      "id": "sp-6",
+      "kind": "number",
+      "start": 274.38,
+      "end": 277.16,
+      "prompt": "Number",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ]
+    },
+    {
+      "id": "sp-7",
+      "kind": "number",
+      "start": 277.44,
+      "end": 279.86,
+      "prompt": "Number",
+      "answer": "30",
+      "acceptedAnswers": [
+        "30"
+      ]
+    },
+    {
+      "id": "sp-8",
+      "kind": "number",
+      "start": 277.44,
+      "end": 280.0,
+      "prompt": "Number",
+      "answer": "40",
+      "acceptedAnswers": [
+        "40"
+      ]
+    },
+    {
+      "id": "sp-9",
+      "kind": "number",
+      "start": 284.4,
+      "end": 287.22,
+      "prompt": "Number",
+      "answer": "20",
+      "acceptedAnswers": [
+        "20"
+      ]
+    }
+  ],
+  "answerItems": [
+    {
+      "questionNumber": 21,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "Reasons for having Study Syndicates: it gives the opportunity to ____",
+      "windowStart": 95.56,
+      "windowEnd": 105.86,
+      "acceptedAnswers": [
+        "share ideas"
+      ]
+    },
+    {
+      "questionNumber": 22,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "Reasons for having Study Syndicates: You can do ____",
+      "windowStart": 104.16,
+      "windowEnd": 115.54,
+      "acceptedAnswers": [
+        "deeper research"
+      ]
+    },
+    {
+      "questionNumber": 23,
+      "questionType": "table_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "PLAN FOR STUDY SYNDICATE — 9th May (Presenter: Bob) — Geology Topic: ____",
+      "windowStart": 137.46,
+      "windowEnd": 147.62,
+      "acceptedAnswers": [
+        "Mountain building"
+      ]
+    },
+    {
+      "questionNumber": 24,
+      "questionType": "table_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "PLAN FOR STUDY SYNDICATE — Date: ____ (Topic: glaciated areas; Presenter: Andy)",
+      "windowStart": 157.5,
+      "windowEnd": 167.0,
+      "acceptedAnswers": [
+        "17th May",
+        "17 May",
+        "May 17",
+        "May 17th"
+      ],
+      "distractor": {
+        "trapText": "it can't be May 16th because of our tutorial",
+        "trapTime": 160.5,
+        "answerTime": 163.8,
+        "pattern": "negation",
+        "explanation": "May 16th is ruled out due to a tutorial, so they agree on the 17th."
+      }
+    },
+    {
+      "questionNumber": 25,
+      "questionType": "table_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "PLAN FOR STUDY SYNDICATE — Date: ____ (Topic: Volcanoes; Presenter: John)",
+      "windowStart": 196.5,
+      "windowEnd": 209.0,
+      "acceptedAnswers": [
+        "29th May",
+        "29 May",
+        "May 29",
+        "May 29th",
+        "29th of May"
+      ],
+      "distractor": {
+        "trapText": "Shall we make it on the 30th? I can't make it, I'm afraid.",
+        "trapTime": 200.5,
+        "answerTime": 203.9,
+        "pattern": "time_shift",
+        "explanation": "The 30th is rejected; they move the date to 29th of May."
+      }
+    },
+    {
+      "questionNumber": 26,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "Presentations should last for ____",
+      "windowStart": 267.0,
+      "windowEnd": 280.5,
+      "acceptedAnswers": [
+        "30-40 minutes",
+        "30 to 40 minutes"
+      ],
+      "distractor": {
+        "trapText": "30 minutes is about enough. Hmm, maybe a bit short. I'd have thought 40 minutes",
+        "trapTime": 270.5,
+        "answerTime": 278.5,
+        "pattern": "self_correction",
+        "explanation": "Speakers consider 30 minutes and 40 minutes separately before agreeing on 30 to 40 minutes."
+      }
+    },
+    {
+      "questionNumber": 27,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "(plus time for ____)",
+      "windowStart": 278.5,
+      "windowEnd": 288.0,
+      "acceptedAnswers": [
+        "question",
+        "questions",
+        "discussion",
+        "question and discussion",
+        "questions and discussion",
+        "questions; discussion"
+      ]
+    },
+    {
+      "questionNumber": 28,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "Sources of information: bibliography, library books, ____",
+      "windowStart": 297.391,
+      "windowEnd": 307.78,
+      "acceptedAnswers": [
+        "articles",
+        "articles from journal",
+        "articles from journals",
+        "journal articles"
+      ]
+    },
+    {
+      "questionNumber": 29,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "Sources of information: ____",
+      "windowStart": 301.9,
+      "windowEnd": 311.9,
+      "acceptedAnswers": [
+        "internet",
+        "the internet"
+      ]
+    },
+    {
+      "questionNumber": 30,
+      "questionType": "note_completion",
+      "wordLimit": {
+        "maxWords": 3,
+        "allowNumber": true,
+        "label": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer."
+      },
+      "promptWithBlank": "For the presentations, use: overhead projector, whiteboard, ____",
+      "windowStart": 316.14,
+      "windowEnd": 326.64,
+      "acceptedAnswers": [
+        "photocopy",
+        "photocopies",
+        "photocopier"
+      ]
+    }
+  ]
+}

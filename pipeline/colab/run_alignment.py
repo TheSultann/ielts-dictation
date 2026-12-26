@@ -2,12 +2,64 @@
 
 from __future__ import annotations
 
+import ctypes
 import json
+import site
+import subprocess
 import sys
 import zipfile
 from pathlib import Path
 
 import torch
+
+
+def _ensure_cuda12_libs() -> None:
+    """Ensure libcublas.so.12 / libcudnn are preloaded for ctranslate2 on CUDA 13 runtimes."""
+    if not torch.cuda.is_available():
+        return
+    try:
+        ctypes.CDLL("libcublas.so.12", mode=ctypes.RTLD_GLOBAL)
+        return
+    except OSError:
+        pass
+
+    def _find_lib_dirs() -> list[Path]:
+        dirs: list[Path] = []
+        for sp in site.getsitepackages():
+            nv = Path(sp) / "nvidia"
+            if nv.is_dir():
+                for sub in ("cublas/lib", "cudnn/lib"):
+                    cand = nv / sub
+                    if cand.is_dir():
+                        dirs.append(cand)
+        return dirs
+
+    lib_dirs = _find_lib_dirs()
+    if not any((d / "libcublas.so.12").exists() for d in lib_dirs):
+        print("Installing nvidia-cublas-cu12 and nvidia-cudnn-cu12 for faster-whisper...")
+        subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "pip",
+                "-q",
+                "install",
+                "nvidia-cublas-cu12",
+                "nvidia-cudnn-cu12",
+            ],
+            check=True,
+        )
+        lib_dirs = _find_lib_dirs()
+
+    for lib_dir in lib_dirs:
+        for pattern in ("libcublasLt.so.12*", "libcublas.so.12*", "libcudnn*.so.*"):
+            for so_file in sorted(lib_dir.glob(pattern)):
+                if so_file.is_file() and not so_file.name.endswith(".py"):
+                    try:
+                        ctypes.CDLL(str(so_file), mode=ctypes.RTLD_GLOBAL)
+                    except OSError:
+                        pass
+
 
 _THIS_FILE = Path(__file__).resolve()
 _JOB_ROOT = Path("/content/ielts_job")
@@ -41,6 +93,7 @@ from extract import (  # noqa: E402
 
 
 def main() -> int:
+    _ensure_cuda12_libs()
     job_root = _JOB_ROOT if (_JOB_ROOT / "parts_audio_meta.json").exists() else _REPO_ROOT
     meta_path = job_root / "parts_audio_meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))

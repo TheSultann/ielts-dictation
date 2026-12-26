@@ -73,9 +73,18 @@ class Qwen3ForcedAlignerBackend:
     def _extract_items(raw_result: Any) -> list[Any]:
         if raw_result is None:
             return []
+        if hasattr(raw_result, "items") and not isinstance(raw_result, dict):
+            items_attr = raw_result.items
+            return list(items_attr() if callable(items_attr) else items_attr)
         if isinstance(raw_result, list):
-            if raw_result and isinstance(raw_result[0], list):
-                return list(raw_result[0])
+            if not raw_result:
+                return []
+            first = raw_result[0]
+            if isinstance(first, list):
+                return list(first)
+            if hasattr(first, "items") and not isinstance(first, dict):
+                items_attr = first.items
+                return list(items_attr() if callable(items_attr) else items_attr)
             return raw_result
         return list(raw_result)
 

@@ -1,0 +1,76 @@
+[
+  {
+    "questionNumber": 31,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Background: ____ in number of night workers because of 24-hour shopping/services",
+    "answer": "a huge increase"
+  },
+  {
+    "questionNumber": 32,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Main Causes: A) ____ — regulates daily life",
+    "answer": "internal clock"
+  },
+  {
+    "questionNumber": 33,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "connected to behavioural patterns and cycles of ____",
+    "acceptedAnswers": [
+      "light dark",
+      "light and dark",
+      "light/dark"
+    ]
+  },
+  {
+    "questionNumber": 34,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Main Causes: C) ____ — different working/sleeping times, 'dislocation'",
+    "answer": "unsocial hours"
+  },
+  {
+    "questionNumber": 35,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Effects: A) Physical — higher incidence of ____ problems",
+    "answer": "stomach"
+  },
+  {
+    "questionNumber": 36,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Effects: B) Psychological — most common: ____",
+    "answer": "depression"
+  },
+  {
+    "questionNumber": 37,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "____ affected, e.g. decision-making, planning",
+    "answer": "mental ability"
+  },
+  {
+    "questionNumber": 38,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "e.g. decision-making, planning, which regulate our ____",
+    "answer": "performance"
+  },
+  {
+    "questionNumber": 39,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "Effects: C) Social — Night shift work can lead to: destruction of ____",
+    "answer": "family life"
+  },
+  {
+    "questionNumber": 40,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS for each answer.",
+    "promptWithBlank": "and other relationships, e.g. ____",
+    "answer": "peer group/friends"
+  }
+]

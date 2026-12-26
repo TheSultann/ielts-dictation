@@ -41,10 +41,14 @@ def _distribute_words_in_span(
     return out
 
 
-def _group_asr_into_sentences(asr_segments: Sequence[AsrSegment]) -> list[AlignedSegment]:
-    """Build sentence-level AlignedSegments directly from verbatim ASR when no script is given."""
+def _group_asr_into_sentences(
+    asr_segments: Sequence[AsrSegment],
+    spoken_words: Sequence[AlignedWord] = (),
+) -> list[AlignedSegment]:
+    """Build sentence-level AlignedSegments from ASR text using aligner timestamps when present."""
     aligned_segments: list[AlignedSegment] = []
     idx = 1
+    spoken_cursor = 0
     for asr_seg in asr_segments:
         sentences = split_into_sentences(asr_seg.text)
         if not sentences:
@@ -54,8 +58,24 @@ def _group_asr_into_sentences(asr_segments: Sequence[AsrSegment]) -> list[Aligne
         if not all_sent_words:
             continue
 
-        source_words = asr_seg.words or _distribute_words_in_span(
-            all_sent_words, asr_seg.start, asr_seg.end
+        chunk_spoken: list[AlignedWord] = []
+        if spoken_words:
+            while (
+                spoken_cursor < len(spoken_words)
+                and spoken_words[spoken_cursor].end < asr_seg.start - 0.5
+            ):
+                spoken_cursor += 1
+            scan = spoken_cursor
+            while scan < len(spoken_words) and spoken_words[scan].start <= asr_seg.end + 0.8:
+                chunk_spoken.append(spoken_words[scan])
+                scan += 1
+            if chunk_spoken:
+                spoken_cursor = scan
+
+        source_words = (
+            chunk_spoken
+            or asr_seg.words
+            or _distribute_words_in_span(all_sent_words, asr_seg.start, asr_seg.end)
         )
         projected_all = project_spoken_to_display(
             all_sent_words,
@@ -257,7 +277,7 @@ def align_lesson_audio(
     if turns:
         raw_segments = _align_transcript_turns(turns, spoken_words, duration_sec)
     else:
-        raw_segments = _group_asr_into_sentences(asr_segments)
+        raw_segments = _group_asr_into_sentences(asr_segments, spoken_words=spoken_words)
 
     diarization_turns = diarizer.diarize(wav_path) if diarizer is not None else None
     tagged = tag_speakers(raw_segments, diarization_turns=diarization_turns)

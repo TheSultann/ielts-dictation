@@ -1,0 +1,99 @@
+[
+  {
+    "questionNumber": 11,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Stocktaking — Main advantage: ____",
+    "acceptedAnswers": [
+      "travelling",
+      "traveling"
+    ]
+  },
+  {
+    "questionNumber": 12,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Stocktaking — Recommendation: ____",
+    "answer": "get good shoes"
+  },
+  {
+    "questionNumber": 13,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Office work (Main advantage: Air-conditioning) — Main disadvantage: ____",
+    "answer": "wearing formal clothes"
+  },
+  {
+    "questionNumber": 14,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Office work — Recommendation: Choose a ____",
+    "answer": "large office"
+  },
+  {
+    "questionNumber": 15,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Theme park attendant — Main advantage: ____",
+    "answer": "good pay"
+  },
+  {
+    "questionNumber": 16,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Theme park attendant (Main disadvantage: Rude customers) — Recommendation: ____",
+    "answer": "live nearby"
+  },
+  {
+    "questionNumber": 17,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "Peter learned about the job ____",
+    "options": [
+      "A from a college friend",
+      "B on the computer",
+      "C from a student job centre"
+    ],
+    "acceptedAnswers": [
+      "B"
+    ]
+  },
+  {
+    "questionNumber": 18,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "Peter mainly enjoyed the job because it was ____",
+    "options": [
+      "A easy",
+      "B challenging",
+      "C unusual"
+    ],
+    "acceptedAnswers": [
+      "C"
+    ]
+  },
+  {
+    "questionNumber": 19,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "The job's most interesting aspect was ____",
+    "options": [
+      "A learning about the environment",
+      "B working with children",
+      "C caring for the animals"
+    ],
+    "acceptedAnswers": [
+      "B"
+    ]
+  },
+  {
+    "questionNumber": 20,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "Peter has decided that next vacation he ____",
+    "options": [
+      "A won't take a job.",
+      "B will work at the zoo.",
+      "C will work elsewhere."
+    ],
+    "acceptedAnswers": [
+      "A"
+    ]
+  }
+]

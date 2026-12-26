@@ -33,7 +33,10 @@
 - **2026-12-25 — Офлайн-конвейер подготовки уроков (`pipeline/`):**
   - Реализованы модули `pipeline/src/`: `audio/` (FFmpeg `.m4a` `AAC-LC 80-96 kbps +faststart`, `16 kHz mono WAV`, `peaks[]` 100–2000), `align/` (VAD-чанки `<= 240s`, `faster-whisper` MIT + `Qwen3-ForcedAligner-0.6B` Apache 2.0 с проекцией spoken → display, тегирование спикеров, QA-ремонт и асимметричный padding `-80ms/+120ms`), `extract/` (`isInstruction`, `spellingItems`, раскрытие скобок IELTS и `wordLimit`, `distractors`), `export/` (Pydantic v2 + `jsonschema` по `contracts/*.schema.json`, сборщик каталога, загрузчики HF/R2).
   - В [pyproject.toml](./pipeline/pyproject.toml) `faster-whisper` перенесён в опциональную группу `[align]` (чтобы `.[dev]` оставался лёгким для локальной сборки без ML-моделей, а Colab ставил `.[align]`); добавлены CLI-скрипты [prepare_lesson.py](./pipeline/scripts/prepare_lesson.py), [build_catalog.py](./pipeline/scripts/build_catalog.py), инструкция [pipeline/README.md](./pipeline/README.md) и тесты в `pipeline/tests/` (`ruff check .` — 0 ошибок, `pytest` — 19/19 прошли, включая реальный `ffmpeg`).
+- **2026-12-25 — Первый продакшн-деплой на AWS Amplify Gen 3:**
+  - Код запушен в `TheSultann/ielts-dictation` (`main`), миграция переименована в [20261225235800_init.sql](./migrations/20261225235800_init.sql).
+  - Автодеплой (`arzyznbag2`) прошёл все 4 фазы (`Source`, `Migrate`, `Build`, `Deploy`) за 44с: сайт открывается по `https://ielts-dictation.amplify.app`, бэкенд-API активен на `https://ielts-dictation.backend.amplify.app`.
 
 ### Следующие шаги
-1. Подключить remote `origin` (`https://github.com/TheSultann/ielts-dictation.git`), сделать первый коммит и проверить автодеплой на AWS Amplify.
-2. Проверить тестовый `.m4a` из `S7ltan/ielts-audio` на перемотку в Safari на iPhone (при сбоях переключить `NEXT_PUBLIC_AUDIO_BASE_URL` на Cloudflare R2) и перейти к UI/UX-модулям.
+1. Проверить 1 реальный тестовый `.m4a` из `S7ltan/ielts-audio` на перемотку в Safari на iPhone (при сбоях переключить `NEXT_PUBLIC_AUDIO_BASE_URL` на Cloudflare R2).
+2. Перейти к сборке UI/UX-модулей (`src/components/`, `src/app/`): каталог, 4 режима тренировки, вход и личный кабинет со статистикой.

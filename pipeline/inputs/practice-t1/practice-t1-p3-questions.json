@@ -1,0 +1,101 @@
+[
+  {
+    "questionNumber": 21,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Reasons for having Study Syndicates: it gives the opportunity to ____",
+    "answer": "share ideas"
+  },
+  {
+    "questionNumber": 22,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Reasons for having Study Syndicates: You can do ____",
+    "answer": "deeper research"
+  },
+  {
+    "questionNumber": 23,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "PLAN FOR STUDY SYNDICATE — 9th May (Presenter: Bob) — Geology Topic: ____",
+    "answer": "Mountain building"
+  },
+  {
+    "questionNumber": 24,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "PLAN FOR STUDY SYNDICATE — Date: ____ (Topic: glaciated areas; Presenter: Andy)",
+    "acceptedAnswers": [
+      "17th May",
+      "17 May",
+      "May 17",
+      "May 17th"
+    ]
+  },
+  {
+    "questionNumber": 25,
+    "questionType": "table_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "PLAN FOR STUDY SYNDICATE — Date: ____ (Topic: Volcanoes; Presenter: John)",
+    "acceptedAnswers": [
+      "29th May",
+      "29 May",
+      "May 29",
+      "May 29th"
+    ]
+  },
+  {
+    "questionNumber": 26,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Presentations should last for ____",
+    "acceptedAnswers": [
+      "30-40 minutes",
+      "30 to 40 minutes"
+    ]
+  },
+  {
+    "questionNumber": 27,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "(plus time for ____)",
+    "acceptedAnswers": [
+      "question(s)",
+      "discussion",
+      "question(s) and discussion",
+      "questions; discussion"
+    ]
+  },
+  {
+    "questionNumber": 28,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Sources of information: bibliography, library books, ____",
+    "acceptedAnswers": [
+      "articles (from journal)",
+      "articles from journals",
+      "journal articles"
+    ]
+  },
+  {
+    "questionNumber": 29,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "Sources of information: ____",
+    "acceptedAnswers": [
+      "internet",
+      "the internet"
+    ]
+  },
+  {
+    "questionNumber": 30,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+    "promptWithBlank": "For the presentations, use: overhead projector, whiteboard, ____",
+    "acceptedAnswers": [
+      "photocopy",
+      "photocopies",
+      "photocopier"
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "questionNumber": 1,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "The centre has enough accommodation for ____",
+    "options": [
+      "A 18 people.",
+      "B 20 people.",
+      "C 38 people."
+    ],
+    "acceptedAnswers": [
+      "C"
+    ]
+  },
+  {
+    "questionNumber": 2,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "The meeting room is currently ____",
+    "options": [
+      "A unavailable",
+      "B flooded",
+      "C booked"
+    ],
+    "acceptedAnswers": [
+      "A"
+    ]
+  },
+  {
+    "questionNumber": 3,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "Visitors must tell the centre in advance if they want to ____",
+    "options": [
+      "A use the centre's kitchen.",
+      "B have meals cooked for them.",
+      "C eat at restaurants outside."
+    ],
+    "acceptedAnswers": [
+      "B"
+    ]
+  },
+  {
+    "questionNumber": 4,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "All visitors on the tour of the farm can ____",
+    "options": [
+      "A get information about organic farming.",
+      "B help to feed the animals.",
+      "C watch a tractor demonstration."
+    ],
+    "acceptedAnswers": [
+      "B"
+    ]
+  },
+  {
+    "questionNumber": 5,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "On the survival course people have to ____",
+    "options": [
+      "A learn to use a map.",
+      "B find their own food.",
+      "C run through woodland."
+    ],
+    "acceptedAnswers": [
+      "B"
+    ]
+  },
+  {
+    "questionNumber": 6,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "From the centre it is easy to walk to ____",
+    "options": [
+      "A Exmoor National Park.",
+      "B the beach.",
+      "C a cycling route."
+    ],
+    "acceptedAnswers": [
+      "C"
+    ]
+  },
+  {
+    "questionNumber": 7,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "If the weather is bad visitors can go to a ____",
+    "options": [
+      "A cinema",
+      "B theatre",
+      "C museum"
+    ],
+    "acceptedAnswers": [
+      "C"
+    ]
+  },
+  {
+    "questionNumber": 8,
+    "questionType": "multiple_choice",
+    "promptWithBlank": "Groups who wish to stay at the centre must pay ____",
+    "options": [
+      "A part of the cost in advance.",
+      "B all of the cost in advance.",
+      "C all of the cost on arrival."
+    ],
+    "acceptedAnswers": [
+      "A"
+    ]
+  },
+  {
+    "questionNumber": 9,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write ONE WORD AND/OR NUMBERS for each answer.",
+    "promptWithBlank": "Address: Winsham Farm, ____ Rd, Near Sherborne",
+    "answer": "COTEHELE"
+  },
+  {
+    "questionNumber": 10,
+    "questionType": "note_completion",
+    "wordLimitLabel": "Write ONE WORD AND/OR NUMBERS for each answer.",
+    "promptWithBlank": "Postcode: ____",
+    "answer": "SH12 1LQ"
+  }
+]

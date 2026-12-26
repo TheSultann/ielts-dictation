@@ -2,10 +2,25 @@
 
 from __future__ import annotations
 
+import wave
 from pathlib import Path
-from typing import Protocol
+from typing import Any, Protocol
+
+import numpy as np
 
 from align.types import AlignedWord, AsrSegment
+
+
+def _load_wav_float32(wav_path: Path) -> np.ndarray | str:
+    """Decode 16 kHz mono PCM WAV directly via wave+numpy to avoid PyAV compatibility issues."""
+    try:
+        with wave.open(str(wav_path), "rb") as wf:
+            if wf.getnchannels() == 1 and wf.getsampwidth() == 2 and wf.getframerate() == 16000:
+                pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16)
+                return pcm.astype(np.float32) / 32768.0
+    except (wave.Error, OSError):
+        pass
+    return str(wav_path)
 
 
 class AsrBackend(Protocol):
@@ -67,8 +82,9 @@ class FasterWhisperAsrBackend:
         language: str = "en",
     ) -> list[AsrSegment]:
         model = self._get_model()
+        audio_input: Any = _load_wav_float32(wav_path)
         segments_iter, _ = model.transcribe(  # type: ignore[attr-defined]
-            str(wav_path),
+            audio_input,
             language=language,
             beam_size=self.beam_size,
             word_timestamps=True,

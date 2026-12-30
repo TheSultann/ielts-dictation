@@ -18,6 +18,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+INFRASTRUCTURE.md
 
 # Heavy media & local processing artifacts (stored on Hugging Face / R2, never in Git)
 data/raw/*

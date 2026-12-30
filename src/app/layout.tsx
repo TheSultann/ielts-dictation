@@ -1,21 +1,37 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import "./globals.css";
-import { Geist } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import { StorageProvider } from "@/components/storage/StorageProvider";
 import { cn } from "@/lib/utils";
+import "./globals.css";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-body",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-code",
+});
 
 export const metadata: Metadata = {
-  title: "IELTS Dictation",
+  title: "Cadence — IELTS Listening & Dictation",
   description:
-    "Free IELTS Listening practice with real IELTS spelling, numbers, answer-only drills, and distractor training.",
+    "Focused IELTS Listening practice with real IELTS dictation, spelling, numbers, answer-only drills, and distractor training.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={cn("font-sans", geist.variable)}>
-      <body>{children}</body>
+    <html
+      lang="en"
+      className={cn("font-sans", inter.variable, jetbrainsMono.variable)}
+    >
+      <body className="min-h-screen bg-background font-sans text-foreground antialiased">
+        <StorageProvider>{children}</StorageProvider>
+      </body>
     </html>
   );
 }

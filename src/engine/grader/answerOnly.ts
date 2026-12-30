@@ -166,7 +166,7 @@ export function gradeAnswerOnly(
       expectedAnswer: primaryExpected,
       isDistractorTrap: isTrap,
       distractor: isTrap ? item.distractor : undefined,
-      mistakeType: isTrap ? "distractor" : "spelling",
+      mistakeType: isTrap ? "distractor" : "grammar",
       feedbackMessage:
         isTrap && item.distractor !== undefined
           ? item.distractor.explanation ??

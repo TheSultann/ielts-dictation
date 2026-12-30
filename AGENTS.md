@@ -8,8 +8,8 @@ Read `docs/PRD.md`, `CHANGELOG.md`, `ARCHITECTURE.md`, and `INFRASTRUCTURE.md` a
 - `src/engine/` — Pure TypeScript domain logic (`audio/`, `grader/`, `storage/`). **Must have zero React/DOM-framework imports** so it stays independently testable.
 - `src/components/` — React UI grouped by feature (`player/`, `dictation/`, `navigation/`, `ui/`). Keep player state isolated from typing input state.
 - `src/lib/` — Environment configuration (`AUDIO_BASE_URL`), shared TypeScript types matching `contracts/`, and static JSON loaders.
-- `public/data/ielts/` — Immutable versioned lesson JSON files served statically by Next.js `output: 'export'`.
-- `pipeline/` — Offline Python audio/transcript processing only. Never import or bundle from `src/`.
+- `public/data/` — Static `catalog.json` and versioned lesson JSONs (`lessons/<test-id>/<lesson-id>.json`) served statically by Next.js `output: 'export'`.
+- `pipeline/` — Offline Python audio/transcript processing (`src/`, `scripts/`, `inputs/`, and GPU Colab notebook `colab/align_ielts_lesson.ipynb`). Never import or bundle from `src/`.
 - `data/raw/`, `data/work/`, `data/staged/` — Local media staging only (gitignored; audio files live in `S7ltan/ielts-audio` or Cloudflare R2, never Git).
 - `contracts/` — Canonical JSON schema shared between `pipeline/` and `src/`.
 - `docs/adr/` & `docs/specs/` — Architecture Decision Records and feature specs.
@@ -31,3 +31,21 @@ Read `docs/PRD.md`, `CHANGELOG.md`, `ARCHITECTURE.md`, and `INFRASTRUCTURE.md` a
    - **At milestone completion / before `git push`:** run the **full** suite (`typecheck`, `lint`, `vitest run`, `next build` for web; `ruff check .` and `pytest` for pipeline).
 4. **Frugal Context Reading**: Locate target symbols first and read only relevant line ranges instead of dumping whole large files or unaffected modules.
 5. **Keep `CHANGELOG.md` Compact & Current**: Record completed milestones and next steps in `CHANGELOG.md` at the end of each stage. To save tokens, keep `CHANGELOG.md` under ~120 lines: detail only the current/last stage, and compress older stages into 1–2 summary lines (or move them to `docs/changelog-archive.md`).
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

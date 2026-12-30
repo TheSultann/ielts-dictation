@@ -14,11 +14,6 @@
       "appName": "IELTS Dictation",
       "emailAndPassword": {
         "enabled": true
-      },
-      "socialProviders": {
-        "google": {
-          "enabled": true
-        }
       }
     }
   }
